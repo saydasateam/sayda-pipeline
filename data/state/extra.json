@@ -1,7 +1,7 @@
 {
  "store": "extra",
  "updated": "2026-11-29",
- "checkedAt": "2026-11-29T08:35:52.522+03:00",
+ "checkedAt": "2026-11-29T12:44:12.636+03:00",
  "rows": [
   {
    "id": "extra:100311604",
@@ -377,8 +377,8 @@
    "verdict": "ok",
    "finding": "كان ٩٩ · سبق ونزل ٣٩",
    "url": "https://www.extra.com/ar-sa/mobiles-tablets/accessories/power-bank/goui-lux-10000mah-qi-power-bank-type-c-rubber-suction-cup-7-black/p/100135734",
-   "avail": "in",
-   "availNote": "",
+   "avail": "gone",
+   "availNote": "إكسترا: الصفحة غير موجودة",
    "ev": {
     "prev": 99,
     "min": 39,
@@ -2228,6 +2228,34 @@
    "bk": "cheaper",
    "img": "https://media.extra.com/s/aurora/100477959_800/Philips-4000-Series-%2C-Airfryer%2C-Stacked-Dual-Basket?locale=en-GB,ar-*,*",
    "name_en": "Philips 4000 Series, Airfryer, Stacked Dual Basket"
+  },
+  {
+   "id": "extra:100382460",
+   "store": "extra",
+   "cat": "المنزل",
+   "name": "ميديا غسالة صحون، 12 مكان، 6 برامج ، نصف الحمولة، فضي",
+   "price": 1149,
+   "was": null,
+   "ref": 1229,
+   "refKind": "history",
+   "verdict": "warn",
+   "finding": "كان ١٬٢٢٩ · سبق ونزل ٧٩٩",
+   "url": "https://www.extra.com/ar-sa/large-appliances-/dishwashers/free-standing/midea-dish-washer-12-place-settings-6-programs-half-load-delay-child-lock-color-silver/p/100382460",
+   "avail": "in",
+   "ev": {
+    "prev": 1229,
+    "min": 799,
+    "max": 1899,
+    "src": "kanbkam",
+    "on": "2026-11-29",
+    "url": "https://www.kanbkam.com/sa/ar/p-e100382460"
+   },
+   "model": "WQP125201CSEG",
+   "firstSeen": "2026-11-29",
+   "availNote": "",
+   "lastChecked": "2026-11-29",
+   "img": "https://media.extra.com/s/aurora/100382460_800/Midea-Dish-Washer%2C-12-Place-Settings%2C-6-Programs%2C-Half-Load%2C-Delay%2C-Child-Lock%2C-Color-Silver?locale=en-GB,ar-*,*",
+   "name_en": "Midea Dish Washer, 12 Place Settings, 6 Programs, Half Load, Delay, Child Lock, Color Silver"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "store": "noon",
  "updated": "2026-11-29",
- "checkedAt": "2026-11-29T08:35:52.522+03:00",
+ "checkedAt": "2026-11-29T12:44:12.636+03:00",
  "rows": [
   {
    "id": "noon:Z33E7618590057C356494Z",
@@ -210,7 +210,7 @@
    "finding": "كان ٣٬٦٠٠ · أقل سعر مسجل",
    "url": "https://www.noon.com/saudi-ar/N70377976V/p/",
    "avail": "low",
-   "availNote": "نون: متبقي 1",
+   "availNote": "نون: متبقي 3",
    "ev": {
     "prev": 3600,
     "min": 2836,
@@ -450,11 +450,11 @@
    "store": "noon",
    "cat": "المنزل",
    "name": "مكيف سبليت سامسونج WindFree إنفرتر",
-   "price": 1799,
+   "price": 1899,
    "was": 6999,
    "ref": 2099,
    "refKind": "history",
-   "verdict": "ok",
+   "verdict": "warn",
    "finding": "كان ٢٬٠٩٩ · أقل سعر مسجل · «قبل» ٦٬٩٩٩ لم يُسجّل",
    "url": "https://www.noon.com/saudi-ar/N53424690A/p/",
    "avail": "low",
@@ -623,7 +623,7 @@
    "finding": "كان ١٤٬٢٩٩ · أقل سعر مسجل",
    "url": "https://www.noon.com/saudi-ar/N70188432V/p/",
    "avail": "low",
-   "availNote": "نون: متبقي 1",
+   "availNote": "نون: متبقي 2",
    "ev": {
     "prev": 14299,
     "min": 8999,
@@ -1722,7 +1722,7 @@
    "store": "noon",
    "cat": "إلكترونيات",
    "name": "كوداك كاميرا بيكس برو FZ55 16 ميجابكسل",
-   "price": 534,
+   "price": 513,
    "was": 799,
    "ref": 570,
    "refKind": "history",
@@ -1757,7 +1757,7 @@
    "verdict": "warn",
    "finding": "كان ٣٦٦ · أقل سعر مسجل · «قبل» ٧٤٩ لم يُسجّل",
    "url": "https://www.noon.com/saudi-ar/N70028165V/p/",
-   "avail": "ended",
+   "avail": "low",
    "ev": {
     "prev": 366,
     "min": 339,
@@ -1767,7 +1767,7 @@
     "url": "https://www.kanbkam.com/sa/ar/p-N70028165V"
    },
    "firstSeen": "2026-11-21",
-   "availNote": "نون: عاد السعر إلى ٤٢٩ — انتهى العرض",
+   "availNote": "نون: متبقي 1",
    "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/Z78705696DAF6AD178CD2Z/45/_/1794546768/8688c7c0-ae8a-4596-a79e-2a4f84fc6411.jpg?width=400",
    "name_en": "HUAWEI FreeClip Wireless Earphones, Bluetooth Earbuds, Futuristic Aesthetic Design, Feather-Like Wearing"
@@ -2319,7 +2319,7 @@
     "url": "https://www.kanbkam.com/sa/ar/p-N53332565A"
    },
    "firstSeen": "2026-11-22",
-   "availNote": "نون: متبقي 3",
+   "availNote": "نون: متبقي 2",
    "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/ZDC3D6C78E58864E0A7C4Z/45/_/1779706001/2434d7db-3cdd-4a83-9546-c5db7274e87d.jpg?width=400",
    "name_en": "GEEPAS Fully Automatic Top Load Washing Machine With Durable Body/Highly Efficient/Premium Design/LED Digital",
@@ -2693,7 +2693,7 @@
    "store": "noon",
    "cat": "المنزل",
    "name": "قدر ضغط ألومنيوم سيف بلس",
-   "price": 65,
+   "price": 73,
    "was": 1046,
    "ref": 129.2,
    "refKind": "history",
@@ -3320,7 +3320,7 @@
    },
    "img": "https://f.nooncdn.com/p/pzsku/ZF98CBBEA6D457ACAF322Z/45/_/1777375834/22adaec6-d895-4031-a01c-b5f4b2c0fbaf.jpg?width=400",
    "firstSeen": "2026-11-22",
-   "availNote": "",
+   "availNote": "نون: لم يُفحص (حجب مؤقت)",
    "lastChecked": "2026-11-29"
   },
   {
@@ -3401,7 +3401,7 @@
    },
    "img": "https://f.nooncdn.com/p/pzsku/Z518417203FCADF4D0F63Z/45/_/1778747450/54b7ec7e-c3fc-4254-90d3-ab7d2df8a581.jpg?width=400",
    "firstSeen": "2026-11-22",
-   "availNote": "",
+   "availNote": "نون: لم يُفحص (حجب مؤقت)",
    "lastChecked": "2026-11-29"
   },
   {
@@ -3482,7 +3482,7 @@
    },
    "img": "https://f.nooncdn.com/p/pzsku/Z5794C28AB7149293541CZ/45/1760086132/60c093c8-685e-4853-9187-7c75a3a15016.jpg?width=400",
    "firstSeen": "2026-11-22",
-   "availNote": "نون: متبقي 3",
+   "availNote": "نون: لم يُفحص (حجب مؤقت)",
    "lastChecked": "2026-11-29",
    "model": "R02B7"
   },
@@ -3537,7 +3537,7 @@
    },
    "img": "https://f.nooncdn.com/p/pzsku/ZC4DA859C4BF337C1AD76Z/45/_/1792552859/d2eaac03-aa09-43bd-9480-5f5fa5384123.jpg?width=400",
    "firstSeen": "2026-11-22",
-   "availNote": "نون: متبقي 3",
+   "availNote": "نون: لم يُفحص (حجب مؤقت)",
    "lastChecked": "2026-11-29"
   },
   {
@@ -3564,7 +3564,7 @@
    },
    "img": "https://f.nooncdn.com/p/pzsku/ZEE7B467285F85828315CZ/45/_/1792426859/5a2be356-06fb-4693-9822-9d6ec040e49e.jpg?width=400",
    "firstSeen": "2026-11-22",
-   "availNote": "نون: متبقي 3",
+   "availNote": "نون: لم يُفحص (حجب مؤقت)",
    "lastChecked": "2026-11-29"
   },
   {
@@ -3591,7 +3591,7 @@
    },
    "img": "https://f.nooncdn.com/p/pzsku/Z71E4D61CF069B5F46033Z/45/_/1794404635/29b29d9d-b5cb-4f65-86c5-9da5fa219304.jpg?width=400",
    "firstSeen": "2026-11-22",
-   "availNote": "نون: متبقي 3",
+   "availNote": "نون: لم يُفحص (حجب مؤقت)",
    "lastChecked": "2026-11-29"
   },
   {
@@ -3618,7 +3618,7 @@
    },
    "img": "https://f.nooncdn.com/p/pzsku/Z4FD814E26804A4FBD688Z/45/_/1788316312/59c224b4-6650-47f2-8941-a67e82cb675f.jpg?width=400",
    "firstSeen": "2026-11-22",
-   "availNote": "نون: متبقي 3",
+   "availNote": "نون: لم يُفحص (حجب مؤقت)",
    "lastChecked": "2026-11-29",
    "model": "F1F"
   },
@@ -3646,7 +3646,7 @@
    },
    "img": "https://f.nooncdn.com/p/pzsku/Z6349B88E4146EA8C1D64Z/45/_/1787820204/a9ba8aab-0841-4cc6-b2ba-527279f4d333.jpg?width=400",
    "firstSeen": "2026-11-22",
-   "availNote": "",
+   "availNote": "نون: لم يُفحص (حجب مؤقت)",
    "lastChecked": "2026-11-29",
    "model": "KF1"
   },
@@ -3674,7 +3674,7 @@
    },
    "img": "https://f.nooncdn.com/p/pzsku/Z9567C918A55E6FBB9546Z/45/_/1780466754/cd44e403-a6f8-4469-a41a-fa25a12d6016.jpg?width=400",
    "firstSeen": "2026-11-22",
-   "availNote": "",
+   "availNote": "نون: لم يُفحص (حجب مؤقت)",
    "lastChecked": "2026-11-29"
   },
   {
@@ -3701,7 +3701,7 @@
    },
    "img": "https://f.nooncdn.com/p/pzsku/Z21D0AC759717E2B5AE16Z/45/_/1778591731/692e168c-61b1-4232-a92e-fcd567df853a.jpg?width=400",
    "firstSeen": "2026-11-22",
-   "availNote": "",
+   "availNote": "نون: لم يُفحص (حجب مؤقت)",
    "lastChecked": "2026-11-29"
   },
   {
@@ -3728,7 +3728,7 @@
    },
    "img": "https://f.nooncdn.com/p/pzsku/Z7187E76D5C4C154CF5A3Z/45/_/1791789812/18d9b0d4-1352-4932-b916-48c399e3da60.jpg?width=400",
    "firstSeen": "2026-11-22",
-   "availNote": "نون: متبقي 3",
+   "availNote": "نون: لم يُفحص (حجب مؤقت)",
    "lastChecked": "2026-11-29"
   },
   {
@@ -3755,7 +3755,7 @@
    },
    "img": "https://f.nooncdn.com/p/pzsku/Z061AF4308403B105FBD9Z/45/_/1778592461/1fb0a90d-5f61-469a-ab77-5d370688fb94.jpg?width=400",
    "firstSeen": "2026-11-22",
-   "availNote": "",
+   "availNote": "نون: لم يُفحص (حجب مؤقت)",
    "lastChecked": "2026-11-29"
   },
   {
@@ -3782,7 +3782,7 @@
    },
    "img": "https://f.nooncdn.com/p/pzsku/ZFC72598AED5259C6126EZ/45/1746350262/fa442b33-3429-41bb-88e9-c0260b26ec65.jpg?width=400",
    "firstSeen": "2026-11-22",
-   "availNote": "نون: متبقي 3",
+   "availNote": "نون: لم يُفحص (حجب مؤقت)",
    "lastChecked": "2026-11-29"
   },
   {
@@ -3809,7 +3809,7 @@
    },
    "img": "https://f.nooncdn.com/p/pzsku/ZE5BD280280022AEDA62AZ/45/_/1778590664/1e9a56e7-24b6-4d7b-99a3-1a0f02d4ed69.jpg?width=400",
    "firstSeen": "2026-11-22",
-   "availNote": "",
+   "availNote": "نون: لم يُفحص (حجب مؤقت)",
    "lastChecked": "2026-11-29"
   },
   {
@@ -3835,7 +3835,7 @@
    },
    "cat": "أزياء",
    "firstSeen": "2026-11-22",
-   "availNote": "نون: متبقي 2",
+   "availNote": "نون: لم يُفحص (حجب مؤقت)",
    "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/ZEFB58CBD1B558655C8B1Z/45/_/1775025309/d375ca2d-9a28-48e1-9cb3-7767616b72ce.jpg?width=400",
    "model": "JE7848"
@@ -3863,7 +3863,7 @@
    },
    "cat": "أزياء",
    "firstSeen": "2026-11-22",
-   "availNote": "",
+   "availNote": "نون: لم يُفحص (حجب مؤقت)",
    "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/Z21188F1D4934B634CF9BZ/45/_/1724312193/f2b681b8-ee78-4f11-8f23-7f37e7284175.jpg?width=400"
   },
@@ -3890,7 +3890,7 @@
    },
    "cat": "أزياء",
    "firstSeen": "2026-11-22",
-   "availNote": "نون: متبقي 1",
+   "availNote": "نون: لم يُفحص (حجب مؤقت)",
    "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/Z5CCB75A5A378A16D1C63Z/45/1766225756/3882df95-69dc-41c8-a78b-530c3c282cc7.jpg?width=400"
   },
@@ -3917,7 +3917,7 @@
    },
    "cat": "أزياء",
    "firstSeen": "2026-11-22",
-   "availNote": "",
+   "availNote": "نون: لم يُفحص (حجب مؤقت)",
    "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/ZF9E1D322CFB9D34482F4Z/45/_/1780913717/6e16cb29-5840-473e-a226-ac807aba2494.jpg?width=400",
    "model": "RB3016 1367B1 51-21"
@@ -3945,7 +3945,7 @@
    },
    "cat": "أطفال",
    "firstSeen": "2026-11-22",
-   "availNote": "نون: نفد المخزون — لا يوجد زر «أضف إلى السلة»",
+   "availNote": "نون: لم يُفحص (حجب مؤقت)",
    "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/Z174BF62FCDE518C8CD0CZ/45/1767346708/53db377c-ee95-4ca3-b412-719c0b51fdcc.jpg?width=400"
   },
@@ -3972,7 +3972,7 @@
    },
    "cat": "أطفال",
    "firstSeen": "2026-11-22",
-   "availNote": "نون: متبقي 3",
+   "availNote": "نون: لم يُفحص (حجب مؤقت)",
    "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/Z8827E2F2329E72D2AFFDZ/45/_/1779704228/cb2268f9-72b2-4a0a-ba83-148dd592c9b9.jpg?width=400",
    "model": "MNBGKGD08"
@@ -4000,7 +4000,7 @@
    },
    "cat": "أطفال",
    "firstSeen": "2026-11-22",
-   "availNote": "نون: نفد المخزون — لا يوجد زر «أضف إلى السلة»",
+   "availNote": "نون: لم يُفحص (حجب مؤقت)",
    "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/v1633327124/N47986969A_1.jpg?width=400"
   },
@@ -4027,7 +4027,7 @@
    },
    "cat": "أطفال",
    "firstSeen": "2026-11-22",
-   "availNote": "",
+   "availNote": "نون: لم يُفحص (حجب مؤقت)",
    "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/Z610F0A4BB09656D7F1A8Z/45/_/1794641803/78a0d679-cc66-4685-8457-c976f956a634.jpg?width=400"
   },
@@ -4054,7 +4054,7 @@
    },
    "cat": "أطفال",
    "firstSeen": "2026-11-22",
-   "availNote": "نون: متبقي 3",
+   "availNote": "نون: لم يُفحص (حجب مؤقت)",
    "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/ZC238AEF8939F7758AE8BZ/45/_/1793422532/fbc682eb-914d-4e1e-a827-a5aed72f2f4d.jpg?width=400",
    "model": "RIS070494"
@@ -4082,7 +4082,7 @@
    },
    "cat": "رياضة",
    "firstSeen": "2026-11-22",
-   "availNote": "نون: متبقي 3",
+   "availNote": "نون: لم يُفحص (حجب مؤقت)",
    "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/Z23AA3C3C9DDC6EBC6E36Z/45/_/1787587365/80872ba1-8842-47dc-a9e2-2f722daaa91d.jpg?width=400",
    "model": "FW-10800"
@@ -4110,7 +4110,7 @@
    },
    "cat": "ألعاب",
    "firstSeen": "2026-11-22",
-   "availNote": "نون: نفد المخزون — لا يوجد زر «أضف إلى السلة»",
+   "availNote": "نون: لم يُفحص (حجب مؤقت)",
    "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/Z8605F3EAB1EE56676B7AZ/45/_/1779705098/50670984-8215-4317-84df-9fbe4286203c.jpg?width=400"
   },
@@ -4137,7 +4137,7 @@
    },
    "cat": "ألعاب",
    "firstSeen": "2026-11-22",
-   "availNote": "",
+   "availNote": "نون: لم يُفحص (حجب مؤقت)",
    "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/Z1BD46B7922A8113B8178Z/45/_/1779723558/c987a5e9-2907-4604-a629-a85ee9d702d3.jpg?width=400"
   },
@@ -4164,7 +4164,7 @@
    },
    "cat": "ألعاب",
    "firstSeen": "2026-11-22",
-   "availNote": "نون: متبقي 1",
+   "availNote": "نون: لم يُفحص (حجب مؤقت)",
    "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/ZD6950B2E42ABD4DD9824Z/45/_/1790049066/aa3d780b-0a63-4560-989c-3ffdf22006bd.jpg?width=400"
   },
@@ -4191,7 +4191,7 @@
    },
    "cat": "إلكترونيات",
    "firstSeen": "2026-11-22",
-   "availNote": "",
+   "availNote": "نون: لم يُفحص (حجب مؤقت)",
    "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/Z3ABFD34FBF1D054C8C14Z/45/_/1779094403/58801784-699d-4032-adfd-4b53a42c8179.jpg?width=400",
    "model": "ME7Y4AB/A"
@@ -4219,7 +4219,7 @@
    },
    "cat": "إلكترونيات",
    "firstSeen": "2026-11-22",
-   "availNote": "نون: متبقي 1",
+   "availNote": "نون: لم يُفحص (حجب مؤقت)",
    "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/Z724DFCCF8B139ED56FAFZ/45/_/1779094172/8ba3fdab-d7d9-4cea-9206-f997f6772b1b.jpg?width=400",
    "model": "MH354AB/A"
@@ -4247,7 +4247,7 @@
    },
    "cat": "إلكترونيات",
    "firstSeen": "2026-11-22",
-   "availNote": "نون: متبقي 3",
+   "availNote": "نون: لم يُفحص (حجب مؤقت)",
    "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/Z2A9A98E615E74A02BA30Z/45/_/1780306497/6649de63-5798-4047-85e0-31c7de62c226.jpg?width=400",
    "model": "CINSAAHA-X534"
@@ -4275,7 +4275,7 @@
    },
    "cat": "إلكترونيات",
    "firstSeen": "2026-11-22",
-   "availNote": "",
+   "availNote": "نون: لم يُفحص (حجب مؤقت)",
    "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/Z449AFAABF2F22F213A3CZ/45/_/1784644544/4530b963-218a-4c22-ab79-efc211c31b61.jpg?width=400",
    "model": "SM-L715FZKAKSA"
@@ -4303,7 +4303,7 @@
    },
    "cat": "إلكترونيات",
    "firstSeen": "2026-11-22",
-   "availNote": "نون: متبقي 1",
+   "availNote": "نون: لم يُفحص (حجب مؤقت)",
    "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/Z429F057AC8EBF48A45CCZ/45/1765007506/82c60d31-ced5-42a7-9393-c8ee395dc52e.jpg?width=400",
    "model": "HESTONSUB200CRM"
@@ -4331,7 +4331,7 @@
    },
    "cat": "إلكترونيات",
    "firstSeen": "2026-11-22",
-   "availNote": "نون: متبقي 2",
+   "availNote": "نون: لم يُفحص (حجب مؤقت)",
    "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/Z5CD765BA9BABBDAD5FD9Z/45/_/1780306748/cd76fba5-dede-48a2-aa77-cf1b57083598.jpg?width=400",
    "model": "XL7T"
@@ -4359,7 +4359,7 @@
    },
    "cat": "إلكترونيات",
    "firstSeen": "2026-11-22",
-   "availNote": "نون: متبقي 3",
+   "availNote": "نون: لم يُفحص (حجب مؤقت)",
    "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/ZA4E0D351F112FD62BD28Z/45/_/1780467453/5793c176-0d4b-4524-ac2d-07d67db2d549.jpg?width=400",
    "model": "WH-1000XM5/LM"
@@ -4387,7 +4387,7 @@
    },
    "cat": "إلكترونيات",
    "firstSeen": "2026-11-22",
-   "availNote": "نون: متبقي 3",
+   "availNote": "نون: لم يُفحص (حجب مؤقت)",
    "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/Z51EEF3FB4FBF274B0210Z/45/_/1792221604/0e8d531f-cf55-4ade-9264-19bcf4f01f6e.jpg?width=400"
   },
@@ -4414,7 +4414,7 @@
    },
    "cat": "إلكترونيات",
    "firstSeen": "2026-11-22",
-   "availNote": "نون: متبقي 3",
+   "availNote": "نون: لم يُفحص (حجب مؤقت)",
    "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/ZC66FEF75288AC3B66894Z/45/_/1780307038/f5dea85b-648a-4430-87a5-cc1c248c998b.jpg?width=400"
   },
@@ -4441,7 +4441,7 @@
    },
    "cat": "المنزل",
    "firstSeen": "2026-11-22",
-   "availNote": "نون: متبقي 3",
+   "availNote": "نون: لم يُفحص (حجب مؤقت)",
    "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/Z98A72F900F55AC06CA77Z/45/_/1790257525/e5e86d45-75ef-4ce5-b53f-f9a55a6bc48d.jpg?width=400",
    "model": "GRF2202SXE"
@@ -4469,7 +4469,7 @@
    },
    "cat": "شاشات",
    "firstSeen": "2026-11-22",
-   "availNote": "نون: متبقي 3",
+   "availNote": "نون: لم يُفحص (حجب مؤقت)",
    "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/Z7F2EA43FD1B5961FE489Z/45/_/1782393436/9d3b5f5b-d444-46f0-b958-41d3654307bd.jpg?width=400",
    "model": "UA85M70HAUXZN"
@@ -4497,7 +4497,7 @@
    },
    "cat": "إلكترونيات",
    "firstSeen": "2026-11-22",
-   "availNote": "نون: متبقي 3",
+   "availNote": "نون: لم يُفحص (حجب مؤقت)",
    "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/ZC110F7303755891DBABCZ/45/_/1780306461/f8c9b30a-897f-4d88-af9d-4ec9e25d0340.jpg?width=400",
    "model": "INST-CINSAAHA-X504"
@@ -4525,7 +4525,7 @@
    },
    "cat": "إلكترونيات",
    "firstSeen": "2026-11-22",
-   "availNote": "نون: متبقي 3",
+   "availNote": "نون: لم يُفحص (حجب مؤقت)",
    "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/Z317A4A3ED9B1E86652EFZ/45/_/1779094469/44e91887-9d19-4924-99c2-44f762b0f38a.jpg?width=400"
   },
@@ -4552,7 +4552,7 @@
    },
    "cat": "إلكترونيات",
    "firstSeen": "2026-11-22",
-   "availNote": "نون: نفد المخزون — لا يوجد زر «أضف إلى السلة»",
+   "availNote": "نون: لم يُفحص (حجب مؤقت)",
    "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/ZDFEC2F8BD40EE7D31663Z/45/1747125625/86dd43d8-60d5-405d-a3bb-f23e804c9338.jpg?width=400"
   },
@@ -4579,7 +4579,7 @@
    },
    "cat": "إلكترونيات",
    "firstSeen": "2026-11-22",
-   "availNote": "",
+   "availNote": "نون: لم يُفحص (حجب مؤقت)",
    "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/Z019EAA48BCB73C494BF2Z/45/_/1779711224/4edc8128-f0a5-42f0-823b-05e5de75635e.jpg?width=400",
    "model": "JBLPBENCOREESS2"
@@ -4607,7 +4607,7 @@
    },
    "cat": "إلكترونيات",
    "firstSeen": "2026-11-22",
-   "availNote": "نون: متبقي 3",
+   "availNote": "نون: لم يُفحص (حجب مؤقت)",
    "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/Z64E29DBAB1784EEC638DZ/45/_/1779094466/20b814ea-26e3-4a87-91c9-160357a67d4f.jpg?width=400"
   },
@@ -4634,7 +4634,7 @@
    },
    "cat": "إلكترونيات",
    "firstSeen": "2026-11-22",
-   "availNote": "نون: متبقي 1",
+   "availNote": "نون: لم يُفحص (حجب مؤقت)",
    "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/Z0C0096449F574A385A37Z/45/_/1779094161/f481f19e-e948-482d-ae67-69fe218ace83.jpg?width=400",
    "model": "MEV64LW/A"
@@ -4662,7 +4662,7 @@
    },
    "cat": "إلكترونيات",
    "firstSeen": "2026-11-22",
-   "availNote": "نون: متبقي 3",
+   "availNote": "نون: لم يُفحص (حجب مؤقت)",
    "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/Z14E389397407F5A9555AZ/45/_/1779094511/f4891ddb-af60-47a1-8525-931dfdd68665.jpg?width=400",
    "model": "MEV74LW/A / MEV74ZP/A/ MEV74RK/A"
@@ -4690,7 +4690,7 @@
    },
    "cat": "إلكترونيات",
    "firstSeen": "2026-11-22",
-   "availNote": "",
+   "availNote": "نون: لم يُفحص (حجب مؤقت)",
    "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/Z3F7AC250CCAA36F7787AZ/45/_/1786456746/df2453b4-abec-4202-b8b1-36468887bcbc.jpg?width=400",
    "model": "HEY4-W09"
@@ -4718,7 +4718,7 @@
    },
    "cat": "أثاث",
    "firstSeen": "2026-11-22",
-   "availNote": "نون: نفد المخزون — لا يوجد زر «أضف إلى السلة»",
+   "availNote": "نون: لم يُفحص (حجب مؤقت)",
    "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/Z43E12E362603EB280443Z/45/_/1783500285/7353cb05-c7ab-4648-ad9c-bdf6b782aabc.jpg?width=400",
    "model": "8020-GREY"
@@ -4746,7 +4746,7 @@
    },
    "cat": "المنزل",
    "firstSeen": "2026-11-22",
-   "availNote": "نون: متبقي 3",
+   "availNote": "نون: لم يُفحص (حجب مؤقت)",
    "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/ZD014BBEDDC46E738D7D3Z/45/1757334593/b7de15ac-186f-4472-8690-e462cac1d253.jpg?width=400",
    "model": "ML-14"
@@ -4840,14 +4840,14 @@
    "store": "noon",
    "name": "طاولة قهوة خشبية مع مساحة تخزين من طبقتين وأرجل معدنية",
    "name_en": "Taimi 2-Tier Wooden Coffee Table with Metal Legs, Modern Design Center Table for Living Room and Office, 100x60x48cm - Brown",
-   "price": 202,
+   "price": 239,
    "was": 699,
    "ref": 295.08,
    "refKind": "history",
    "verdict": "warn",
    "finding": "كان ٢٩٥ · أقل سعر مسجل · «قبل» ٦٩٩ لم يُسجّل",
    "url": "https://www.noon.com/saudi-ar/ZA5B7DE158366707C7AB1Z/p/",
-   "avail": "low",
+   "avail": "in",
    "ev": {
     "prev": 295.08,
     "min": 172.66,
@@ -4858,7 +4858,7 @@
    },
    "cat": "أثاث",
    "firstSeen": "2026-11-22",
-   "availNote": "نون: متبقي 3",
+   "availNote": "",
    "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/ZA5B7DE158366707C7AB1Z/45/1754473551/b5ff69c0-56e8-4964-9c30-1081063d878f.jpg?width=400"
   },
@@ -4941,7 +4941,7 @@
    },
    "cat": "إلكترونيات",
    "firstSeen": "2026-11-22",
-   "availNote": "نون: متبقي 2",
+   "availNote": "نون: متبقي 1",
    "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/Z0CE58C000D7E875376F6Z/45/_/1780306660/2e8e6ef0-72d5-4ce5-9862-911e768b8145.jpg?width=400",
    "model": "STAGE301"
@@ -5398,7 +5398,7 @@
    "verdict": "warn",
    "finding": "كان ٤١٩ · أقل سعر مسجل",
    "url": "https://www.noon.com/saudi-ar/N53422156A/p/",
-   "avail": "oos",
+   "avail": "low",
    "ev": {
     "prev": 419,
     "min": 389,
@@ -5409,7 +5409,7 @@
    },
    "cat": "إلكترونيات",
    "firstSeen": "2026-11-22",
-   "availNote": "نون: نفد المخزون — لا يوجد زر «أضف إلى السلة»",
+   "availNote": "نون: متبقي 1",
    "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/ZDB6249C3F6C83842E1D9Z/45/_/1784634188/c8c2a516-f4ab-414f-b07f-c177a5b4cfea.jpg?width=400"
   },
@@ -5562,7 +5562,7 @@
    "verdict": "warn",
    "finding": "كان ٢٤٦ · أقل سعر مسجل · «قبل» ٨٠٠ لم يُسجّل",
    "url": "https://www.noon.com/saudi-ar/ZCC40E43EA95554A0AA1FZ/p/",
-   "avail": "low",
+   "avail": "ended",
    "ev": {
     "prev": 246.25,
     "min": 223.42,
@@ -5572,7 +5572,7 @@
     "url": "https://www.kanbkam.com/sa/ar/p-ZCC40E43EA95554A0AA1FZ"
    },
    "firstSeen": "2026-11-22",
-   "availNote": "نون: متبقي 3",
+   "availNote": "نون: عاد السعر إلى ٢٤٦ — انتهى العرض",
    "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/ZCC40E43EA95554A0AA1FZ/45/_/1783673172/4993bbfb-e39b-4301-a75e-9c8c1c16a6de.jpg?width=400",
    "name_en": "Adidas 3.4 Match Black Padel Racket",
@@ -5618,7 +5618,7 @@
    "verdict": "ok",
    "finding": "كان ١١١ · أقل سعر مسجل · «قبل» ٤٢٠ لم يُسجّل",
    "url": "https://www.noon.com/saudi-ar/Z02B59BEDFF87733A4E34Z/p/",
-   "avail": "low",
+   "avail": "in",
    "ev": {
     "prev": 111,
     "min": 105.09,
@@ -5628,7 +5628,7 @@
     "url": "https://www.kanbkam.com/sa/ar/p-Z02B59BEDFF87733A4E34Z"
    },
    "firstSeen": "2026-11-22",
-   "availNote": "نون: متبقي 3",
+   "availNote": "",
    "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/Z02B59BEDFF87733A4E34Z/45/1757786282/5a32da0b-37cb-49f1-81b8-e3032cb78726.jpg?width=400",
    "name_en": "Adidas 10mm Thick Fitness Mat with Carry Strap Non-Slip Cushion for Yoga & Floor Training Black"
@@ -5645,7 +5645,7 @@
    "verdict": "ok",
    "finding": "كان ٢٬٢٨٩ · سبق ونزل ١٬٨٩٩ · «قبل» ٢٬٩٩٩ لم يُسجّل",
    "url": "https://www.noon.com/saudi-ar/N70091704V/p/",
-   "avail": "low",
+   "avail": "ended",
    "ev": {
     "prev": 2289,
     "min": 1899,
@@ -5655,7 +5655,7 @@
     "url": "https://www.kanbkam.com/sa/ar/p-N70091704V"
    },
    "firstSeen": "2026-11-22",
-   "availNote": "نون: متبقي 3",
+   "availNote": "نون: عاد السعر إلى ٢٬٢٨٩ — انتهى العرض",
    "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/ZA4E22007422BBCADBF98Z/45/_/1780306488/03eca7d6-bc6d-4431-8cfb-5d6f2b69bbb7.jpg?width=400",
    "name_en": "InnJoo Gaming PC GD01 With Core i5-11400F Processor/16GB RAM/1TB SSD/NVIDIA GeForce GTX 1650 4GB",
@@ -5839,7 +5839,7 @@
    "verdict": "warn",
    "finding": "كان ٢٧٨ · أقل سعر مسجل · «قبل» ٨٦٨ لم يُسجّل",
    "url": "https://www.noon.com/saudi-ar/ZB4D30C5C24B0C8CC8B55Z/p/",
-   "avail": "low",
+   "avail": "ended",
    "ev": {
     "prev": 278,
     "min": 263.12,
@@ -5849,7 +5849,7 @@
     "url": "https://www.kanbkam.com/sa/ar/p-ZB4D30C5C24B0C8CC8B55Z"
    },
    "firstSeen": "2026-11-22",
-   "availNote": "نون: متبقي 3",
+   "availNote": "نون: عاد السعر إلى ٢٧٨ — انتهى العرض",
    "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/ZB4D30C5C24B0C8CC8B55Z/45/1764839623/fde8c670-ab61-4a9d-945e-407b2b2c9f56.jpg?width=400",
    "name_en": "WAPIK Korean Brand ST50 GPS Smartwatch with Built-in Dual Satellite Positioning, AMOLED Display",
@@ -5894,7 +5894,7 @@
    "verdict": "warn",
    "finding": "كان ٢٤٢ · أقل سعر مسجل · «قبل» ٨٦٨ لم يُسجّل",
    "url": "https://www.noon.com/saudi-ar/Z104AF9DDA19C5D05BB90Z/p/",
-   "avail": "low",
+   "avail": "ended",
    "ev": {
     "prev": 242,
     "min": 229.08,
@@ -5904,7 +5904,7 @@
     "url": "https://www.kanbkam.com/sa/ar/p-Z104AF9DDA19C5D05BB90Z"
    },
    "firstSeen": "2026-11-22",
-   "availNote": "نون: متبقي 3",
+   "availNote": "نون: عاد السعر إلى ٢٤٢ — انتهى العرض",
    "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/Z104AF9DDA19C5D05BB90Z/45/1764839898/d76ec0f4-665a-4ed9-9022-8cd78054934f.jpg?width=400",
    "name_en": "WAPIK Smart Watch for Men, Y7 with 1.43-Inch AMOLED Display, Bluetooth Calling, 3ATM Water Resistance",
@@ -6079,7 +6079,7 @@
    "store": "noon",
    "cat": "إلكترونيات",
    "name": "ساعة ذكية للرجال Y6 بشاشة AMOLED دائرية مقاس 1.43 بوصة ودقة 466 × 466 ومكالمات بلوتوث ومقا",
-   "price": 130,
+   "price": 137,
    "was": 610,
    "ref": 159,
    "refKind": "history",
@@ -6114,7 +6114,7 @@
    "verdict": "warn",
    "finding": "كان ١٥٥ · أقل سعر مسجل · «قبل» ٦٦٨ لم يُسجّل",
    "url": "https://www.noon.com/saudi-ar/Z2EE662987AC6F349E3BFZ/p/",
-   "avail": "low",
+   "avail": "ended",
    "ev": {
     "prev": 155,
     "min": 143.92,
@@ -6125,7 +6125,7 @@
    },
    "firstSeen": "2026-11-23",
    "name_en": "WAPIK Smart Watch for Women with Bluetooth Calling, 1.43-Inch AMOLED Screen, Slim Round Design, 2 Straps, Silver",
-   "availNote": "نون: متبقي 3",
+   "availNote": "نون: عاد السعر إلى ١٥٥ — انتهى العرض",
    "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/Z2EE662987AC6F349E3BFZ/45/1764840595/0d22b3d3-fe0d-4123-a162-dc98da303fb5.jpg?width=400",
    "model": "WAPIK-Y2"
@@ -6163,11 +6163,11 @@
    "store": "noon",
    "cat": "إلكترونيات",
    "name": "ساعة ذكية من العلامة التجارية الكورية Y5، ساعة أعمال مقاومة للماء، تتصل بالبلوتوث، متوافقة",
-   "price": 114,
+   "price": 119,
    "was": 546,
    "ref": 129,
    "refKind": "history",
-   "verdict": "ok",
+   "verdict": "warn",
    "finding": "كان ١٢٩ · أقل سعر مسجل · «قبل» ٥٤٦ لم يُسجّل",
    "url": "https://www.noon.com/saudi-ar/Z44373FC4A439449EBA2CZ/p/",
    "avail": "low",
@@ -6181,7 +6181,7 @@
    },
    "firstSeen": "2026-11-23",
    "name_en": "WAPIK Korean Brand Smart Watch Y5，Business Smartwatch, Waterproof Fitness Watch, Bluetooth Calling, Compatible with Android and iOS,Smartwatch For Men, Zinc Alloy Vacuum Plating, Heart Rate Monitoring",
-   "availNote": "نون: متبقي 2",
+   "availNote": "نون: متبقي 3",
    "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/Z44373FC4A439449EBA2CZ/45/1764839724/eb09a535-62ef-442f-a950-2b891c2db7c6.jpg?width=400",
    "model": "PrismWatch -Y5"
@@ -6226,7 +6226,7 @@
    "verdict": "warn",
    "finding": "كان ١٣٤ · أقل سعر مسجل · «قبل» ٥٩٩ لم يُسجّل",
    "url": "https://www.noon.com/saudi-ar/ZC7D03D68B3D12F5ABC61Z/p/",
-   "avail": "low",
+   "avail": "ended",
    "ev": {
     "prev": 134,
     "min": 126.89,
@@ -6237,7 +6237,7 @@
    },
    "firstSeen": "2026-11-23",
    "name_en": "WAPIK Smart Watch for Men, Y5 (New Version) with Bluetooth Calling, 1.46-Inch Round TFT Display, IP68 Water Resistant, Black",
-   "availNote": "نون: متبقي 3",
+   "availNote": "نون: عاد السعر إلى ١٣٤ — انتهى العرض",
    "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/ZC7D03D68B3D12F5ABC61Z/45/_/1782020715/070bd30f-a166-4808-bdc7-ced310eaa3a3.jpg?width=400",
    "model": "New-Y5-Black"
@@ -6365,7 +6365,7 @@
    "verdict": "warn",
    "finding": "كان ١٬٣٢٩ · سبق ونزل ٨٩٩ · «قبل» ١٬٩٩٩ لم يُسجّل",
    "url": "https://www.noon.com/saudi-ar/N53401519A/p/",
-   "avail": "low",
+   "avail": "in",
    "ev": {
     "prev": 1329,
     "min": 899,
@@ -6375,7 +6375,7 @@
     "url": "https://www.kanbkam.com/sa/ar/p-N53401519A"
    },
    "firstSeen": "2026-11-23",
-   "availNote": "نون: متبقي 3",
+   "availNote": "",
    "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/Z1ED223E342FB3A544219Z/45/_/1779791888/cf473e3d-5110-4d0d-a1f6-20e48e6f7ffc.jpg?width=400",
    "model": "DVN05420S"
@@ -6966,7 +6966,7 @@
    "cat": "إلكترونيات",
    "name": "ماك بوك نيو | شاشة 13 إنش | معالج A18 برو، 6 أنوية CPU، 5 أنوية GPU، معالج Neural Engine ب",
    "name_en": "Apple MacBook Neo | 13-Inch Display | A18 Pro, 6-core CPU, 5-core GPU, 16-core Neural Engine Processor | 8GB RAM | 512GB SSD| English And Arabic Keyboard | Silver",
-   "price": 3449,
+   "price": 3489,
    "was": 3899,
    "ref": 3909,
    "refKind": "history",
@@ -6994,11 +6994,11 @@
    "cat": "المنزل",
    "name": "مجموعة أدوات الطبخ ألفا مكونة من 9 قطع فضي",
    "name_en": "Korkmaz Alfa 9 Pieces Stainless Steel Cookware Set | Stainless Steel Tri-Ply Sandwich Base | Induction Compatible Cookware Pots and Pans Set | Silver - KA1660 Stainless Steel",
-   "price": 766,
+   "price": 749,
    "was": 842,
    "ref": 799,
    "refKind": "history",
-   "verdict": "bad",
+   "verdict": "warn",
    "finding": "كان ٧٩٩ · سبق ونزل ٤٤٩ · «قبل» ٨٤٢ لم يُسجّل",
    "url": "https://www.noon.com/saudi-ar/N18949133A/p/",
    "avail": "in",
@@ -7022,7 +7022,7 @@
    "cat": "المنزل",
    "name": "مكنسة كهربائية رطبة/جافة Floor One Stretch S6 Pro Series بتصميم مسطح بزاوية 180°، ارتفاع 1",
    "name_en": "Tineco Floor One Stretch S6 Pro Series Wet/Dry Vacuum Cleaner, 180° Flat Design Suction Mop 13 cm Lying Height, 70°C 5min FlashDry Self-Cleaning, 3-Sided Edge Cleaning, 40 Minutes Running Time Cleaning Under 0.8L 220W FW421300UK White & Gray 0.8 L 220 W FW421300UK White & Gray",
-   "price": 1649,
+   "price": 1599,
    "was": 2799,
    "ref": 1899,
    "refKind": "history",
@@ -7327,15 +7327,15 @@
    "cat": "إلكترونيات",
    "name": "ماك بوك نيو | شاشة 13 إنش | معالج A18 برو، 6 أنوية CPU، 5 أنوية GPU، معالج Neural Engine",
    "brand": "ابل",
-   "price": 3449,
+   "price": 3699,
    "was": 3899,
    "ref": 3909,
    "refKind": "history",
-   "verdict": "ok",
+   "verdict": "warn",
    "finding": "كان ٣٬٩٠٩",
    "url": "https://www.noon.com/saudi-ar/N70305949V/p/",
    "avail": "low",
-   "availNote": "نون: متبقي 1",
+   "availNote": "نون: متبقي 3",
    "ev": {
     "prev": 3909,
     "min": 3299,
@@ -7701,7 +7701,7 @@
    "cat": "إلكترونيات",
    "name": "ساعة ذكية نسائية بمكالمات بلوتوث، شاشة أموليد 1.43 بوصة، تصميم دائري نحيف، سواران، باللون",
    "brand": "وابيك",
-   "price": 143,
+   "price": 146,
    "was": 668,
    "ref": 167,
    "refKind": "history",
@@ -7873,7 +7873,7 @@
    "store": "noon",
    "cat": "إلكترونيات",
    "name": "ساعة ذكية للرجال Y7 بشاشة AMOLED مقاس 1.43 بوصة ومكالمات بلوتوث ومقاومة للماء بمعيار 3ATM،",
-   "price": 254,
+   "price": 260,
    "was": 868,
    "ref": 289,
    "refKind": "history",
@@ -7994,8 +7994,8 @@
    "verdict": "warn",
    "finding": "كان ٢٬٥٩٩ · سبق ونزل ١٬٧٩٩ · «قبل» ٤٬٩٩٩ لم يُسجّل",
    "url": "https://www.noon.com/saudi-ar/N70106569V/p/",
-   "avail": "low",
-   "availNote": "نون: متبقي 1",
+   "avail": "in",
+   "availNote": "",
    "ev": {
     "prev": 2599,
     "min": 1799,
@@ -8539,8 +8539,8 @@
    "verdict": "ok",
    "finding": "كان ٢٢٣ · أقل سعر مسجل · «قبل» ٦٥٣ لم يُسجّل",
    "url": "https://www.noon.com/saudi-ar/Z7023DE524D968E6A3531Z/p/",
-   "avail": "low",
-   "availNote": "نون: متبقي 1",
+   "avail": "oos",
+   "availNote": "نون: نفد المخزون — لا يوجد زر «أضف إلى السلة»",
    "ev": {
     "prev": 223.2,
     "min": 196,
@@ -8568,8 +8568,8 @@
    "verdict": "warn",
    "finding": "كان ٣٩٨ · سبق ونزل ٢٩٤ · «قبل» ٨٩٩ لم يُسجّل",
    "url": "https://www.noon.com/saudi-ar/Z17A4935E3FFC0D83508BZ/p/",
-   "avail": "in",
-   "availNote": "",
+   "avail": "low",
+   "availNote": "نون: متبقي 3",
    "ev": {
     "prev": 398,
     "min": 293.95,
@@ -8798,7 +8798,7 @@
    "finding": "كان ٧٤٩ · أقل سعر مسجل · «قبل» ٩٩٩ لم يُسجّل",
    "url": "https://www.noon.com/saudi-ar/N53436031A/p/",
    "avail": "low",
-   "availNote": "نون: متبقي 2",
+   "availNote": "نون: متبقي 1",
    "ev": {
     "prev": 749,
     "min": 549,
@@ -8847,11 +8847,11 @@
    "store": "noon",
    "cat": "رياضة",
    "name": "دراجة تمارين ميراش",
-   "price": 1120,
+   "price": 1190,
    "was": 1599.99,
    "ref": 1190,
    "refKind": "history",
-   "verdict": "warn",
+   "verdict": "bad",
    "finding": "كان ١٬١٩٠ · سبق ونزل ٩٦٠",
    "url": "https://www.noon.com/saudi-ar/ZB8EC1DBD4FD02DC0BC94Z/p/",
    "avail": "low",
@@ -8905,15 +8905,15 @@
    "store": "noon",
    "cat": "إلكترونيات",
    "name": "GO27Q24A 26.7-Inch QD-OLED QHD",
-   "price": 1299,
+   "price": 1399,
    "was": 1999,
    "ref": 1699,
    "refKind": "history",
    "verdict": "ok",
    "finding": "كان ١٬٦٩٩ · أقل سعر مسجل · «قبل» ١٬٩٩٩ لم يُسجّل",
    "url": "https://www.noon.com/saudi-ar/N72918717V/p/",
-   "avail": "low",
-   "availNote": "نون: متبقي 3",
+   "avail": "in",
+   "availNote": "",
    "ev": {
     "prev": 1699,
     "min": 1349,
@@ -8934,15 +8934,15 @@
    "store": "noon",
    "cat": "إلكترونيات",
    "name": "آيفون 16 بلس 128 جيجا بايت وردي 5G مع فيس تايم",
-   "price": 3388,
+   "price": 3477,
    "was": 4199,
    "ref": 3699,
    "refKind": "history",
-   "verdict": "ok",
+   "verdict": "warn",
    "finding": "كان ٣٬٦٩٩",
    "url": "https://www.noon.com/saudi-ar/N70105524V/p/",
    "avail": "low",
-   "availNote": "نون: متبقي 1",
+   "availNote": "نون: متبقي 2",
    "ev": {
     "prev": 3699,
     "min": 3314,
@@ -8969,8 +8969,8 @@
    "verdict": "ok",
    "finding": "كان ٤٩ · أقل سعر مسجل · «قبل» ٣٧٠ لم يُسجّل",
    "url": "https://www.noon.com/saudi-ar/ZC1EA13CB6971A1D8DDB3Z/p/",
-   "avail": "low",
-   "availNote": "نون: متبقي 3",
+   "avail": "ended",
+   "availNote": "نون: عاد السعر إلى ٤٩ — انتهى العرض",
    "ev": {
     "prev": 49,
     "min": 27.51,
@@ -8998,8 +8998,8 @@
    "verdict": "warn",
    "finding": "كان ١٧٨ · سبق ونزل ٨٩ · «قبل» ٥٩٩ لم يُسجّل",
    "url": "https://www.noon.com/saudi-ar/Z1BB8499CB9A03C559F00Z/p/",
-   "avail": "low",
-   "availNote": "نون: متبقي 3",
+   "avail": "ended",
+   "availNote": "نون: عاد السعر إلى ١٧٩ — انتهى العرض",
    "ev": {
     "prev": 177.97,
     "min": 89.37,
@@ -9056,8 +9056,8 @@
    "verdict": "bad",
    "finding": "كان ٧٩ · أقل سعر مسجل · «قبل» ٤٩٩ لم يُسجّل",
    "url": "https://www.noon.com/saudi-ar/ZE2F89FEA2CC952B27743Z/p/",
-   "avail": "low",
-   "availNote": "نون: متبقي 3",
+   "avail": "ended",
+   "availNote": "نون: عاد السعر إلى ٧٩ — انتهى العرض",
    "ev": {
     "prev": 79.34,
     "min": 74.99,
@@ -9114,7 +9114,7 @@
    "finding": "كان ١٥٥ · أقل سعر مسجل · «قبل» ٥٩٩ لم يُسجّل",
    "url": "https://www.noon.com/saudi-ar/ZD94A5DA6F528685B59D3Z/p/",
    "avail": "low",
-   "availNote": "نون: متبقي 2",
+   "availNote": "نون: متبقي 1",
    "ev": {
     "prev": 155,
     "min": 115.5,
@@ -9315,7 +9315,7 @@
    "finding": "كان ٢٬٩٥٥ · أقل سعر مسجل · «قبل» ٣٬٥٩٩ لم يُسجّل",
    "url": "https://www.noon.com/saudi-ar/N70369361V/p/",
    "avail": "low",
-   "availNote": "نون: متبقي 2",
+   "availNote": "نون: متبقي 1",
    "ev": {
     "prev": 2955,
     "min": 2749,
@@ -9480,7 +9480,7 @@
    "store": "noon",
    "cat": "المنزل",
    "name": "بيسل SpotClean HydroSteam 3700E – مكنسة محمولة بتقنية Hydrosteam للتنظيف بقوة البخار، تزيل",
-   "price": 928,
+   "price": 908,
    "was": 1799,
    "ref": 1229,
    "refKind": "history",
@@ -9800,8 +9800,8 @@
    "verdict": "ok",
    "finding": "كان ٥٠٩ · أقل سعر مسجل · «قبل» ١٬٢٧٠ لم يُسجّل",
    "url": "https://www.noon.com/saudi-ar/Z2F14B2D09DE217BC3795Z/p/",
-   "avail": "low",
-   "availNote": "نون: متبقي 3",
+   "avail": "ended",
+   "availNote": "نون: عاد السعر إلى ٥٠٩ — انتهى العرض",
    "ev": {
     "prev": 508.75,
     "min": 438.76,
@@ -9820,15 +9820,15 @@
    "store": "noon",
    "cat": "رياضة",
    "name": "أديداس ميتالبون 2026",
-   "price": 915,
+   "price": 959,
    "was": 2920,
    "ref": 967,
    "refKind": "history",
-   "verdict": "warn",
+   "verdict": "bad",
    "finding": "كان ٩٦٧ · «قبل» ٢٬٩٢٠ لم يُسجّل",
    "url": "https://www.noon.com/saudi-ar/Z628E5BB967EC0F340B14Z/p/",
-   "avail": "low",
-   "availNote": "نون: متبقي 3",
+   "avail": "in",
+   "availNote": "",
    "ev": {
     "prev": 967,
     "min": 879,
@@ -9854,8 +9854,8 @@
    "verdict": "warn",
    "finding": "كان ٥٩٩ · «قبل» ٢٬٢٠٠ لم يُسجّل",
    "url": "https://www.noon.com/saudi-ar/N70244943V/p/",
-   "avail": "low",
-   "availNote": "نون: لم يُفحص (حجب مؤقت)",
+   "avail": "ended",
+   "availNote": "نون: عاد السعر إلى ٥٩٩ — انتهى العرض",
    "ev": {
     "prev": 598.99,
     "min": 532.7,
@@ -9865,7 +9865,7 @@
     "url": "https://www.kanbkam.com/sa/ar/p-N70244943V"
    },
    "firstSeen": "2026-11-26",
-   "lastChecked": "2026-11-28",
+   "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/Z7ACE22AE2BD9B14CA84CZ/45/_/1773744090/f7f4fa4b-8001-4e4c-888a-78c4c7b3d584.jpg?width=400",
    "name_en": "Egg Electric Scooter with Basket for kids | Electric Scooter | Electric Scooter with Seat"
   },
@@ -9881,8 +9881,8 @@
    "verdict": "ok",
    "finding": "كان ٢٢٣ · أقل سعر مسجل · «قبل» ٢٬١٧٠ لم يُسجّل",
    "url": "https://www.noon.com/saudi-ar/Z5C3DB75DE92C307F97FAZ/p/",
-   "avail": "low",
-   "availNote": "نون: لم يُفحص (حجب مؤقت)",
+   "avail": "ended",
+   "availNote": "نون: عاد السعر إلى ٢٢٣ — انتهى العرض",
    "ev": {
     "prev": 222.65,
     "min": 178.37,
@@ -9892,7 +9892,7 @@
     "url": "https://www.kanbkam.com/sa/ar/p-Z5C3DB75DE92C307F97FAZ"
    },
    "firstSeen": "2026-11-26",
-   "lastChecked": "2026-11-28",
+   "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/Z5C3DB75DE92C307F97FAZ/45/_/1779465338/dba6d2a8-392f-4c98-93d0-781ce7a57ad0.jpg?width=400",
    "name_en": "Yonex Astrox Lite 37i Black Strung Badminton Racquet with Full Cover – Lightweight High-Power Frame for Fast"
   },
@@ -9908,8 +9908,8 @@
    "verdict": "ok",
    "finding": "كان ٩٤ · أقل سعر مسجل · «قبل» ٥٢٠ لم يُسجّل",
    "url": "https://www.noon.com/saudi-ar/ZD3BFCCF2D218C7F09CB7Z/p/",
-   "avail": "low",
-   "availNote": "نون: لم يُفحص (حجب مؤقت)",
+   "avail": "ended",
+   "availNote": "نون: عاد السعر إلى ٩٤ — انتهى العرض",
    "ev": {
     "prev": 93.8,
     "min": 82.1,
@@ -9919,7 +9919,7 @@
     "url": "https://www.kanbkam.com/sa/ar/p-ZD3BFCCF2D218C7F09CB7Z"
    },
    "firstSeen": "2026-11-26",
-   "lastChecked": "2026-11-28",
+   "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/ZD3BFCCF2D218C7F09CB7Z/45/_/1779465304/1aaa637c-4518-424f-858b-bc2a578cc75f.jpg?width=400",
    "name_en": "Yonex Stylish Badminton Kit Bag – 6 Racquet Capacity Sports Bag with Double Zipper Main Compartment"
   },
@@ -9935,8 +9935,8 @@
    "verdict": "warn",
    "finding": "كان ٩٢ · أقل سعر مسجل · «قبل» ٤٢٠ لم يُسجّل",
    "url": "https://www.noon.com/saudi-ar/ZEA179C71F71AE7D62F31Z/p/",
-   "avail": "low",
-   "availNote": "نون: متبقي 1",
+   "avail": "oos",
+   "availNote": "نون: نفد المخزون — لا يوجد زر «أضف إلى السلة»",
    "ev": {
     "prev": 92,
     "min": 87.11,
@@ -9955,7 +9955,7 @@
    "store": "noon",
    "cat": "إلكترونيات",
    "name": "مكبر صوت ساوند بار إل جي دولبي أتموس 5.1.3 قناة",
-   "price": 1889,
+   "price": 2099,
    "was": 3999,
    "ref": 2299,
    "refKind": "history",
@@ -9963,7 +9963,7 @@
    "finding": "كان ٢٬٢٩٩ · سبق ونزل ١٬٤٩٩ · «قبل» ٣٬٩٩٩ لم يُسجّل",
    "url": "https://www.noon.com/saudi-ar/N70253145V/p/",
    "avail": "in",
-   "availNote": "نون: لم يُفحص (حجب مؤقت)",
+   "availNote": "",
    "ev": {
     "prev": 2299,
     "min": 1499,
@@ -9973,7 +9973,7 @@
     "url": "https://www.kanbkam.com/sa/ar/p-N70253145V"
    },
    "firstSeen": "2026-11-26",
-   "lastChecked": "2026-11-28",
+   "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/Z5FFAD4B14CBE638EC270Z/45/_/1780306449/da23ce8f-8f58-42ee-a290-20a15043e5f1.jpg?width=400",
    "name_en": "LG Home Theater Soundbar with Dolby Atmos® and Rear Speakers, 5.1.3 channel"
   },
@@ -9990,7 +9990,7 @@
    "finding": "كان ٦٢٩ · أقل سعر مسجل · «قبل» ٢٬٥٩٩ لم يُسجّل",
    "url": "https://www.noon.com/saudi-ar/ZD87AFEC1AC714B9F28CEZ/p/",
    "avail": "ended",
-   "availNote": "نون: لم يُفحص (حجب مؤقت)",
+   "availNote": "نون: عاد السعر إلى ٦٢٩ — انتهى العرض",
    "ev": {
     "prev": 629,
     "min": 439,
@@ -10000,7 +10000,7 @@
     "url": "https://www.kanbkam.com/sa/ar/p-ZD87AFEC1AC714B9F28CEZ"
    },
    "firstSeen": "2026-11-26",
-   "lastChecked": "2026-11-28",
+   "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/ZD87AFEC1AC714B9F28CEZ/45/_/1783540214/c59ccd56-c0c3-400b-9f71-f30a6cdc0663.jpg?width=400",
    "name_en": "ELNADA HOME Round lounge chair, Swedish wood"
   },
@@ -10017,7 +10017,7 @@
    "finding": "كان ١٬٤٣٠ · أقل سعر مسجل · «قبل» ٢٬٠٩٩ لم يُسجّل",
    "url": "https://www.noon.com/saudi-ar/N70358135V/p/",
    "avail": "low",
-   "availNote": "نون: لم يُفحص (حجب مؤقت)",
+   "availNote": "نون: متبقي 3",
    "ev": {
     "prev": 1430,
     "min": 1319,
@@ -10027,7 +10027,7 @@
     "url": "https://www.kanbkam.com/sa/ar/p-N70358135V"
    },
    "firstSeen": "2026-11-26",
-   "lastChecked": "2026-11-28",
+   "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/ZDDE2EDE1D1361A0D0EE4Z/45/_/1779705194/31885119-40c9-4b28-84e6-bb148f4f1bdf.jpg?width=400",
    "name_en": "Infinix Note 60 Pro Dual SIM 5G Smartphone 12GB RAM 256GB Mist Titanium - Middle East Version"
   },
@@ -10044,7 +10044,7 @@
    "finding": "كان ٤٩٩ · أقل سعر مسجل",
    "url": "https://www.noon.com/saudi-ar/Z229ADB959785DB8D5838Z/p/",
    "avail": "low",
-   "availNote": "نون: لم يُفحص (حجب مؤقت)",
+   "availNote": "نون: متبقي 3",
    "ev": {
     "prev": 499,
     "min": 499,
@@ -10055,7 +10055,7 @@
    },
    "model": "JM8396",
    "firstSeen": "2026-11-26",
-   "lastChecked": "2026-11-28",
+   "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/Z229ADB959785DB8D5838Z/45/_/1779953704/4f0d8fae-854a-4176-9793-d969286f857c.jpg?width=400",
    "name_en": "Adidas Argentina 26 Home Jersey"
   },
@@ -10071,8 +10071,8 @@
    "verdict": "warn",
    "finding": "كان ٣٦٩ · سبق ونزل ٢٤٠ · «قبل» ٩٣٠ لم يُسجّل",
    "url": "https://www.noon.com/saudi-ar/N31126632A/p/",
-   "avail": "in",
-   "availNote": "نون: لم يُفحص (حجب مؤقت)",
+   "avail": "ended",
+   "availNote": "نون: عاد السعر إلى ٣٧٠ — انتهى العرض",
    "ev": {
     "prev": 369,
     "min": 239.5,
@@ -10083,7 +10083,7 @@
    },
    "model": "10382A",
    "firstSeen": "2026-11-26",
-   "lastChecked": "2026-11-28",
+   "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/ZBB8AF600AB9994473B38Z/45/_/1779095149/b70651aa-b6e3-4c2d-9007-368442604a43.jpg?width=400",
    "name_en": "Yves Saint Laurent Libre Eau De Parfum 90ml"
   },
@@ -10100,7 +10100,7 @@
    "finding": "كان ٥٬٤٩٩ · أقل سعر مسجل · «قبل» ٢٦٬٣١٦ لم يُسجّل",
    "url": "https://www.noon.com/saudi-ar/N70188431V/p/",
    "avail": "low",
-   "availNote": "نون: لم يُفحص (حجب مؤقت)",
+   "availNote": "نون: متبقي 3",
    "ev": {
     "prev": 5499,
     "min": 3999,
@@ -10111,7 +10111,7 @@
    },
    "model": "65C8K",
    "firstSeen": "2026-11-26",
-   "lastChecked": "2026-11-28",
+   "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/Z759620F5889E40C61A91Z/45/_/1779345108/721bd5f4-f406-4bba-a59b-40c21d45db6f.jpg?width=400",
    "name_en": "TCL 65 Inch Smart TV 4K QD-Mini LED Gaming Google TV, 144Hz Native Refresh Rate"
   },
@@ -10128,7 +10128,7 @@
    "finding": "كان ٣٬٩٩٩ · سبق ونزل ٢٬٩٩٩ · «قبل» ٥٬٣٩٩ لم يُسجّل",
    "url": "https://www.noon.com/saudi-ar/N70248344V/p/",
    "avail": "low",
-   "availNote": "نون: لم يُفحص (حجب مؤقت)",
+   "availNote": "نون: متبقي 3",
    "ev": {
     "prev": 3999,
     "min": 2999,
@@ -10139,7 +10139,7 @@
    },
    "model": "85E7Q",
    "firstSeen": "2026-11-26",
-   "lastChecked": "2026-11-28",
+   "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/ZCA747ED29767ACA0C7AFZ/45/_/1795702430/6ae88ade-5a69-4798-a3aa-b6f5404cce47.jpg?width=400",
    "name_en": "Hisense 85 Inch QLED 4K Smart TV 85E7Q, HSR 120Hz Quantum Dot Colour, Dolby Vision.Atmos, Game Mode Plus"
   },
@@ -10156,7 +10156,7 @@
    "finding": "كان ٥٬٥٩٩ · «قبل» ١٨٬٣٩٩ لم يُسجّل",
    "url": "https://www.noon.com/saudi-ar/N70098449V/p/",
    "avail": "low",
-   "availNote": "نون: لم يُفحص (حجب مؤقت)",
+   "availNote": "نون: متبقي 1",
    "ev": {
     "prev": 5599,
     "min": 4799,
@@ -10167,7 +10167,7 @@
    },
    "model": "UA98DU9000UXSA",
    "firstSeen": "2026-11-26",
-   "lastChecked": "2026-11-28",
+   "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/Z878DA7372EF8D9AE804AZ/45/_/1772180702/df51468e-2c05-4751-8e05-11a44284e651.jpg?width=400",
    "name_en": "Samsung 98 Inch UHD 4K Display Smart TV | Supersize Picture Enhancer | Motion Xcelerator | 100HZ"
   },
@@ -10212,7 +10212,7 @@
    "finding": "كان ٩٤٩ · أقل سعر مسجل · «قبل» ٩٩٩ لم يُسجّل",
    "url": "https://www.noon.com/saudi-ar/Z06F964E1DD5C7052F277Z/p/",
    "avail": "low",
-   "availNote": "نون: لم يُفحص (حجب مؤقت)",
+   "availNote": "نون: متبقي 3",
    "ev": {
     "prev": 949,
     "min": 499,
@@ -10223,7 +10223,7 @@
    },
    "model": "AF0089B",
    "firstSeen": "2026-11-26",
-   "lastChecked": "2026-11-28",
+   "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/Z06F964E1DD5C7052F277Z/45/1764581277/2540ee6d-eb27-40a1-8378-86c533e33a76.jpg?width=400",
    "name_en": "AnneFish Ergonomic Office Chair with Footrest Large Executive Cloud Swivel Desk Chair High Back Height"
   },
@@ -10232,15 +10232,15 @@
    "store": "noon",
    "cat": "إلكترونيات",
    "name": "سامسونج جالاكسي S26 ألترا ثنائي الشريحة أزرق سماوي 12 جيجابايت رام 256 جيجابايت 5G",
-   "price": 3549,
+   "price": 3775,
    "was": 5499,
    "ref": 3811,
    "refKind": "history",
-   "verdict": "warn",
+   "verdict": "bad",
    "finding": "كان ٣٬٨١١ · أقل سعر مسجل",
    "url": "https://www.noon.com/saudi-ar/N70283854V/p/",
    "avail": "low",
-   "availNote": "نون: لم يُفحص (حجب مؤقت)",
+   "availNote": "نون: متبقي 3",
    "ev": {
     "prev": 3811,
     "min": 3549,
@@ -10251,7 +10251,7 @@
    },
    "model": "SM-S948BLBIMEA",
    "firstSeen": "2026-11-26",
-   "lastChecked": "2026-11-28",
+   "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/Z1AFF0028F7CAFB8919B1Z/45/_/1781074721/79895698-d6a6-4c46-adfd-fef825392448.jpg?width=400",
    "name_en": "Samsung Galaxy S26 Ultra Dual SIM Sky Blue 12GB RAM 256GB 5G - Middle East Version"
   },
@@ -10268,7 +10268,7 @@
    "finding": "كان ١٬٩٩٩ · سبق ونزل ١٬٥٩٩ · «قبل» ٤٬٢٩٩ لم يُسجّل",
    "url": "https://www.noon.com/saudi-ar/N53420402A/p/",
    "avail": "low",
-   "availNote": "نون: لم يُفحص (حجب مؤقت)",
+   "availNote": "نون: متبقي 2",
    "ev": {
     "prev": 1999,
     "min": 1599,
@@ -10279,7 +10279,7 @@
    },
    "model": "NIK70MEU4STN",
    "firstSeen": "2026-11-26",
-   "lastChecked": "2026-11-28",
+   "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/ZDD8A789588132F9546C3Z/45/_/1790692955/31eb50fe-076a-4227-8a7b-10a623467553.jpg?width=400",
    "name_en": "NIKAI 70 Inch Smart TV, 4K Ultra HDR, LED WebOS Platinum Series, 60Hz, Magic Remote, Cinema Screen Design"
   },
@@ -10295,8 +10295,8 @@
    "verdict": "warn",
    "finding": "كان ٢٬٢٩٩ · سبق ونزل ١٬٨٨٨ · «قبل» ٣٬٩٩٩ لم يُسجّل",
    "url": "https://www.noon.com/saudi-ar/N70253144V/p/",
-   "avail": "in",
-   "availNote": "نون: لم يُفحص (حجب مؤقت)",
+   "avail": "ended",
+   "availNote": "نون: عاد السعر إلى ٢٬٢٩٩ — انتهى العرض",
    "ev": {
     "prev": 2299,
     "min": 1888,
@@ -10307,7 +10307,7 @@
    },
    "model": "S90TR.DSAUELK",
    "firstSeen": "2026-11-26",
-   "lastChecked": "2026-11-28",
+   "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/Z43ADC82C8EA4A54DD449Z/45/_/1780306595/6f84c462-b455-406f-8634-e719e47f49bc.jpg?width=400",
    "name_en": "LG Home Theater Soundbar with Dolby Atmos® and Rear Speakers, 7.1.3 channel"
   },
@@ -10324,7 +10324,7 @@
    "finding": "كان ١٬٣٩٩ · أقل سعر مسجل · «قبل» ٢٬٩٩٩ لم يُسجّل",
    "url": "https://www.noon.com/saudi-ar/N53413845A/p/",
    "avail": "low",
-   "availNote": "نون: لم يُفحص (حجب مؤقت)",
+   "availNote": "نون: متبقي 3",
    "ev": {
     "prev": 1399,
     "min": 1199,
@@ -10334,7 +10334,7 @@
     "url": "https://www.kanbkam.com/sa/ar/p-N53413845A"
    },
    "firstSeen": "2026-11-26",
-   "lastChecked": "2026-11-28",
+   "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/Z75BCF82FD91BEDB3ED07Z/45/_/1779094914/63df6f6b-38c6-427b-bf6b-f8d36495e0fe.jpg?width=400",
    "name_en": "251 environmental Speakers Bose 251 Environmental Speakers Black"
   },
@@ -10351,7 +10351,7 @@
    "finding": "كان ١٬١٩٩ · سبق ونزل ٩٩٩ · «قبل» ١٬٦٩٩ لم يُسجّل",
    "url": "https://www.noon.com/saudi-ar/N70174849V/p/",
    "avail": "low",
-   "availNote": "نون: لم يُفحص (حجب مؤقت)",
+   "availNote": "نون: متبقي 3",
    "ev": {
     "prev": 1199,
     "min": 999,
@@ -10362,7 +10362,7 @@
    },
    "model": "XL5T",
    "firstSeen": "2026-11-26",
-   "lastChecked": "2026-11-28",
+   "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/Z2F1C3280D639D24A05F4Z/45/_/1780306502/d4a98713-d151-4b86-a25e-0cd09cd69993.jpg?width=400",
    "name_en": "LG, XBOOM XL5T Party Speaker, Booming Base, Party Lighting, Bluetooth, USB, Black XL5T Black"
   },
@@ -10379,7 +10379,7 @@
    "finding": "كان ٢٥٩ · أقل سعر مسجل · «قبل» ٥٠٠ لم يُسجّل",
    "url": "https://www.noon.com/saudi-ar/Z44F64FD9B250E2A41526Z/p/",
    "avail": "oos",
-   "availNote": "نون: لم يُفحص (حجب مؤقت)",
+   "availNote": "نون: نفد المخزون — لا يوجد زر «أضف إلى السلة»",
    "ev": {
     "prev": 259,
     "min": 189,
@@ -10389,7 +10389,7 @@
     "url": "https://www.kanbkam.com/sa/ar/p-Z44F64FD9B250E2A41526Z"
    },
    "firstSeen": "2026-11-26",
-   "lastChecked": "2026-11-28",
+   "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/Z44F64FD9B250E2A41526Z/45/1754443334/55a938d1-53b6-48f4-9fa4-da4e37767f0a.jpg?width=400",
    "name_en": "Naturehike Self-inflating Air bed, 450 Kg Weight Capacity Blow Up Mattress, 40cm Heightening"
   },
@@ -10405,8 +10405,8 @@
    "verdict": "warn",
    "finding": "كان ٤٣١ · «قبل» ١٬٠٢١ لم يُسجّل",
    "url": "https://www.noon.com/saudi-ar/Z9084DBDA0CAFC7FFBB5BZ/p/",
-   "avail": "low",
-   "availNote": "نون: لم يُفحص (حجب مؤقت)",
+   "avail": "in",
+   "availNote": "",
    "ev": {
     "prev": 431,
     "min": 384,
@@ -10416,7 +10416,7 @@
     "url": "https://www.kanbkam.com/sa/ar/p-Z9084DBDA0CAFC7FFBB5BZ"
    },
    "firstSeen": "2026-11-26",
-   "lastChecked": "2026-11-28",
+   "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/Z9084DBDA0CAFC7FFBB5BZ/45/1757071017/7627d64f-c746-4a71-8649-a6ed277fd8ad.jpg?width=400",
    "name_en": "HOLLUDLE Ergonomic Mesh Office Chair - 3D Adjustable Lumbar Support & 3D Armrests, V-Shaped Back"
   },
@@ -10461,7 +10461,7 @@
    "finding": "كان ٨٬٢٩٩ · أقل سعر مسجل · «قبل» ١٢٬٠٣٤ لم يُسجّل",
    "url": "https://www.noon.com/saudi-ar/N70398325V/p/",
    "avail": "low",
-   "availNote": "نون: لم يُفحص (حجب مؤقت)",
+   "availNote": "نون: متبقي 3",
    "ev": {
     "prev": 8299,
     "min": 6299,
@@ -10472,7 +10472,7 @@
    },
    "model": "OLED65C66LA-AMAG",
    "firstSeen": "2026-11-27",
-   "lastChecked": "2026-11-28",
+   "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/Z10B886B026CE1526BE34Z/45/_/1795669053/64ee7168-8e8f-4068-9731-4541f7aae7bf.jpg?width=400",
    "name_en": "LG 65-inch OLED evo C6 4K Smart TV (2026) | 165Hz | Alpha 11 AI Processor Gen3 | Dolby Vision & Atmos"
   },
@@ -10488,8 +10488,8 @@
    "verdict": "ok",
    "finding": "كان ٣٬٢٤٩ · أقل سعر مسجل · «قبل» ٤٬٦٩٩ لم يُسجّل",
    "url": "https://www.noon.com/saudi-ar/N70366891V/p/",
-   "avail": "low",
-   "availNote": "نون: لم يُفحص (حجب مؤقت)",
+   "avail": "ended",
+   "availNote": "نون: عاد السعر إلى ٣٬٢٤٩ — انتهى العرض",
    "ev": {
     "prev": 3249,
     "min": 2689,
@@ -10500,7 +10500,7 @@
    },
    "model": "M1407KA-AI516G512GSRW",
    "firstSeen": "2026-11-27",
-   "lastChecked": "2026-11-28",
+   "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/ZCF549ADF9949D0FB5C3DZ/45/_/1779791683/d4a53881-55e6-487d-8ce3-6621deb94a88.jpg?width=400",
    "name_en": "ASUS Vivobook 14 Laptop With 14 Inch WUXGA (1920x1080) Display"
   },
@@ -10517,7 +10517,7 @@
    "finding": "كان ٢٬٤٩٩ · أقل سعر مسجل · «قبل» ٤٬٣٩٩ لم يُسجّل",
    "url": "https://www.noon.com/saudi-ar/N70214260V/p/",
    "avail": "low",
-   "availNote": "نون: لم يُفحص (حجب مؤقت)",
+   "availNote": "نون: متبقي 3",
    "ev": {
     "prev": 2499,
     "min": 2299,
@@ -10528,7 +10528,7 @@
    },
    "model": "K-75S21DM2",
    "firstSeen": "2026-11-27",
-   "lastChecked": "2026-11-28",
+   "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/Z321D61D6968B0993B48CZ/45/_/1780466937/612a8f31-3e7b-4016-af48-78c1a22f1660.jpg?width=400",
    "name_en": "Sony BRAVIA 2 – 75 inch 4K Smart Google TV (2025 Model) with XR Processor 60Hz K-75S21DM2 Black"
   },
@@ -10544,8 +10544,8 @@
    "verdict": "warn",
    "finding": "كان ٦٩٩ · أقل سعر مسجل · «قبل» ١٬٢٩٩ لم يُسجّل",
    "url": "https://www.noon.com/saudi-ar/N70176854V/p/",
-   "avail": "low",
-   "availNote": "نون: لم يُفحص (حجب مؤقت)",
+   "avail": "in",
+   "availNote": "",
    "ev": {
     "prev": 699,
     "min": 649,
@@ -10556,7 +10556,7 @@
    },
    "model": "HW-B750F/SA",
    "firstSeen": "2026-11-27",
-   "lastChecked": "2026-11-28",
+   "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/ZC15EB3A9DF78985B80BBZ/45/_/1787117196/4b0c9fdd-0f06-489d-914b-9591779170fa.jpg?width=400",
    "name_en": "2025 B750F B-Series Dolby Wireless 5.1ch Soundbar | Samsung Saudi Arabia HW-B750F/SA black"
   },
@@ -10573,7 +10573,7 @@
    "finding": "كان ٢٬٢٨٩ · أقل سعر مسجل",
    "url": "https://www.noon.com/saudi-ar/N53370753A/p/",
    "avail": "low",
-   "availNote": "نون: لم يُفحص (حجب مؤقت)",
+   "availNote": "نون: متبقي 3",
    "ev": {
     "prev": 2289,
     "min": 2149,
@@ -10584,7 +10584,7 @@
    },
    "model": "D2426",
    "firstSeen": "2026-11-27",
-   "lastChecked": "2026-11-28",
+   "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/Z0ED61EFDE597DA9B82CAZ/45/_/1777376417/7e3aca9a-0575-432c-91a0-dd5ffd4d3104.jpg?width=400",
    "name_en": "Anker Nebula Capsule 3 Laser 1080p, Smart, Wi-Fi, Mini Projector, Black, Portable Projector, Dolby Digital"
   },
@@ -10601,7 +10601,7 @@
    "finding": "كان ٣٥٩ · أقل سعر مسجل · «قبل» ٧٩٩ لم يُسجّل",
    "url": "https://www.noon.com/saudi-ar/N53394861A/p/",
    "avail": "oos",
-   "availNote": "نون: لم يُفحص (حجب مؤقت)",
+   "availNote": "نون: نفد المخزون — لا يوجد زر «أضف إلى السلة»",
    "ev": {
     "prev": 359,
     "min": 298.95,
@@ -10611,7 +10611,7 @@
     "url": "https://www.kanbkam.com/sa/ar/p-N53394861A"
    },
    "firstSeen": "2026-11-27",
-   "lastChecked": "2026-11-28",
+   "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/ZDF9D421C4D694648FC80Z/45/_/1780467246/95882975-ca28-48fc-985e-408440c696dd.jpg?width=400",
    "name_en": "Soundcore by Anker Space Q45 Adaptive Noise Cancelling Headphones, Reduce Noise By Up to 98%"
   },
@@ -10665,8 +10665,8 @@
     "url": "https://www.kanbkam.com/sa/ar/p-Z0B76638E28C4576CA6B5Z"
    },
    "firstSeen": "2026-11-27",
-   "availNote": "نون: لم يُفحص (حجب مؤقت)",
-   "lastChecked": "2026-11-28",
+   "availNote": "نون: متبقي 1",
+   "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/Z0B76638E28C4576CA6B5Z/45/1756225640/e0d49248-7e39-4949-988a-afc7746af214.jpg?width=400",
    "name_en": "Aram A traditional Sadu shirt with an elegant design for Saudi National Day"
   },
@@ -10693,8 +10693,8 @@
    },
    "model": "AS6550SDE",
    "firstSeen": "2026-11-27",
-   "availNote": "نون: لم يُفحص (حجب مؤقت)",
-   "lastChecked": "2026-11-28",
+   "availNote": "نون: متبقي 3",
+   "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/ZE3E1392B24D113139BCEZ/45/_/1779791704/25dfe710-3b99-44cc-8eb9-b934116fd629.jpg?width=400",
    "name_en": "BaByliss Air Wand 3-in-1 Hair Dryer Straightener And Hot Air Brush with Ion Technology And High-Speed Digital"
   },
@@ -10710,7 +10710,7 @@
    "verdict": "bad",
    "finding": "كان ١٩٩ · أقل سعر مسجل · «قبل» ٧٢٩ لم يُسجّل",
    "url": "https://www.noon.com/saudi-ar/Z0C4E65BFBC6B8E469D34Z/p/",
-   "avail": "low",
+   "avail": "ended",
    "ev": {
     "prev": 199,
     "min": 179.99,
@@ -10721,8 +10721,8 @@
    },
    "model": "RIS81511",
    "firstSeen": "2026-11-27",
-   "availNote": "نون: لم يُفحص (حجب مؤقت)",
-   "lastChecked": "2026-11-28",
+   "availNote": "نون: عاد السعر إلى ١٩٩ — انتهى العرض",
+   "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/Z0C4E65BFBC6B8E469D34Z/45/_/1795058682/df2136ea-a85b-4218-8927-65cea937bfca.jpg?width=400",
    "name_en": "Gonice Pack Of 2 Electric Hands Free Wearable Breast Pump With 30 Pcs Breastmilk Storage Bags"
   },
@@ -10749,8 +10749,8 @@
    },
    "model": "CO-24011",
    "firstSeen": "2026-11-27",
-   "availNote": "نون: لم يُفحص (حجب مؤقت)",
-   "lastChecked": "2026-11-28",
+   "availNote": "نون: متبقي 1",
+   "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/Z1DE27BD035EEC208BC0CZ/45/_/1786802747/646350ab-5409-49f9-857f-47e5b89316ce.jpg?width=400",
    "name_en": "Cady One gaming chair Adjustable electronic sports, leather office computer chair, comfortable gaming chair"
   },
@@ -10777,8 +10777,8 @@
    },
    "model": "IKK1",
    "firstSeen": "2026-11-27",
-   "availNote": "نون: لم يُفحص (حجب مؤقت)",
-   "lastChecked": "2026-11-28",
+   "availNote": "نون: متبقي 3",
+   "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/Z8A7A47DF0E17E99F1DC3Z/45/_/1786392435/9dfbb730-4aa0-4c8d-b0e8-8d33d0939da6.jpg?width=400",
    "name_en": "ALMUFARREJ Gaming Chair – Premium Ergonomic Design for Long Sessions, Professional Use, and All Ages"
   },
@@ -10805,8 +10805,8 @@
    },
    "model": "85C6K PRO",
    "firstSeen": "2026-11-27",
-   "availNote": "نون: لم يُفحص (حجب مؤقت)",
-   "lastChecked": "2026-11-28",
+   "availNote": "نون: متبقي 3",
+   "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/Z5C1A39AD4269AFF94DC7Z/45/_/1791192261/37603838-13f0-4ae9-be60-56683e477444.jpg?width=400",
    "name_en": "TCL 85 inch C6K Pro Premium QD-MiniLED TV, Google TV, 4K UHD, 144Hz Native Refresh Rate, Ultra Slim Design"
   },
@@ -10833,8 +10833,8 @@
    },
    "model": "QA65S85FAEXSA",
    "firstSeen": "2026-11-27",
-   "availNote": "نون: لم يُفحص (حجب مؤقت)",
-   "lastChecked": "2026-11-28",
+   "availNote": "نون: عاد السعر إلى ٥٬٥٠٠ — انتهى العرض",
+   "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/ZD92ECC4FB0108CED0EDCZ/45/_/1772180744/e444ff83-43ed-48cf-90ec-6763a1d46dfa.jpg?width=400",
    "name_en": "65 Inch Samsung OLED TV, 4K AI Upscaling, 120Hz, Operating System Tizen, Anti-Reflection, Dolby Atmos"
   },
@@ -10860,8 +10860,8 @@
     "url": "https://www.kanbkam.com/sa/ar/p-N70211465V"
    },
    "firstSeen": "2026-11-27",
-   "availNote": "نون: لم يُفحص (حجب مؤقت)",
-   "lastChecked": "2026-11-28",
+   "availNote": "نون: متبقي 3",
+   "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/Z89B9D1453263B2B2EBC0Z/45/_/1779094477/5245f187-f6a6-4434-92bd-edf2eadf0506.jpg?width=400",
    "name_en": "Apple iPhone 17 Pro Max 256 GB (eSIM only) Cosmic Orange 5G With FaceTime - International Version"
   },
@@ -10916,8 +10916,8 @@
    },
    "model": "RT26W2NK",
    "firstSeen": "2026-11-27",
-   "availNote": "نون: لم يُفحص (حجب مؤقت)",
-   "lastChecked": "2026-11-28",
+   "availNote": "نون: متبقي 3",
+   "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/Z2B727F47D37FBCFE9BEFZ/45/_/1779345100/111952da-0115-4007-9844-c8b7d564429e.jpg?width=400",
    "name_en": "Hisense Double Door Refrigerator 5.4Cu.ft, Freezer 1.8Cu.ft, 203 L, No-Frost 203 L RT26W2NK Silver"
   },
@@ -10943,8 +10943,8 @@
     "url": "https://www.kanbkam.com/sa/ar/p-N70189410V"
    },
    "firstSeen": "2026-11-27",
-   "availNote": "نون: لم يُفحص (حجب مؤقت)",
-   "lastChecked": "2026-11-28",
+   "availNote": "نون: متبقي 3",
+   "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/Z08E650E34410C7D09E4BZ/45/_/1772091108/41e67c50-03a3-432d-985f-c8e0acc6ae6b.jpg?width=400",
    "name_en": "Samsung Galaxy Watch 8 44mm (Middle East Version) GPS Smartwatch, Everyday Health Coach, Cushion Design"
   },
@@ -10970,8 +10970,8 @@
     "url": "https://www.kanbkam.com/sa/ar/p-Z98DDBFE86B5890F178CBZ"
    },
    "firstSeen": "2026-11-27",
-   "availNote": "نون: لم يُفحص (حجب مؤقت)",
-   "lastChecked": "2026-11-28",
+   "availNote": "نون: نفد المخزون — لا يوجد زر «أضف إلى السلة»",
+   "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/Z98DDBFE86B5890F178CBZ/45/1759224350/26c52004-47a9-41e8-8599-2a548f8d5415.jpg?width=400",
    "name_en": "Roshen 4-piece winter single bed sheet set, soft velvet middle filling with plain fur, double-sided"
   },
@@ -10980,14 +10980,14 @@
    "store": "noon",
    "cat": "أزياء",
    "name": "حقيبة كاميرا بحزام مزدوج من النسيج",
-   "price": 227,
+   "price": 283,
    "was": 651,
    "ref": 407,
    "refKind": "history",
-   "verdict": "ok",
+   "verdict": "warn",
    "finding": "كان ٤٠٧ · أقل سعر مسجل · «قبل» ٦٥١ لم يُسجّل",
    "url": "https://www.noon.com/saudi-ar/ZACAD024EC10FB530D052Z/p/",
-   "avail": "in",
+   "avail": "low",
    "ev": {
     "prev": 407,
     "min": 227,
@@ -10998,8 +10998,8 @@
    },
    "model": "LV04F3165G2QP",
    "firstSeen": "2026-11-27",
-   "availNote": "نون: لم يُفحص (حجب مؤقت)",
-   "lastChecked": "2026-11-28",
+   "availNote": "نون: متبقي 1",
+   "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/ZACAD024EC10FB530D052Z/45/_/1772085001/4ba5617d-18cb-4591-bddd-03af22fb2412.jpg?width=400",
    "name_en": "CALVIN KLEIN Double Strap Camera Bag"
   },
@@ -11026,8 +11026,8 @@
    },
    "model": "RB3548 002/71 54-21",
    "firstSeen": "2026-11-27",
-   "availNote": "نون: لم يُفحص (حجب مؤقت)",
-   "lastChecked": "2026-11-28",
+   "availNote": "",
+   "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/Z8E1773FCECF62EFACBF9Z/45/_/1780929322/6dc1b3fb-2a2b-45d3-9f66-385a79f56b95.jpg?width=400",
    "name_en": "Ray-Ban Unisex Hexagonal Flat Lenses Sunglasses-Lens Size- 54Mm"
   },
@@ -11053,8 +11053,8 @@
     "url": "https://www.kanbkam.com/sa/ar/p-N70168607V"
    },
    "firstSeen": "2026-11-27",
-   "availNote": "نون: لم يُفحص (حجب مؤقت)",
-   "lastChecked": "2026-11-28",
+   "availNote": "نون: متبقي 1",
+   "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/Z6C3BBC81024B85C3C0BFZ/45/_/1779873468/d1fd7061-9ac5-4d91-8949-1b6d22cc5431.jpg?width=400",
    "name_en": "dyson Airwrap I.D. Multi-Styler And Dryer - Curly+Coily Vinca Blue/Topaz 533757-01 Vinca Blue/Topaz colour"
   },
@@ -11080,8 +11080,8 @@
     "url": "https://www.kanbkam.com/sa/ar/p-ZCADF06C713F86ADA9CE8Z"
    },
    "firstSeen": "2026-11-27",
-   "availNote": "نون: لم يُفحص (حجب مؤقت)",
-   "lastChecked": "2026-11-28",
+   "availNote": "نون: عاد السعر إلى ١٧٦ — انتهى العرض",
+   "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/ZCADF06C713F86ADA9CE8Z/45/_/1787498695/cf4c80ce-0be6-4986-8c2e-f8b63b26ff53.jpg?width=400",
    "name_en": "EzzySo Vibration Plate Exercise Machine Mini Full Body Vibration Platform Trainers for Home Use with"
   },
@@ -11108,8 +11108,8 @@
    },
    "model": "98Q7D PRO",
    "firstSeen": "2026-11-27",
-   "availNote": "نون: لم يُفحص (حجب مؤقت)",
-   "lastChecked": "2026-11-28",
+   "availNote": "نون: متبقي 1",
+   "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/ZEB6D081DBD63D5A93D85Z/45/_/1782816086/b160fe78-8b1f-476e-97e9-867eb3c5f5ac.jpg?width=400",
    "name_en": "TCL 98 Inch 4K SQD-Mini LED Google Smart TV, 144Hz Native Refresh Rate"
   },
@@ -11146,11 +11146,11 @@
    "store": "noon",
    "cat": "إلكترونيات",
    "name": "ماك بوك نيو شاشة 13 بوصة A18 برو، معالج 6 نواة، معالج رسومي 5 نواة، معالج عصبي",
-   "price": 2899,
+   "price": 2989,
    "was": 3399,
    "ref": 3131,
    "refKind": "history",
-   "verdict": "ok",
+   "verdict": "bad",
    "finding": "كان ٣٬١٣١",
    "url": "https://www.noon.com/saudi-ar/N70305948V/p/",
    "avail": "low",
@@ -11164,8 +11164,8 @@
    },
    "model": "MHFF4AB/A",
    "firstSeen": "2026-11-27",
-   "availNote": "نون: لم يُفحص (حجب مؤقت)",
-   "lastChecked": "2026-11-28",
+   "availNote": "نون: متبقي 1",
+   "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/ZA04159C118E39A70EF73Z/45/_/1779094835/c7f6dd3f-ad51-4908-9e8a-8cc6b8ed2094.jpg?width=400",
    "name_en": "Apple MacBook Neo | 13-Inch Display | A18 Pro, 6-core CPU, 5-core GPU, 16-core Neural Engine Processor"
   },
@@ -11192,8 +11192,8 @@
    },
    "model": "MX-ST50F/SA",
    "firstSeen": "2026-11-27",
-   "availNote": "نون: لم يُفحص (حجب مؤقت)",
-   "lastChecked": "2026-11-28",
+   "availNote": "نون: متبقي 2",
+   "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/Z56856ACF426875B58D17Z/45/_/1772090764/59defd4a-4899-44e4-a62a-620698fe30d7.jpg?width=400",
    "name_en": "Samsung Sound Tower, MX-ST50F Party Speaker, 240W High Power, Powerful Party Sound, Party Lights +"
   },
@@ -11220,8 +11220,8 @@
    },
    "model": "LB-P1",
    "firstSeen": "2026-11-28",
-   "availNote": "نون: لم يُفحص (حجب مؤقت)",
-   "lastChecked": "2026-11-28",
+   "availNote": "نون: عاد السعر إلى ٢٤٨ — انتهى العرض",
+   "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pnsku/N70045066V/45/_/1707382333/07285a96-01b8-445d-abd2-1155bc213a35.jpg?width=400",
    "name_en": "LaBelle Brush Pro – 2-in-1 Hair Dryer & Straightener | Black Black"
   },
@@ -11247,8 +11247,8 @@
     "url": "https://www.kanbkam.com/sa/ar/p-N19737052A"
    },
    "firstSeen": "2026-11-28",
-   "availNote": "نون: لم يُفحص (حجب مؤقت)",
-   "lastChecked": "2026-11-28",
+   "availNote": "",
+   "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/Z464588B78CD58300A50FZ/45/_/1779094663/d56f4de7-bc9e-4287-92d8-c32987620c6a.jpg?width=400",
    "name_en": "TOM FORD Ombre Leather EDP 100ml"
   },
@@ -11328,7 +11328,7 @@
     "url": "https://www.kanbkam.com/sa/ar/p-N30388468A"
    },
    "firstSeen": "2026-11-28",
-   "availNote": "نون: متبقي 3",
+   "availNote": "نون: متبقي 2",
    "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/Z2D846405FFF3A3E6B7C9Z/45/_/1779791727/24c6c8ab-956d-496a-b538-14e1510eab92.jpg?width=400",
    "name_en": "BOUCHERON Quatre EDP 100ml"
@@ -11676,7 +11676,7 @@
    "verdict": "warn",
    "finding": "كان ٢٬٦٤٩ · سبق ونزل ٢٬٠٨٩ · «قبل» ٣٬٤٩٩ لم يُسجّل",
    "url": "https://www.noon.com/saudi-ar/N70213200V/p/",
-   "avail": "low",
+   "avail": "ended",
    "ev": {
     "prev": 2649,
     "min": 2089,
@@ -11689,7 +11689,7 @@
    "img": "https://f.nooncdn.com/p/pzsku/Z2F49D35AC9F7913C020EZ/45/_/1783662788/89863384-32c8-4505-86a2-b43bfc35efd6.jpg?width=400",
    "name_en": "Lenovo IdeaPad Slim 3 Laptop With 15.3 Inch WUXGA (1920x1200) IPS Display 60Hz, Intel Core i5-13420H Processor/8GB RAM DDR5/1TB SSD/Windows 11 Home/Intel UHD Graphics+ Laptop Bag+ Mouse English/Arabic Luna Grey",
    "firstSeen": "2026-11-28",
-   "availNote": "نون: متبقي 3",
+   "availNote": "نون: عاد السعر إلى ٢٬٦٤٩ — انتهى العرض",
    "lastChecked": "2026-11-29"
   },
   {
@@ -11753,11 +11753,11 @@
    "store": "noon",
    "cat": "إلكترونيات",
    "name": "ماك بوك إير 2026 بشاشة 13 بوصة، معالج M5",
-   "price": 4849,
+   "price": 4899,
    "was": 6099,
    "ref": 5188,
    "refKind": "history",
-   "verdict": "ok",
+   "verdict": "warn",
    "finding": "كان ٥٬١٨٨ · أقل سعر مسجل · «قبل» ٦٬٠٩٩ لم يُسجّل",
    "url": "https://www.noon.com/saudi-ar/N70298806V/p/",
    "avail": "low",
@@ -11770,7 +11770,7 @@
     "url": "https://www.kanbkam.com/sa/ar/p-N70298806V"
    },
    "firstSeen": "2026-11-29",
-   "availNote": "نون: متبقي 1",
+   "availNote": "نون: متبقي 3",
    "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/ZF33AD308ED7C8FEF62AFZ/45/_/1779094631/3e10b820-8dd7-4906-8363-7348ab0f9279.jpg?width=400",
    "name_en": "Apple New 2026 MacBook Air MDHA4 13 Inch Display | M5 Air 10-Core CPU 8-Core GPU | 16GB RAM | 512GB SSD"
@@ -11890,14 +11890,14 @@
    "store": "noon",
    "cat": "المنزل",
    "name": "مجموعة صواني فرن مستديرة من 5 قطع بطلاء غير لاصق من كادي ون",
-   "price": 148.99,
+   "price": 143,
    "was": 650,
    "ref": 159,
    "refKind": "history",
    "verdict": "warn",
    "finding": "كان ١٥٩ · سبق ونزل ١٠٩ · «قبل» ٦٥٠ لم يُسجّل",
    "url": "https://www.noon.com/saudi-ar/Z046E18FF5D768637AFE3Z/p/",
-   "avail": "in",
+   "avail": "low",
    "ev": {
     "prev": 159,
     "min": 109,
@@ -11908,10 +11908,121 @@
    },
    "model": "CY-20115",
    "firstSeen": "2026-11-29",
-   "availNote": "",
+   "availNote": "نون: متبقي 3",
    "lastChecked": "2026-11-29",
    "img": "https://f.nooncdn.com/p/pzsku/Z046E18FF5D768637AFE3Z/45/_/1737537668/76ec7176-9b9a-4831-b308-d8143f979694.jpg?width=400",
    "name_en": "Cady One This 5-piece round oven tray set features a non-stick coating and a non-slip design. It includes"
+  },
+  {
+   "id": "noon:N18200283A",
+   "store": "noon",
+   "cat": "المنزل",
+   "name": "غسالة السجاد المستقيمة ProHeat 2x Revolution Cleanshot منظف عميق",
+   "price": 985,
+   "was": 1799,
+   "ref": 1199,
+   "refKind": "history",
+   "verdict": "ok",
+   "finding": "كان ١٬١٩٩ · أقل سعر مسجل · «قبل» ١٬٧٩٩ لم يُسجّل",
+   "url": "https://www.noon.com/saudi-ar/N18200283A/p/",
+   "avail": "low",
+   "ev": {
+    "prev": 1199,
+    "min": 985,
+    "max": 1246,
+    "src": "kanbkam",
+    "on": "2026-11-29",
+    "url": "https://www.kanbkam.com/sa/ar/p-N18200283A"
+   },
+   "model": "2066E",
+   "firstSeen": "2026-11-29",
+   "availNote": "نون: متبقي 3",
+   "lastChecked": "2026-11-29",
+   "img": "https://f.nooncdn.com/p/pzsku/Z0C52EE2AB3BD75DD86ECZ/45/_/1777375890/788cc683-814a-4f7f-8024-e8edb310c242.jpg?width=400",
+   "name_en": "bissell ProHeat 2X Revolution Cleanshot 2066E – Upright Carpet Cleaner with HeatWave Technology"
+  },
+  {
+   "id": "noon:N70267952V",
+   "store": "noon",
+   "cat": "إلكترونيات",
+   "name": "لابتوب 250R G10 بشاشة 15.6 بوصة بدقة Full HD (1920X1080)، مع معالج Core 5-120U",
+   "price": 2089,
+   "was": 2999,
+   "ref": 2199,
+   "refKind": "history",
+   "verdict": "warn",
+   "finding": "كان ٢٬١٩٩ · سبق ونزل ١٬٨٨٠ · «قبل» ٢٬٩٩٩ لم يُسجّل",
+   "url": "https://www.noon.com/saudi-ar/N70267952V/p/",
+   "avail": "low",
+   "ev": {
+    "prev": 2199,
+    "min": 1880,
+    "max": 2199,
+    "src": "kanbkam",
+    "on": "2026-11-29",
+    "url": "https://www.kanbkam.com/sa/ar/p-N70267952V"
+   },
+   "model": "CA3U1ES",
+   "firstSeen": "2026-11-29",
+   "availNote": "نون: متبقي 1",
+   "lastChecked": "2026-11-29",
+   "img": "https://f.nooncdn.com/p/pzsku/ZFA4FA456935E072BA2FCZ/45/_/1780306523/0a8fe422-e47f-465d-ae93-76e8a46430c2.jpg?width=400",
+   "name_en": "HP (Upgraded Version) 250R G10 Laptop With 15.6 Inch Full HD (1920X1080) Display"
+  },
+  {
+   "id": "noon:N70246066V",
+   "store": "noon",
+   "cat": "المنزل",
+   "name": "بيسل كروس ويف إدج فايند 4136K – مكنسة كهربائية للتنظيف الرطب والجاف",
+   "price": 764,
+   "was": 1599,
+   "ref": 840,
+   "refKind": "history",
+   "verdict": "warn",
+   "finding": "كان ٨٤٠ · أقل سعر مسجل · «قبل» ١٬٥٩٩ لم يُسجّل",
+   "url": "https://www.noon.com/saudi-ar/N70246066V/p/",
+   "avail": "low",
+   "ev": {
+    "prev": 840,
+    "min": 764,
+    "max": 840,
+    "src": "kanbkam",
+    "on": "2026-11-29",
+    "url": "https://www.kanbkam.com/sa/ar/p-N70246066V"
+   },
+   "model": "4136K",
+   "firstSeen": "2026-11-29",
+   "availNote": "نون: متبقي 3",
+   "lastChecked": "2026-11-29",
+   "img": "https://f.nooncdn.com/p/pzsku/ZF2335337355712D2FC36Z/45/_/1777375830/a175f1df-1e80-473a-8421-ba17121b82c7.jpg?width=400",
+   "name_en": "bissell CrossWave EdgeFind 4136K – Wet & Dry with ZeroGap™ Edge Cleaning, FurFinder™ Headlights"
+  },
+  {
+   "id": "noon:ZBCAF5710E5CA1939CC95Z",
+   "store": "noon",
+   "cat": "إلكترونيات",
+   "name": "طابعة صور محمولة صغيرة الحجم بدقة 300 نقطة في البوصة",
+   "price": 271.18,
+   "was": 688,
+   "ref": 298,
+   "refKind": "history",
+   "verdict": "warn",
+   "finding": "كان ٢٩٨ · أقل سعر مسجل · «قبل» ٦٨٨ لم يُسجّل",
+   "url": "https://www.noon.com/saudi-ar/ZBCAF5710E5CA1939CC95Z/p/",
+   "avail": "low",
+   "ev": {
+    "prev": 298,
+    "min": 271.18,
+    "max": 298,
+    "src": "kanbkam",
+    "on": "2026-11-29",
+    "url": "https://www.kanbkam.com/sa/ar/p-ZBCAF5710E5CA1939CC95Z"
+   },
+   "firstSeen": "2026-11-29",
+   "availNote": "نون: متبقي 1",
+   "lastChecked": "2026-11-29",
+   "img": "https://f.nooncdn.com/p/pzsku/ZBCAF5710E5CA1939CC95Z/45/_/1774403440/97a65305-aea3-4e18-a6fe-67878ae11d56.jpg?width=400",
+   "name_en": "HPRT Portable Photo 300dpi Pocket Mini AR Printer with DIY Sharing Function, 550mAh, Zinc Paper Printer"
   }
  ]
 }

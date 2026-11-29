@@ -1,7 +1,7 @@
 {
  "store": "almanea",
  "updated": "2026-11-29",
- "checkedAt": "2026-11-29T08:35:52.522+03:00",
+ "checkedAt": "2026-11-29T12:44:12.636+03:00",
  "rows": [
   {
    "id": "almanea:lg-top-freezer-refrigerator-21-6-l-inverter-silver-lt23hbhsiv-p-120100702221008",
@@ -10,32 +10,33 @@
    "name": "ثلاجة إل جي بابين ٢١٫٦ قدم انفرتر فضي LT23HBHSIV",
    "price": 4359,
    "was": 8399,
-   "ref": 4418,
+   "ref": 4499,
    "refKind": "market",
-   "refUrl": "https://www.amazon.sa/-/ar/dp/B0DLH8CQSM",
+   "refUrl": "https://www.amazon.sa/dp/B0DLH8CQSM",
    "verdict": "bad",
-   "finding": "نفس سعر amazon (٤٬٤١٨)",
+   "finding": "نفس سعر Amazon.sa (٤٬٤٩٩)",
    "url": "https://www.almanea.sa/product/lg-top-freezer-refrigerator-21-6-l-inverter-silver-lt23hbhsiv-p-120100702221008",
    "avail": "ended",
    "availNote": "المنيع: عاد السعر إلى ٤٬٩٩٩ — انتهى العرض",
    "ev": {
     "market": {
-     "store": "amazon",
-     "price": 4418,
-     "url": "https://www.amazon.sa/-/ar/dp/B0DLH8CQSM"
+     "store": "Amazon.sa",
+     "price": 4499,
+     "url": "https://www.amazon.sa/dp/B0DLH8CQSM"
     },
-    "min": 4418,
-    "max": 4418,
+    "min": 4499,
+    "max": 4499,
     "n": 1,
     "src": "market",
-    "on": "2026-11-21",
-    "url": "https://www.amazon.sa/-/ar/dp/B0DLH8CQSM"
+    "on": "2026-11-29",
+    "url": "https://www.amazon.sa/dp/B0DLH8CQSM"
    },
    "bk": "nosaving",
    "firstSeen": "2026-11-21",
    "lastChecked": "2026-11-29",
    "img": "https://imgs.dev-almanea.com/media/catalog/product/l/g/lg_top_freezer_refrigerator_21.6_l_inverter_silver_-_lt23hbhsiv_1_.jpg?width=600",
-   "name_en": "LG Top Freezer Refrigerator, 21.6 L, Inverter, Silver - LT23HBHSIV"
+   "name_en": "LG Top Freezer Refrigerator, 21.6 L, Inverter, Silver - LT23HBHSIV",
+   "refStore": "amazon"
   },
   {
    "id": "almanea:lg-17-9-cu-ft-top-freezer-refrigerator-inverter-silver-lt19hbhsin-p-120100702217013",
@@ -240,15 +241,32 @@
    "name_en": "LG Side-by-Side Refrigerator, 26.7 Cu.Ft, Silver - LS32NBDSLV",
    "price": 8299,
    "was": 16399,
-   "ref": null,
-   "verdict": "na",
-   "finding": "لا يوجد سجل ولا نفس الموديل في متجر آخر للمقارنة",
+   "ref": 7054,
+   "verdict": "bad",
+   "finding": "noon ٧٬٠٥٤ · أرخص من هنا",
    "url": "https://www.almanea.sa/product/lg-side-by-side-refrigerator-26-7-cu-ft-silver-ls32nbdslv-p-120100703226006",
    "avail": "in",
    "img": "https://imgs.dev-almanea.com/media/catalog/product/l/g/lg_side-by-side_refrigerator_26.7_cu.ft_silver_-_ls32nbdslv_3_.jpg?width=600",
    "firstSeen": "2026-11-22",
    "availNote": "",
-   "lastChecked": "2026-11-29"
+   "lastChecked": "2026-11-29",
+   "refKind": "market",
+   "refUrl": "https://www.noon.com/en-sa/lg-sideboard-refrigerator-26-7-cu-ft-ls32nbdslv-silver/N70250637V/p",
+   "refStore": "noon",
+   "ev": {
+    "market": {
+     "store": "noon",
+     "price": 7054,
+     "url": "https://www.noon.com/en-sa/lg-sideboard-refrigerator-26-7-cu-ft-ls32nbdslv-silver/N70250637V/p"
+    },
+    "min": 7054,
+    "max": 7054,
+    "n": 2,
+    "src": "market",
+    "on": "2026-11-29",
+    "url": "https://www.noon.com/en-sa/lg-sideboard-refrigerator-26-7-cu-ft-ls32nbdslv-silver/N70250637V/p"
+   },
+   "bk": "cheaper"
   },
   {
    "id": "almanea:lg-100-inch-qned-evo-ai-qned86-mini-led-4k-smart-tv-144hz-vrr-ai-magic-remote-webos25-2025-p-139900799498006",
@@ -258,15 +276,32 @@
    "name_en": "LG 100-Inch QNED evo AI QNED86 Mini LED 4K Smart TV, 144Hz VRR, AI Magic remote, webOS25 2025",
    "price": 16999,
    "was": 24699,
-   "ref": null,
-   "verdict": "na",
-   "finding": "لا يوجد سجل ولا نفس الموديل في متجر آخر للمقارنة",
+   "ref": 5999,
+   "verdict": "bad",
+   "finding": "noon ٥٬٩٩٩ · أرخص من هنا",
    "url": "https://www.almanea.sa/product/lg-100-inch-qned-evo-ai-qned86-mini-led-4k-smart-tv-144hz-vrr-ai-magic-remote-webos25-2025-p-139900799498006",
    "avail": "in",
    "img": "https://imgs.dev-almanea.com/media/catalog/product/q/n/qned86a_al_manea_2__1.jpg?width=600",
    "firstSeen": "2026-11-22",
    "availNote": "",
-   "lastChecked": "2026-11-29"
+   "lastChecked": "2026-11-29",
+   "refKind": "market",
+   "refUrl": "https://www.noon.com/en-sa/100-inch-lg-qned-evo-ai-qned86-miniled-4k-144hz-vrr-smart-tv-ai-magic-remote-webos25-model-year-2025-2-year-warranty-100qned86a6a-black/N70215257V/p",
+   "refStore": "noon",
+   "ev": {
+    "market": {
+     "store": "noon",
+     "price": 5999,
+     "url": "https://www.noon.com/en-sa/100-inch-lg-qned-evo-ai-qned86-miniled-4k-144hz-vrr-smart-tv-ai-magic-remote-webos25-model-year-2025-2-year-warranty-100qned86a6a-black/N70215257V/p"
+    },
+    "min": 5999,
+    "max": 5999,
+    "n": 1,
+    "src": "market",
+    "on": "2026-11-29",
+    "url": "https://www.noon.com/en-sa/100-inch-lg-qned-evo-ai-qned86-miniled-4k-144hz-vrr-smart-tv-ai-magic-remote-webos25-model-year-2025-2-year-warranty-100qned86a6a-black/N70215257V/p"
+   },
+   "bk": "cheaper"
   },
   {
    "id": "almanea:lg-front-load-washing-machine-18-kg-with-dryer-black-wsn1810bmt-p-120300702118002",
@@ -312,15 +347,32 @@
    "name_en": "LG Condenser Dryer, 18 Kg, 14 Programs, Black/Steel - RH18U8JVCW",
    "price": 5999,
    "was": 11599,
-   "ref": null,
-   "verdict": "na",
-   "finding": "لا يوجد سجل ولا نفس الموديل في متجر آخر للمقارنة",
+   "ref": 5499,
+   "verdict": "bad",
+   "finding": "noon ٥٬٤٩٩ · أرخص من هنا",
    "url": "https://www.almanea.sa/product/lg-condenser-dryer-18-kg-14-programs-black-steel-rh18u8jvcw-p-120400701919002",
    "avail": "in",
    "img": "https://imgs.dev-almanea.com/media/catalog/product/0/1/01_victor2ref_18kg_blacksteel_rh18u8jvcw_rh18u8jvcw_sb_front.jpg?width=600",
    "firstSeen": "2026-11-22",
    "availNote": "",
-   "lastChecked": "2026-11-29"
+   "lastChecked": "2026-11-29",
+   "refKind": "market",
+   "refUrl": "https://www.noon.com/en-sa/lg-condenser-dryer-18kg-14-programs-black-steel-rh18u8jvcw-rh18u8jvcw-silver/N70250670V/p",
+   "refStore": "noon",
+   "ev": {
+    "market": {
+     "store": "noon",
+     "price": 5499,
+     "url": "https://www.noon.com/en-sa/lg-condenser-dryer-18kg-14-programs-black-steel-rh18u8jvcw-rh18u8jvcw-silver/N70250670V/p"
+    },
+    "min": 5499,
+    "max": 5499,
+    "n": 1,
+    "src": "market",
+    "on": "2026-11-29",
+    "url": "https://www.noon.com/en-sa/lg-condenser-dryer-18kg-14-programs-black-steel-rh18u8jvcw-rh18u8jvcw-silver/N70250670V/p"
+   },
+   "bk": "cheaper"
   },
   {
    "id": "almanea:lg-condenser-dryer-18-kg-14-programs-silver-rh18u8evcw-p-120400701919001",

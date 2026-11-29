@@ -1,7 +1,7 @@
 {
  "store": "firstcry",
  "updated": "2026-11-29",
- "checkedAt": "2026-11-29T08:35:52.522+03:00",
+ "checkedAt": "2026-11-29T12:44:12.636+03:00",
  "rows": [
   {
    "id": "firstcry:481e5ae1604f6",
@@ -169,7 +169,7 @@
    "id": "firstcry:6abfdaeb650a0",
    "store": "firstcry",
    "name": "ليبفروق نظام التعلم ليبستارت ثلاثي الأبعاد",
-   "price": 375,
+   "price": 368,
    "was": 723.35,
    "ref": null,
    "verdict": "na",

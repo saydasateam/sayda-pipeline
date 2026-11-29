@@ -1,7 +1,7 @@
 {
  "store": "amazon",
  "updated": "2026-11-29",
- "checkedAt": "2026-11-29T08:35:52.522+03:00",
+ "checkedAt": "2026-11-29T12:44:12.636+03:00",
  "rows": [
   {
    "id": "amazon:B09M7B4BQZ",
@@ -1950,7 +1950,7 @@
    "verdict": "warn",
    "finding": "كان ٣١٧ · سبق ونزل ٦٩",
    "url": "https://www.amazon.sa/-/ar/dp/B0009UZ6LO",
-   "avail": "oos",
+   "avail": "in",
    "ev": {
     "prev": 317.23,
     "min": 69.2,
@@ -1960,7 +1960,7 @@
     "url": "https://www.kanbkam.com/sa/ar/p-B0009UZ6LO"
    },
    "firstSeen": "2026-11-22",
-   "availNote": "أمازون: نفد المخزون — لا يوجد زر «أضف إلى السلة»",
+   "availNote": "",
    "lastChecked": "2026-11-29",
    "img": "https://m.media-amazon.com/images/I/81jgVc6Y+1L._AC_SL500_.jpg",
    "name_en": "MGA Entertainment Marvel Black Panther Marvel Studios Legacy Collection Black Panther Toy"
@@ -3172,7 +3172,7 @@
    },
    "img": "https://m.media-amazon.com/images/I/41xMSh7PnjL._AC_SL1500_.jpg",
    "firstSeen": "2026-11-22",
-   "availNote": "أمازون: متبقي 2",
+   "availNote": "أمازون: متبقي 1",
    "lastChecked": "2026-11-29"
   },
   {
@@ -6103,7 +6103,7 @@
     "url": "https://www.kanbkam.com/sa/ar/p-B00Z9CDHZE"
    },
    "firstSeen": "2026-11-23",
-   "availNote": "أمازون: متبقي 2",
+   "availNote": "أمازون: متبقي 1",
    "lastChecked": "2026-11-29",
    "img": "https://m.media-amazon.com/images/I/51jwhh8zTUL._AC_SL500_.jpg",
    "name_en": "Levi's mens GRAPHIC SET-IN NECK T-Shirt (pack of 1)"
@@ -7143,8 +7143,8 @@
    "verdict": "ok",
    "finding": "كان ٤٦٧ · أقل سعر مسجل",
    "url": "https://www.amazon.sa/-/ar/dp/B07V5RCB4F",
-   "avail": "low",
-   "availNote": "أمازون: متبقي 1",
+   "avail": "ended",
+   "availNote": "أمازون: عاد السعر إلى ٥٩٨ — انتهى العرض",
    "ev": {
     "prev": 467.28,
     "min": 174.54,
@@ -10606,7 +10606,7 @@
    "store": "amazon",
    "cat": "المنزل",
    "name": "قطع غيار ترموستات الثلاجة WPW10225581 - مثالي",
-   "price": 93,
+   "price": 96,
    "was": null,
    "ref": 156,
    "refKind": "history",
@@ -13137,7 +13137,7 @@
    "finding": "كان ٨٦ · سبق ونزل ٢١",
    "url": "https://www.amazon.sa/-/ar/dp/B079W2XDVZ",
    "avail": "low",
-   "availNote": "أمازون: متبقي 1",
+   "availNote": "أمازون: متبقي 3",
    "ev": {
     "prev": 85.51,
     "min": 21,
@@ -15405,8 +15405,8 @@
    "verdict": "warn",
    "finding": "كان ٤٢١ · سبق ونزل ١٢٠",
    "url": "https://www.amazon.sa/dp/B000AQVRWO",
-   "avail": "low",
-   "availNote": "أمازون: متبقي 1",
+   "avail": "oos",
+   "availNote": "أمازون: نفد المخزون — لا يوجد زر «أضف إلى السلة»",
    "ev": {
     "prev": 421.16,
     "min": 119.74,
@@ -16034,7 +16034,7 @@
    "finding": "كان ٣٬٧٦٦ · أقل سعر مسجل",
    "url": "https://www.amazon.sa/-/ar/dp/B09DJY4MRL",
    "avail": "low",
-   "availNote": "أمازون: متبقي 3",
+   "availNote": "أمازون: متبقي 2",
    "ev": {
     "prev": 3766,
     "min": 2652,
@@ -17252,7 +17252,7 @@
    "store": "amazon",
    "cat": "أطفال",
    "name": "اس بي ال صابون بيبي كير 75 جرام عبوة من 3 قطع",
-   "price": 92,
+   "price": 96,
    "was": null,
    "ref": 138.85,
    "refKind": "history",
@@ -19884,6 +19884,88 @@
    "lastChecked": "2026-11-29",
    "img": "https://m.media-amazon.com/images/I/611RMF4DWdL._AC_SL500_.jpg",
    "name_en": "Edison No-Frost Refrigerator, 2 Doors, 14.9 Cu.Ft, 422L, Top Freezer, Inverter, Model EDIR418INV -"
+  },
+  {
+   "id": "amazon:B00APIN8H4",
+   "store": "amazon",
+   "cat": "أطفال",
+   "name": "سكيب هوب 400304، اسود",
+   "price": 94.05,
+   "was": 198.84,
+   "ref": 199,
+   "refKind": "history",
+   "verdict": "warn",
+   "finding": "كان ١٩٩ · سبق ونزل ٨٠",
+   "url": "https://www.amazon.sa/-/ar/dp/B00APIN8H4",
+   "avail": "low",
+   "ev": {
+    "prev": 199,
+    "min": 80,
+    "max": 247.59,
+    "src": "kanbkam",
+    "on": "2026-11-29",
+    "url": "https://www.kanbkam.com/sa/ar/p-B00APIN8H4"
+   },
+   "firstSeen": "2026-11-29",
+   "availNote": "أمازون: متبقي 1",
+   "lastChecked": "2026-11-29",
+   "img": "https://m.media-amazon.com/images/I/61p9dixPAuL._AC_SL500_.jpg",
+   "name_en": "Skip Hop Stroller Organizer Black"
+  },
+  {
+   "id": "amazon:B007RKGPKK",
+   "store": "amazon",
+   "cat": "رياضة",
+   "name": "حذاء تزلج انفيل كاجوال للرجال من دي سي",
+   "price": 141.77,
+   "was": 400.48,
+   "ref": 401.02,
+   "refKind": "history",
+   "verdict": "ok",
+   "finding": "كان ٤٠١ · أقل سعر مسجل",
+   "url": "https://www.amazon.sa/-/ar/dp/B007RKGPKK",
+   "avail": "low",
+   "ev": {
+    "prev": 401.02,
+    "min": 141.77,
+    "max": 508.8,
+    "src": "kanbkam",
+    "on": "2026-11-29",
+    "url": "https://www.kanbkam.com/sa/ar/p-B007RKGPKK"
+   },
+   "firstSeen": "2026-11-29",
+   "availNote": "أمازون: متبقي 1",
+   "lastChecked": "2026-11-29",
+   "img": "https://m.media-amazon.com/images/I/61HHpsMtqIL._AC_SL500_.jpg",
+   "name_en": "DC Men's Anvil Casual Skate Shoe mens Skate Shoe"
+  },
+  {
+   "id": "amazon:B0CSVT6G3F",
+   "store": "amazon",
+   "cat": "إلكترونيات",
+   "name": "سامسونج X306B جالكسي تاب اكتيف 5 8 انش 5G (EE)، 128 جيجا 6 جيجا رام، اخضر",
+   "price": 1811.36,
+   "was": 2621,
+   "ref": 2621,
+   "refKind": "history",
+   "verdict": "ok",
+   "finding": "كان ٢٬٦٢١",
+   "url": "https://www.amazon.sa/-/ar/dp/B0CSVT6G3F",
+   "avail": "in",
+   "ev": {
+    "prev": 2621,
+    "min": 1765,
+    "max": 2621,
+    "src": "kanbkam",
+    "on": "2026-11-29",
+    "url": "https://www.kanbkam.com/sa/ar/p-B0CSVT6G3F"
+   },
+   "model": "SM-X306BZGAEEE",
+   "firstSeen": "2026-11-29",
+   "availNote": "",
+   "lastChecked": "2026-11-29",
+   "img": "https://m.media-amazon.com/images/I/51urdSlx2BL._AC_SL500_.jpg",
+   "name_en": "Samsung X306B Galaxy Tab Active5 8 Inch 5G (EE), 128GB 6GB RAM, Green"
   }
  ]
 }

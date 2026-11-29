@@ -264,7 +264,7 @@
  },
  "blackbox:samsung-led-75-inches-tv-smart-crystal-processor-4-k-uhd-secured-by-knox-ua-p-141111823160505": {
   "q": "samsung UA75U8000HUXSA 75",
-  "sampledAt": "2026-11-22",
+  "sampledAt": "2026-11-29",
   "rowPrice": 3099,
   "n": 0,
   "merchantCount": 0,
@@ -273,7 +273,12 @@
   "max": null,
   "market": null,
   "sources": [],
-  "rejected": []
+  "rejected": [
+   {
+    "title": "75 Inch Crystal UHD U8000H 4K Samsung Vision AI Smart TV, 120Hz DLG, O",
+    "why": "model part \"ua75u8000huxsa\" not present as a whole word, and \"ua75u8000huxsa\" not present fused"
+   }
+  ]
  },
  "blackbox:samsung-led-75-inches-tv-micro-rgb-smart-4-k-uhd-samsung-vision-ai-mra-p-141111828160501": {
   "q": "samsung MRA75R85HAUXSA 75",
