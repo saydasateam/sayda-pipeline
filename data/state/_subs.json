@@ -1,9 +1,31 @@
 {
- "subs": [],
+ "subs": [
+  {
+   "company": "هنقرستيشن",
+   "type": "توصيل طعام · عرض بطاقة",
+   "headline": "استمتع بكاش باك يصل إلى 15% على مشترياتك من هنقرستيشن باستخدام بطاقة كاش باك بلس سيجنتشر",
+   "code": "ARBPlus",
+   "bookStart": "",
+   "bookEnd": "2026-12-31",
+   "window": "لحاملي بطاقة كاش باك بلس سيجنتشر من مصرف الراجحي",
+   "verdict": "catch",
+   "terms": "بنص صفحة العرض في موقع مصرف الراجحي اليوم: «% 10 لبطاقتك + % 5 لمحفظتك». يُسترد 10% من مشتريات الطعام والمقاضي وH ماركت إلى البطاقة ضمن الحد الأقصى للاسترداد النقدي 200 شهريًا لفئة تطبيقات توصيل الطعام، و5% من طلبات الطعام في محفظة هنقرستيشن بحد أقصى 50 لكل عملية وصالح لمدة 30 يوم. لا يسري على المدفوعات عبر المحافظ الرقمية مثل Apple Pay. للاستفادة يُضغط الرمز «ARBPlus» في تطبيق هنقرستيشن. صالح حتى 31 ديسمبر 2026.",
+   "url": "https://alrajhibank.com.sa/Personal/Offers/CardsOffers/Food-and-Beverage/Hungerstation",
+   "checked": "2026-11-29",
+   "wallet": [
+    "alrajhi"
+   ],
+   "company_en": "HungerStation",
+   "type_en": "Food delivery · card offer",
+   "headline_en": "Enjoy up to 15% cashback on your HungerStation purchases with the Cashback Plus Signature Card",
+   "terms_en": "In the words of Al Rajhi Bank’s offer page today: “10% to your card + 5% to your wallet.” 10% cashback on food, Groceries and H Market orders goes to the card, within the 200 monthly cashback cap for the Food Delivery Apps category; 5% cashback on food orders goes to the HungerStation Wallet, capped at 50 per transaction and valid for 30 days. It does not apply to payments made through digital wallets such as Apple Pay. To use it, tap the code ARBPlus in the HungerStation app. Valid to 31 December 2026.",
+   "window_en": "For holders of the Al Rajhi Bank Cashback Plus Signature Card"
+  }
+ ],
  "scanned": {
-  "spotify": "2026-11-28",
-  "alrajhi-hungerstation": "2026-11-28",
-  "shahid-mastercard": "2026-11-28",
-  "storytel": "2026-11-28"
+  "spotify": "2026-11-29",
+  "alrajhi-hungerstation": "2026-11-29",
+  "shahid-mastercard": "2026-11-29",
+  "storytel": "2026-11-29"
  }
 }

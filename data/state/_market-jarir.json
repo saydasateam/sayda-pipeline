@@ -14,7 +14,7 @@
  },
  "jarir:samsung-ls03-smart-tv-682577": {
   "q": "samsung LS03 75",
-  "sampledAt": "2026-11-22",
+  "sampledAt": "2026-11-29",
   "rowPrice": 5899,
   "n": 0,
   "merchantCount": 0,
@@ -23,16 +23,11 @@
   "max": null,
   "market": null,
   "sources": [],
-  "rejected": [
-   {
-    "title": "Samsung the frame 75-inch 4k smart tv (qa75ls03aauxum)",
-    "why": "model part \"ls03\" not present as a whole word, and \"ls03\" not present fused"
-   }
-  ]
+  "rejected": []
  },
  "jarir:tcl-p7l-smart-tv-682032": {
   "q": "tcl P7L 85",
-  "sampledAt": "2026-11-22",
+  "sampledAt": "2026-11-29",
   "rowPrice": 3999,
   "n": 0,
   "merchantCount": 0,
@@ -41,16 +36,7 @@
   "max": null,
   "market": null,
   "sources": [],
-  "rejected": [
-   {
-    "title": "TCL 85P71L 85 Inch P71L 4K Premium QLED Smart TV (2026 Model Google TV",
-    "why": "model part \"p7l\" not present as a whole word, and \"p7l\" not present fused"
-   },
-   {
-    "title": "TCL 85 Inch P71L 4K Premium QLED Smart TV (2026 Model Google TV - UAE ",
-    "why": "model part \"p7l\" not present as a whole word, and \"p7l\" not present fused"
-   }
-  ]
+  "rejected": []
  },
  "jarir:samsung-m1e-smart-tv-682540": {
   "q": "samsung M1EH 75",
@@ -154,7 +140,7 @@
  },
  "jarir:skyworth-x8700g-smart-tv-663715": {
   "q": "skyworth X8700G 86",
-  "sampledAt": "2026-11-22",
+  "sampledAt": "2026-11-29",
   "rowPrice": 6499,
   "n": 0,
   "merchantCount": 0,
@@ -163,12 +149,7 @@
   "max": null,
   "market": null,
   "sources": [],
-  "rejected": [
-   {
-    "title": "Skyworth 86X8700G 86-inch MiniLED Google TV delivers stunning visuals ",
-    "why": "model part \"x8700g\" not present as a whole word, and \"x8700g\" not present fused"
-   }
-  ]
+  "rejected": []
  },
  "jarir:samsung-s85h-smart-tv-682561": {
   "q": "samsung S85H 55",
@@ -358,7 +339,7 @@
  },
  "jarir:lenovo-thinkbook-laptops-669661": {
   "q": "lenovo thinkbook laptops",
-  "sampledAt": "2026-11-22",
+  "sampledAt": "2026-11-29",
   "rowPrice": 8999,
   "n": 0,
   "merchantCount": 0,
@@ -397,20 +378,31 @@
  },
  "jarir:lg-lg-oledb-smart-tv-656445": {
   "q": "lg B5 65",
-  "sampledAt": "2026-11-22",
+  "sampledAt": "2026-11-29",
   "rowPrice": 5799,
-  "n": 0,
-  "merchantCount": 0,
-  "min": null,
-  "avg": null,
-  "max": null,
-  "market": null,
-  "sources": [],
+  "n": 1,
+  "merchantCount": 1,
+  "min": 5799,
+  "avg": 5799,
+  "max": 5799,
+  "market": {
+   "store": "eXtra",
+   "price": 5799,
+   "url": "https://www.kanbkam.com/sa/en/lg-65-inch-oled-4k-smart-tv-ai-b5-120-hz-e100398516",
+   "own": "https://www.extra.com/en-sa/electronics/television/oledtv/lg-65-inch-oled-4k-smart-tv-ai-b5-120-hz/p/100398516"
+  },
+  "sources": [
+   {
+    "merchant": "eXtra",
+    "price": 5799,
+    "url": "https://www.kanbkam.com/sa/en/lg-65-inch-oled-4k-smart-tv-ai-b5-120-hz-e100398516"
+   }
+  ],
   "rejected": []
  },
  "jarir:msi-crosshair-16-laptops-682811": {
   "q": "msi 275HX ultra 16",
-  "sampledAt": "2026-11-22",
+  "sampledAt": "2026-11-29",
   "rowPrice": 8699,
   "n": 0,
   "merchantCount": 0,
@@ -423,7 +415,7 @@
  },
  "jarir:tcl-c7l-smart-tv-681448": {
   "q": "tcl C7L 65",
-  "sampledAt": "2026-11-22",
+  "sampledAt": "2026-11-29",
   "rowPrice": 5149,
   "n": 0,
   "merchantCount": 0,
@@ -436,7 +428,7 @@
  },
  "jarir:hisense-u7s-smart-tv-682072": {
   "q": "hisense U7S 85",
-  "sampledAt": "2026-11-22",
+  "sampledAt": "2026-11-29",
   "rowPrice": 6199,
   "n": 0,
   "merchantCount": 0,
@@ -449,7 +441,7 @@
  },
  "jarir:samsung-qn1ef-smart-tv-682103": {
   "q": "samsung QN70F 75",
-  "sampledAt": "2026-11-22",
+  "sampledAt": "2026-11-29",
   "rowPrice": 4299,
   "n": 0,
   "merchantCount": 0,
@@ -462,7 +454,7 @@
  },
  "jarir:tcl-c8l-smart-tv-683688": {
   "q": "tcl C8L 75",
-  "sampledAt": "2026-11-22",
+  "sampledAt": "2026-11-29",
   "rowPrice": 10449,
   "n": 0,
   "merchantCount": 0,
@@ -475,7 +467,7 @@
  },
  "jarir:xiaomi-s-mini-smart-tv-680341": {
   "q": "xiaomi s mini smart tv",
-  "sampledAt": "2026-11-22",
+  "sampledAt": "2026-11-29",
   "rowPrice": 2199,
   "n": 0,
   "merchantCount": 0,
@@ -488,7 +480,7 @@
  },
  "jarir:lg-qned84-smart-tv-683092": {
   "q": "lg QNED84 65",
-  "sampledAt": "2026-11-22",
+  "sampledAt": "2026-11-29",
   "rowPrice": 3599,
   "n": 0,
   "merchantCount": 0,
@@ -501,20 +493,30 @@
  },
  "jarir:xiaomi-s-mini-smart-tv-680349": {
   "q": "xiaomi s mini smart tv",
-  "sampledAt": "2026-11-22",
+  "sampledAt": "2026-11-29",
   "rowPrice": 6999,
-  "n": 0,
-  "merchantCount": 0,
-  "min": null,
-  "avg": null,
-  "max": null,
-  "market": null,
-  "sources": [],
+  "n": 1,
+  "merchantCount": 1,
+  "min": 6999,
+  "avg": 6999,
+  "max": 6999,
+  "market": {
+   "store": "Amazon.sa",
+   "price": 6999,
+   "url": "https://www.kanbkam.com/sa/en/xiaomi-tv-s-mini-led-98-2026-qled-mini-led-smart-tv-with-dolby-vision-dolby-atmos-144hz-with-288hz-game-boost-mode-4k-uhd-hdr10-memc-google-tv-airplay-2-google-B0GLPFW772"
+  },
+  "sources": [
+   {
+    "merchant": "Amazon.sa",
+    "price": 6999,
+    "url": "https://www.kanbkam.com/sa/en/xiaomi-tv-s-mini-led-98-2026-qled-mini-led-smart-tv-with-dolby-vision-dolby-atmos-144hz-with-288hz-game-boost-mode-4k-uhd-hdr10-memc-google-tv-airplay-2-google-B0GLPFW772"
+   }
+  ],
   "rejected": []
  },
  "jarir:tcl-c7l-smart-tv-681855": {
   "q": "tcl C7L 85",
-  "sampledAt": "2026-11-22",
+  "sampledAt": "2026-11-29",
   "rowPrice": 7999,
   "n": 0,
   "merchantCount": 0,
@@ -527,7 +529,7 @@
  },
  "jarir:xiaomi-s-mini-smart-tv-680346": {
   "q": "xiaomi s mini smart tv",
-  "sampledAt": "2026-11-22",
+  "sampledAt": "2026-11-29",
   "rowPrice": 4599,
   "n": 0,
   "merchantCount": 0,
@@ -540,7 +542,7 @@
  },
  "jarir:tcl-t8d-smart-tv-683672": {
   "q": "tcl T8D 98",
-  "sampledAt": "2026-11-22",
+  "sampledAt": "2026-11-29",
   "rowPrice": 6799,
   "n": 0,
   "merchantCount": 0,
