@@ -1821,5 +1821,167 @@
   "market": null,
   "sources": [],
   "rejected": []
+ },
+ "extra:100521376": {
+  "q": "miniled 85C8L 85",
+  "sampledAt": "2026-11-30",
+  "rowPrice": 12599,
+  "n": 0,
+  "merchantCount": 0,
+  "min": null,
+  "avg": null,
+  "max": null,
+  "market": null,
+  "sources": [],
+  "rejected": [
+   {
+    "title": "85 inch QNED evo AI QNED91 MiniLED4K 144Hz VRR Smart TV AI Magic Remot",
+    "why": "brand word \"miniled\" not present as a whole word"
+   },
+   {
+    "title": "85 Inch SQD-MiniLED TCL Google TV, 4K UHD, 144Hz（VRR 48-288Hz/DLG 288H",
+    "why": "model part \"85c8l\" not present as a whole word, and \"85c8l\" not present fused"
+   },
+   {
+    "title": "85 inch C6K Pro Premium QD-MiniLED TV, Google TV, 4K UHD, 144Hz Native",
+    "why": "model part \"85c8l\" not present as a whole word, and \"85c8l\" not present fused"
+   }
+  ]
+ },
+ "extra:100526002": {
+  "q": "miniled 85C79L 85",
+  "sampledAt": "2026-11-30",
+  "rowPrice": 7599,
+  "n": 0,
+  "merchantCount": 0,
+  "min": null,
+  "avg": null,
+  "max": null,
+  "market": null,
+  "sources": [],
+  "rejected": [
+   {
+    "title": "85 inch QNED evo AI QNED91 MiniLED4K 144Hz VRR Smart TV AI Magic Remot",
+    "why": "brand word \"miniled\" not present as a whole word"
+   },
+   {
+    "title": "85 Inch SQD-MiniLED TCL Google TV, 4K UHD, 144Hz（VRR 48-288Hz/DLG 288H",
+    "why": "model part \"85c79l\" not present as a whole word, and \"85c79l\" not present fused"
+   },
+   {
+    "title": "85 inch C6K Pro Premium QD-MiniLED TV, Google TV, 4K UHD, 144Hz Native",
+    "why": "model part \"85c79l\" not present as a whole word, and \"85c79l\" not present fused"
+   }
+  ]
+ },
+ "extra:100526000": {
+  "q": "miniled 75C79L 75",
+  "sampledAt": "2026-11-30",
+  "rowPrice": 6399,
+  "n": 0,
+  "merchantCount": 0,
+  "min": null,
+  "avg": null,
+  "max": null,
+  "market": null,
+  "sources": [],
+  "rejected": [
+   {
+    "title": "Skyworth, 75 inch, MiniLED, Google TV, 144 Hz",
+    "why": "merchant is the row's own store (eXtra)"
+   },
+   {
+    "title": "75 inch LG QNED evo AI QNED9M MiniLED 4K 144Hz VRR Smart TV AI Magic r",
+    "why": "model part \"75c79l\" not present as a whole word, and \"75c79l\" not present fused"
+   },
+   {
+    "title": "75 inch QNED evo AI QNED9M MiniLED 4K 144Hz VRR Smart TV AI Magic Remo",
+    "why": "model part \"75c79l\" not present as a whole word, and \"75c79l\" not present fused"
+   },
+   {
+    "title": "LG 75 Inch QNED AI MiniLED 4K Smart TV, α7 AI Processor 4K, Dynamic QN",
+    "why": "model part \"75c79l\" not present as a whole word, and \"75c79l\" not present fused"
+   },
+   {
+    "title": "75-Inch Smart TV QD-MiniLED Gaming GoogleTV, 50/60Hz Native Refresh Ra",
+    "why": "model part \"75c79l\" not present as a whole word, and \"75c79l\" not present fused"
+   }
+  ]
+ },
+ "extra:100502499": {
+  "q": "vacuum cleaner FW2A1500AE",
+  "sampledAt": "2026-11-30",
+  "rowPrice": 2999,
+  "n": 0,
+  "merchantCount": 0,
+  "min": null,
+  "avg": null,
+  "max": null,
+  "market": null,
+  "sources": [],
+  "rejected": [
+   {
+    "title": "Tineco Floor One S9 Artist Steam Wet Dry Vacuum Cleaner, High-temp Ste",
+    "why": "model part \"fw2a1500ae\" not present as a whole word, and \"fw2a1500ae\" not present fused"
+   },
+   {
+    "title": "Vacuum Cleaner Mini USB Keyboard Cleaner with Cleaning Gel Mini Vacuum",
+    "why": "model part \"fw2a1500ae\" not present as a whole word, and \"fw2a1500ae\" not present fused"
+   },
+   {
+    "title": "Vacuum Cleaner",
+    "why": "model part \"fw2a1500ae\" not present as a whole word, and \"fw2a1500ae\" not present fused"
+   },
+   {
+    "title": "Drum Vacuum Cleaner Dots Vacuum Cleaner Drum Type, 21 L",
+    "why": "model part \"fw2a1500ae\" not present as a whole word, and \"fw2a1500ae\" not present fused"
+   },
+   {
+    "title": "Lyiazsoy Car Vacuum Handheld Vacuum Cleaner, 22000PA Car Vacuum Cleane",
+    "why": "model part \"fw2a1500ae\" not present as a whole word, and \"fw2a1500ae\" not present fused"
+   },
+   {
+    "title": "INALSA Vacuum CleanerforHome & Car,Powerful 800 W Motor,16Kpa Suction,",
+    "why": "brand word \"cleaner\" not present as a whole word"
+   }
+  ]
+ },
+ "extra:100514237": {
+  "q": "philips NA555/00",
+  "sampledAt": "2026-11-30",
+  "rowPrice": 1185,
+  "n": 2,
+  "merchantCount": 1,
+  "min": 1172,
+  "avg": 1172,
+  "max": 1172,
+  "market": {
+   "store": "noon",
+   "price": 1172,
+   "url": "https://www.kanbkam.com/sa/en/philips-5000-series-dual-basket-airfryer-9-l-2750-w-na55500-black-N70410334V",
+   "own": "https://www.noon.com/en-sa/philips-5000-series-dual-basket-airfryer-9-l-2750-w-na555-00-black/N70410334V/p"
+  },
+  "sources": [
+   {
+    "merchant": "noon",
+    "price": 1172,
+    "url": "https://www.kanbkam.com/sa/en/philips-5000-series-dual-basket-airfryer-9-l-2750-w-na55500-black-N70410334V"
+   },
+   {
+    "merchant": "noon",
+    "price": 1172,
+    "url": "https://www.kanbkam.com/sa/ar/philips-5000-series-dual-basket-airfryer-9-l-2750-w-na55500-black-N70410334V"
+   }
+  ],
+  "rejected": [
+   {
+    "title": "Philips Dual Basket Airfryer XXL 9L with Steam, 2750W, 19 Functions, 1",
+    "why": "model part \"na555\" not present as a whole word, and \"na55500\" not present fused"
+   },
+   {
+    "title": "Philips Dual Basket Airfryer XXL 9L with Steam, 2750W, 19 Functions, 1",
+    "why": "model part \"na555\" not present as a whole word, and \"na55500\" not present fused"
+   }
+  ]
  }
 }

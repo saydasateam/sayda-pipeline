@@ -1,7 +1,7 @@
 {
  "store": "amazon",
  "updated": "2026-11-30",
- "checkedAt": "2026-11-30T16:45:50.613+03:00",
+ "checkedAt": "2026-11-30T21:00:00.252+03:00",
  "rows": [
   {
    "id": "amazon:B09M7B4BQZ",
@@ -901,8 +901,8 @@
    "verdict": "ok",
    "finding": "كان ١٬٣٩٩ · أقل سعر مسجل",
    "url": "https://www.amazon.sa/dp/B0CW1ZHTK8",
-   "avail": "in",
-   "availNote": "",
+   "avail": "oos",
+   "availNote": "أمازون: نفد المخزون — لا يوجد زر «أضف إلى السلة»",
    "ev": {
     "prev": 1399,
     "min": 699,
@@ -1426,7 +1426,7 @@
    "verdict": "warn",
    "finding": "كان ٣٦٣ · سبق ونزل ١١٨",
    "url": "https://www.amazon.sa/-/ar/dp/B0748HCPR2",
-   "avail": "low",
+   "avail": "in",
    "ev": {
     "prev": 363,
     "min": 117.69,
@@ -1436,7 +1436,7 @@
     "url": "https://www.kanbkam.com/sa/ar/p-B0748HCPR2"
    },
    "firstSeen": "2026-11-21",
-   "availNote": "أمازون: متبقي 3",
+   "availNote": "",
    "lastChecked": "2026-11-30",
    "img": "https://m.media-amazon.com/images/I/619PgCnvQpL._AC_SL500_.jpg",
    "name_en": "Scandal by Jean Paul Gaultier Body Lotion 200ml"
@@ -2631,11 +2631,11 @@
    "cat": "أزياء",
    "name": "ساعة مخططة متعددة الوظائف من جيس",
    "name_en": "GUESS Stripe Multifunction Watch",
-   "price": 325,
+   "price": 398,
    "was": 824.87,
    "ref": 825,
    "refKind": "history",
-   "verdict": "ok",
+   "verdict": "warn",
    "finding": "كان ٨٢٥ · أقل سعر مسجل",
    "url": "https://www.amazon.sa/-/ar/dp/B0B5F6XTMS",
    "avail": "low",
@@ -2649,7 +2649,7 @@
    },
    "img": "https://m.media-amazon.com/images/I/51iomzDyiFL._AC_SL1200_.jpg",
    "firstSeen": "2026-11-22",
-   "availNote": "أمازون: متبقي 2",
+   "availNote": "أمازون: متبقي 1",
    "lastChecked": "2026-11-30",
    "model": "GW0493G3"
   },
@@ -3552,7 +3552,7 @@
    },
    "img": "https://m.media-amazon.com/images/I/71WfJqh2itL._AC_SL1500_.jpg",
    "firstSeen": "2026-11-22",
-   "availNote": "أمازون: عاد السعر إلى ٢٬٣٣٨ — انتهى العرض",
+   "availNote": "أمازون: عاد السعر إلى ٢٬٣٣٩ — انتهى العرض",
    "lastChecked": "2026-11-30",
    "model": "E410MA-202"
   },
@@ -4399,7 +4399,7 @@
    },
    "cat": "عناية",
    "firstSeen": "2026-11-22",
-   "availNote": "أمازون: عاد السعر إلى ١٣٢ — انتهى العرض",
+   "availNote": "أمازون: عاد السعر إلى ١٢٥ — انتهى العرض",
    "lastChecked": "2026-11-30",
    "img": "https://m.media-amazon.com/images/I/71jOIUCvU2L._AC_SL500_.jpg"
   },
@@ -4691,7 +4691,7 @@
    "verdict": "ok",
    "finding": "كان ٧١ · أقل سعر مسجل",
    "url": "https://www.amazon.sa/-/ar/dp/B0CFHY29XZ",
-   "avail": "oos",
+   "avail": "in",
    "ev": {
     "prev": 71,
     "min": 24.95,
@@ -4702,7 +4702,7 @@
    },
    "cat": "عناية",
    "firstSeen": "2026-11-22",
-   "availNote": "أمازون: نفد المخزون — لا يوجد زر «أضف إلى السلة»",
+   "availNote": "",
    "lastChecked": "2026-11-30",
    "img": "https://m.media-amazon.com/images/I/51v4-kiUyXL._AC_SL500_.jpg",
    "model": "BM730-US"
@@ -6038,7 +6038,7 @@
    "verdict": "warn",
    "finding": "كان ١٨٠ · سبق ونزل ٥٢",
    "url": "https://www.amazon.sa/-/ar/dp/B075JS32MV",
-   "avail": "oos",
+   "avail": "low",
    "ev": {
     "prev": 180,
     "min": 52,
@@ -6048,7 +6048,7 @@
     "url": "https://www.kanbkam.com/sa/ar/p-B075JS32MV"
    },
    "firstSeen": "2026-11-23",
-   "availNote": "أمازون: نفد المخزون — لا يوجد زر «أضف إلى السلة»",
+   "availNote": "أمازون: متبقي 1",
    "lastChecked": "2026-11-30",
    "img": "https://m.media-amazon.com/images/I/710rKt++4jL._AC_SL500_.jpg",
    "name_en": "Dickies Men's Leather No-Scratch Mechanic Work Belt",
@@ -6086,14 +6086,14 @@
    "store": "amazon",
    "cat": "أزياء",
    "name": "تي شيرت بأكمام قصيرة ورقبة ضيقة مزين برسومات جرافيك للرجال من لي فايس (عبوة من قطعة واحدة)",
-   "price": 64,
+   "price": 59,
    "was": null,
    "ref": 169,
    "refKind": "history",
-   "verdict": "warn",
+   "verdict": "ok",
    "finding": "كان ١٦٩ · أقل سعر مسجل",
    "url": "https://www.amazon.sa/-/ar/dp/B00Z9CDHZE",
-   "avail": "in",
+   "avail": "low",
    "ev": {
     "prev": 169,
     "min": 59,
@@ -6103,7 +6103,7 @@
     "url": "https://www.kanbkam.com/sa/ar/p-B00Z9CDHZE"
    },
    "firstSeen": "2026-11-23",
-   "availNote": "",
+   "availNote": "أمازون: متبقي 1",
    "lastChecked": "2026-11-30",
    "img": "https://m.media-amazon.com/images/I/51jwhh8zTUL._AC_SL500_.jpg",
    "name_en": "Levi's mens GRAPHIC SET-IN NECK T-Shirt (pack of 1)"
@@ -7051,7 +7051,7 @@
    "store": "amazon",
    "cat": "أزياء",
    "name": "تيشيرت بتصميم درج إلى القمر مع طبعة عبارة \"Pink Floyd\" للبالغين من الجنسين من ليكويد بلو (",
-   "price": 126,
+   "price": 120,
    "was": null,
    "ref": 144.42,
    "refKind": "history",
@@ -7620,7 +7620,7 @@
    "finding": "كان ٤١٩ · أقل سعر مسجل",
    "url": "https://www.amazon.sa/-/ar/dp/B09JP1HNZ2",
    "avail": "low",
-   "availNote": "أمازون: متبقي 2",
+   "availNote": "أمازون: متبقي 3",
    "ev": {
     "prev": 419,
     "min": 225.57,
@@ -10387,7 +10387,7 @@
    "finding": "كان ١١٧ · أقل سعر مسجل",
    "url": "https://www.amazon.sa/-/ar/dp/B075XLL8B7",
    "avail": "low",
-   "availNote": "أمازون: متبقي 3",
+   "availNote": "أمازون: متبقي 1",
    "ev": {
     "prev": 117,
     "min": 42,
@@ -10861,15 +10861,15 @@
    "store": "amazon",
    "cat": "أطفال",
    "name": "Shining Diva Fashion Romantic Gift of True Love Titanic Heart Austrian Crystal Bracelet for Women an",
-   "price": 42,
+   "price": 40,
    "was": null,
    "ref": 103,
    "refKind": "history",
    "verdict": "ok",
    "finding": "كان ١٠٣ · أقل سعر مسجل",
    "url": "https://www.amazon.sa/-/ar/dp/B075SX9CKD",
-   "avail": "in",
-   "availNote": "",
+   "avail": "low",
+   "availNote": "أمازون: متبقي 1",
    "ev": {
     "prev": 103,
     "min": 40,
@@ -11123,8 +11123,8 @@
    "verdict": "ok",
    "finding": "كان ١٥٠ · أقل سعر مسجل",
    "url": "https://www.amazon.sa/-/ar/dp/B0F61SLZGT",
-   "avail": "low",
-   "availNote": "أمازون: متبقي 1",
+   "avail": "ended",
+   "availNote": "أمازون: عاد السعر إلى ١٩٥ — انتهى العرض",
    "ev": {
     "prev": 150,
     "min": 61.19,
@@ -12172,7 +12172,7 @@
    "finding": "كان ٢٢٠ · سبق ونزل ١٠٢",
    "url": "https://www.amazon.sa/-/ar/dp/B01N1KJ4SO",
    "avail": "low",
-   "availNote": "أمازون: متبقي 2",
+   "availNote": "أمازون: متبقي 1",
    "ev": {
     "prev": 219.63,
     "min": 102.2,
@@ -15258,15 +15258,15 @@
    "store": "amazon",
    "cat": "أزياء",
    "name": "جيرزيز تي شيرت باكمام طويلة للرجال, رمادي, L",
-   "price": 36,
+   "price": 107,
    "was": null,
    "ref": 108,
    "refKind": "history",
-   "verdict": "warn",
+   "verdict": "bad",
    "finding": "كان ١٠٨ · سبق ونزل ٣٢",
    "url": "https://www.amazon.sa/-/ar/dp/B00T7TY2FE",
-   "avail": "low",
-   "availNote": "أمازون: متبقي 1",
+   "avail": "in",
+   "availNote": "",
    "ev": {
     "prev": 108,
     "min": 32.02,
@@ -15392,7 +15392,8 @@
    "firstSeen": "2026-11-26",
    "lastChecked": "2026-11-30",
    "img": "https://m.media-amazon.com/images/I/81IvxbOjwPL._AC_SL500_.jpg",
-   "name_en": "FRYE Melissa Swing Pack Zip Crossbody Bag"
+   "name_en": "FRYE Melissa Swing Pack Zip Crossbody Bag",
+   "model": "34DB0354-BEI"
   },
   {
    "id": "amazon:B000AQVRWO",
@@ -15419,7 +15420,8 @@
    "firstSeen": "2026-11-26",
    "lastChecked": "2026-11-30",
    "img": "https://m.media-amazon.com/images/I/71061J6q+TL._AC_SL500_.jpg",
-   "name_en": "Casio Men's Grey Dial Silicone Band Watch - Dbc-32-1Adf One Size"
+   "name_en": "Casio Men's Grey Dial Silicone Band Watch - Dbc-32-1Adf One Size",
+   "model": "DBC-32-1ADF"
   },
   {
    "id": "amazon:B00XBBJ6P0",
@@ -15446,7 +15448,8 @@
    "firstSeen": "2026-11-26",
    "lastChecked": "2026-11-30",
    "img": "https://m.media-amazon.com/images/I/71GLEfySE8L._AC_SL500_.jpg",
-   "name_en": "French Toast Girls' Long Sleeve Oxford Blouse"
+   "name_en": "French Toast Girls' Long Sleeve Oxford Blouse",
+   "model": "SE9287J"
   },
   {
    "id": "amazon:B08VTDCVW4",
@@ -15473,7 +15476,8 @@
    "firstSeen": "2026-11-26",
    "lastChecked": "2026-11-30",
    "img": "https://m.media-amazon.com/images/I/71QlxR9BN0L._AC_SL500_.jpg",
-   "name_en": "Vilhelm Parfumeri Basilico & Fellini Eau de Parfum 100ml"
+   "name_en": "Vilhelm Parfumeri Basilico & Fellini Eau de Parfum 100ml",
+   "model": "VILNCU012"
   },
   {
    "id": "amazon:B098JFRXG9",
@@ -15527,7 +15531,8 @@
    "firstSeen": "2026-11-26",
    "lastChecked": "2026-11-30",
    "img": "https://m.media-amazon.com/images/I/618JVGUrl7L._AC_SL500_.jpg",
-   "name_en": "Baseus Picogo AM41 Power Bank, Ultra Slim 10000 mAh Qi2 Magsafe Powerbank 15 W Wireless, PD 27 W Quick Charge"
+   "name_en": "Baseus Picogo AM41 Power Bank, Ultra Slim 10000 mAh Qi2 Magsafe Powerbank 15 W Wireless, PD 27 W Quick Charge",
+   "model": "PPKPC-1027G"
   },
   {
    "id": "amazon:B0CGD9NHRF",
@@ -15608,7 +15613,8 @@
    "firstSeen": "2026-11-26",
    "lastChecked": "2026-11-30",
    "img": "https://m.media-amazon.com/images/I/61hUFtvkDHL._AC_SL500_.jpg",
-   "name_en": "Styleville.in Women's Rayon Fit and Flare Midi Casual Dress"
+   "name_en": "Styleville.in Women's Rayon Fit and Flare Midi Casual Dress",
+   "model": "SNADRF501683"
   },
   {
    "id": "amazon:B07C7LJZDD",
@@ -15635,7 +15641,8 @@
    "firstSeen": "2026-11-26",
    "lastChecked": "2026-11-30",
    "img": "https://m.media-amazon.com/images/I/61jXLi5UTmL._AC_SL500_.jpg",
-   "name_en": "Kihatwin Men's Solid Color Skinny Knit Tie Vintage Smart Formal Cotton Necktie for Groom"
+   "name_en": "Kihatwin Men's Solid Color Skinny Knit Tie Vintage Smart Formal Cotton Necktie for Groom",
+   "model": "PT-42767"
   },
   {
    "id": "amazon:B09J2LF2CJ",
@@ -16108,7 +16115,7 @@
    "store": "amazon",
    "cat": "إلكترونيات",
    "name": "سماعة راس للالعاب هايبرد اتش3برو من اي بي او اس (ابيض)",
-   "price": 313,
+   "price": 304,
    "was": null,
    "ref": 757.24,
    "refKind": "history",
@@ -16239,7 +16246,8 @@
    "firstSeen": "2026-11-26",
    "lastChecked": "2026-11-30",
    "img": "https://m.media-amazon.com/images/I/514b-NgNphL._AC_SL500_.jpg",
-   "name_en": "Rapiddominance The Few Military Graphics T-Shirt"
+   "name_en": "Rapiddominance The Few Military Graphics T-Shirt",
+   "model": "S28-MAR-BLK-03"
   },
   {
    "id": "amazon:B09S3HCF5L",
@@ -16266,7 +16274,8 @@
    "firstSeen": "2026-11-26",
    "lastChecked": "2026-11-30",
    "img": "https://m.media-amazon.com/images/I/71RlOgFT-wL._AC_SL500_.jpg",
-   "name_en": "Longwalk Women Fashion Casual Boot High Ankle Heel for Girls Boot"
+   "name_en": "Longwalk Women Fashion Casual Boot High Ankle Heel for Girls Boot",
+   "model": "Boot9619"
   },
   {
    "id": "amazon:B07B27HPRF",
@@ -16320,7 +16329,8 @@
    "firstSeen": "2026-11-26",
    "lastChecked": "2026-11-30",
    "img": "https://m.media-amazon.com/images/I/61JCCuzGWhL._AC_SL500_.jpg",
-   "name_en": "Gildan mens Dryblend Long Sleeve T-shirt, Style G8400, 2-pack Shirt (pack of 2)"
+   "name_en": "Gildan mens Dryblend Long Sleeve T-shirt, Style G8400, 2-pack Shirt (pack of 2)",
+   "model": "G8400"
   },
   {
    "id": "amazon:B004KMEKOG",
@@ -16347,7 +16357,8 @@
    "firstSeen": "2026-11-26",
    "lastChecked": "2026-11-30",
    "img": "https://m.media-amazon.com/images/I/71IXD6A31sL._AC_SL500_.jpg",
-   "name_en": "Regatta Men's S/S Thermal Vest Vest (pack of 1)"
+   "name_en": "Regatta Men's S/S Thermal Vest Vest (pack of 1)",
+   "model": "TRU111"
   },
   {
    "id": "amazon:B01KLJZPCM",
@@ -16388,8 +16399,8 @@
    "verdict": "ok",
    "finding": "كان ١٩٨ · أقل سعر مسجل",
    "url": "https://www.amazon.sa/-/ar/dp/B089R47TX6",
-   "avail": "in",
-   "availNote": "",
+   "avail": "low",
+   "availNote": "أمازون: متبقي 3",
    "ev": {
     "prev": 197.75,
     "min": 83.25,
@@ -16428,7 +16439,8 @@
    "firstSeen": "2026-11-26",
    "lastChecked": "2026-11-30",
    "img": "https://m.media-amazon.com/images/I/71WlSgboncL._AC_SL500_.jpg",
-   "name_en": "Tweezerman Point Tweezer - Model No. 24-BR, Midnight Sky, 1 Count"
+   "name_en": "Tweezerman Point Tweezer - Model No. 24-BR, Midnight Sky, 1 Count",
+   "model": "1241-br"
   },
   {
    "id": "amazon:B0CPG8QWC2",
@@ -16489,11 +16501,11 @@
    "store": "amazon",
    "cat": "أطفال",
    "name": "روبيز زي التنين التنكري للأطفال، مقاس M",
-   "price": 69,
+   "price": 169,
    "was": null,
    "ref": 183.74,
    "refKind": "history",
-   "verdict": "ok",
+   "verdict": "warn",
    "finding": "كان ١٨٤ · أقل سعر مسجل",
    "url": "https://www.amazon.sa/-/ar/dp/B07NXXHH69",
    "avail": "in",
@@ -16597,7 +16609,7 @@
    "store": "amazon",
    "cat": "ألعاب",
    "name": "ايزي جارد EC003N-V-1 PKE بدون مفتاح دخول السيارة بدون مفتاح انذار امان زر بدء",
-   "price": 412,
+   "price": 434,
    "was": null,
    "ref": 529,
    "refKind": "history",
@@ -16617,7 +16629,8 @@
    "firstSeen": "2026-11-26",
    "lastChecked": "2026-11-30",
    "img": "https://m.media-amazon.com/images/I/61dLqiGn2GL._AC_SL500_.jpg",
-   "name_en": "EASYGUARD EC003N-V-1 PKE Passive Keyless Entry Car Break-in Alarm Security Push Start Button Remote Control"
+   "name_en": "EASYGUARD EC003N-V-1 PKE Passive Keyless Entry Car Break-in Alarm Security Push Start Button Remote Control",
+   "model": "EC003N-V-1"
   },
   {
    "id": "amazon:B08F9PDPV8",
@@ -16725,7 +16738,8 @@
    "firstSeen": "2026-11-26",
    "lastChecked": "2026-11-30",
    "img": "https://m.media-amazon.com/images/I/71JCFXZ6NcL._AC_SL500_.jpg",
-   "name_en": "Geekria Speaker Case Cover Compatible with Bang & Olufsen Beosound A1 3rd Gen, 2nd Gen, Beoplay A1"
+   "name_en": "Geekria Speaker Case Cover Compatible with Bang & Olufsen Beosound A1 3rd Gen, 2nd Gen, Beoplay A1",
+   "model": "PJZ127-01"
   },
   {
    "id": "amazon:B0DCFTTF4W",
@@ -16779,7 +16793,8 @@
    "firstSeen": "2026-11-26",
    "lastChecked": "2026-11-30",
    "img": "https://m.media-amazon.com/images/I/61Bn9XyV3oL._AC_SL500_.jpg",
-   "name_en": "Goabroa Acrylic Display Risers, Clear Rectangle Stands Shelf for Display 6pcs"
+   "name_en": "Goabroa Acrylic Display Risers, Clear Rectangle Stands Shelf for Display 6pcs",
+   "model": "HATHS-SH8-40"
   },
   {
    "id": "amazon:B09V2QBY6P",
@@ -17518,7 +17533,8 @@
    "firstSeen": "2026-11-27",
    "lastChecked": "2026-11-30",
    "img": "https://m.media-amazon.com/images/I/71Tim+yZznL._AC_SL500_.jpg",
-   "name_en": "Dabur Hajmola Anardana (120 Tablet)"
+   "name_en": "Dabur Hajmola Anardana (120 Tablet)",
+   "model": "FC405120 - For ARIPL Pantry"
   },
   {
    "id": "amazon:B08ZHCSHN4",
@@ -17628,7 +17644,8 @@
    "firstSeen": "2026-11-27",
    "lastChecked": "2026-11-30",
    "img": "https://m.media-amazon.com/images/I/61G-7lIqesL._AC_SL500_.jpg",
-   "name_en": "Holikme 2 Pack Door Draft Stopper Under Door Draft Blocker Insulator Door Sweep Weather Stripping Noise"
+   "name_en": "Holikme 2 Pack Door Draft Stopper Under Door Draft Blocker Insulator Door Sweep Weather Stripping Noise",
+   "model": "2 Pack Door Draft Stopper-1"
   },
   {
    "id": "amazon:B07H2ZXVWS",
@@ -17765,7 +17782,8 @@
    "availNote": "",
    "lastChecked": "2026-11-30",
    "img": "https://m.media-amazon.com/images/I/51z40nSjNKL._AC_SL500_.jpg",
-   "name_en": "Outoshe Women's Satin Long Skirt with Hidden Elastic Waist"
+   "name_en": "Outoshe Women's Satin Long Skirt with Hidden Elastic Waist",
+   "model": "OT-SK9350-Beige-L"
   },
   {
    "id": "amazon:B097N5V4ST",
@@ -18204,7 +18222,8 @@
    "availNote": "أمازون: متبقي 2",
    "lastChecked": "2026-11-30",
    "img": "https://m.media-amazon.com/images/I/51hNimtb+NL._AC_SL500_.jpg",
-   "name_en": "Cole Haan womens Taffeta quilted down coat with hood Down Coat"
+   "name_en": "Cole Haan womens Taffeta quilted down coat with hood Down Coat",
+   "model": "357SD362"
   },
   {
    "id": "amazon:B07NY2P4TY",
@@ -18258,7 +18277,8 @@
    "availNote": "",
    "lastChecked": "2026-11-30",
    "img": "https://m.media-amazon.com/images/I/51nWiqxz70L._AC_SL500_.jpg",
-   "name_en": "Anuj Sales 100% Certified Pearl 7.25 Ratti Natural Pearl Gemstone Original Certified moti Adjustable"
+   "name_en": "Anuj Sales 100% Certified Pearl 7.25 Ratti Natural Pearl Gemstone Original Certified moti Adjustable",
+   "model": "MOTI-QUS0-Q72"
   },
   {
    "id": "amazon:B096MQDPSY",
@@ -18285,7 +18305,8 @@
    "availNote": "أمازون: متبقي 1",
    "lastChecked": "2026-11-30",
    "img": "https://m.media-amazon.com/images/I/81CGuvtw6lS._AC_SL500_.jpg",
-   "name_en": "HammerSmith Men's Structure Regular Dress Shirt"
+   "name_en": "HammerSmith Men's Structure Regular Dress Shirt",
+   "model": "HSFSM038"
   },
   {
    "id": "amazon:B004UDFW9C",
@@ -18312,7 +18333,8 @@
    "availNote": "",
    "lastChecked": "2026-11-30",
    "img": "https://m.media-amazon.com/images/I/614OjZz-PhL._AC_SL500_.jpg",
-   "name_en": "Scuba Choice unisex-adult Modern Modern"
+   "name_en": "Scuba Choice unisex-adult Modern Modern",
+   "model": "SCMH-04-BK"
   },
   {
    "id": "amazon:B00SBDURRY",
@@ -18366,7 +18388,8 @@
    "availNote": "أمازون: متبقي 1",
    "lastChecked": "2026-11-30",
    "img": "https://m.media-amazon.com/images/I/71dKqSwPVBL._AC_SL500_.jpg",
-   "name_en": "Russell Athletic Men's Short Sleeve Dri-Power Tee"
+   "name_en": "Russell Athletic Men's Short Sleeve Dri-Power Tee",
+   "model": "629DPM0"
   },
   {
    "id": "amazon:B07RZ2W3FW",
@@ -18420,7 +18443,8 @@
    "availNote": "",
    "lastChecked": "2026-11-30",
    "img": "https://m.media-amazon.com/images/I/61u+TrGeSJL._AC_SL500_.jpg",
-   "name_en": "Treadmill Safety Key, Magnetic Safety Switch Magnet Security Lock Emergency Stop"
+   "name_en": "Treadmill Safety Key, Magnetic Safety Switch Magnet Security Lock Emergency Stop",
+   "model": "2.8cm Diameter"
   },
   {
    "id": "amazon:B07PBD1B98",
@@ -18447,7 +18471,8 @@
    "availNote": "أمازون: متبقي 1",
    "lastChecked": "2026-11-30",
    "img": "https://m.media-amazon.com/images/I/71DlLdlU4cL._AC_SL500_.jpg",
-   "name_en": "levi's womens Melanie Bomber Jacket (Standard & Plus Sizes) Jacket"
+   "name_en": "levi's womens Melanie Bomber Jacket (Standard & Plus Sizes) Jacket",
+   "model": "LW7RP570"
   },
   {
    "id": "amazon:B076VNW7HK",
@@ -18501,7 +18526,8 @@
    "availNote": "أمازون: متبقي 3",
    "lastChecked": "2026-11-30",
    "img": "https://m.media-amazon.com/images/I/71dpd-3M5ML._AC_SL500_.jpg",
-   "name_en": "Riggs Workwear Men's Foreman Short Sleeve Ripstop Work Shirt"
+   "name_en": "Riggs Workwear Men's Foreman Short Sleeve Ripstop Work Shirt",
+   "model": "3W610"
   },
   {
    "id": "amazon:B0999SWNSJ",
@@ -18528,7 +18554,8 @@
    "availNote": "",
    "lastChecked": "2026-11-30",
    "img": "https://m.media-amazon.com/images/I/61kFF5h1ZaL._AC_SL500_.jpg",
-   "name_en": "Vincent Chase By Lenskart | Full Rim Cat Eye Branded Latest and Stylish Sunglasses"
+   "name_en": "Vincent Chase By Lenskart | Full Rim Cat Eye Branded Latest and Stylish Sunglasses",
+   "model": "VC S11470"
   },
   {
    "id": "amazon:B0BL1ZYC13",
@@ -18555,7 +18582,8 @@
    "availNote": "أمازون: متبقي 2",
    "lastChecked": "2026-11-30",
    "img": "https://m.media-amazon.com/images/I/61VYa9eUYqL._AC_SL500_.jpg",
-   "name_en": "Franco Sarto Parker Ankle Strap Sandal womens Sandal"
+   "name_en": "Franco Sarto Parker Ankle Strap Sandal womens Sandal",
+   "model": "I4995L2200"
   },
   {
    "id": "amazon:B0792GX9ZT",
@@ -18582,7 +18610,8 @@
    "availNote": "أمازون: متبقي 1",
    "lastChecked": "2026-11-30",
    "img": "https://m.media-amazon.com/images/I/91OyPf-IsSL._AC_SL500_.jpg",
-   "name_en": "Dickies Womens Dri-tech Moisture Control Crew Socks Multipack SOCKS"
+   "name_en": "Dickies Womens Dri-tech Moisture Control Crew Socks Multipack SOCKS",
+   "model": "I61004"
   },
   {
    "id": "amazon:B08FV8SX89",
@@ -18636,7 +18665,8 @@
    "availNote": "أمازون: متبقي 3",
    "lastChecked": "2026-11-30",
    "img": "https://m.media-amazon.com/images/I/81b+kTW0V7L._AC_SL500_.jpg",
-   "name_en": "Tommy Jeans womens Lightweight Collarless Cropped Jean Jacket Jacket (pack of 1)"
+   "name_en": "Tommy Jeans womens Lightweight Collarless Cropped Jean Jacket Jacket (pack of 1)",
+   "model": "DW21557-900"
   },
   {
    "id": "amazon:B0BJJQXCNV",
@@ -18677,7 +18707,7 @@
    "verdict": "ok",
    "finding": "كان ٦٢ · أقل سعر مسجل",
    "url": "https://www.amazon.sa/-/ar/dp/B0DPC8JZ8K",
-   "avail": "oos",
+   "avail": "low",
    "ev": {
     "prev": 62.41,
     "min": 32.62,
@@ -18687,7 +18717,7 @@
     "url": "https://www.kanbkam.com/sa/ar/p-B0DPC8JZ8K"
    },
    "firstSeen": "2026-11-28",
-   "availNote": "أمازون: نفد المخزون — لا يوجد زر «أضف إلى السلة»",
+   "availNote": "أمازون: متبقي 3",
    "lastChecked": "2026-11-30",
    "img": "https://m.media-amazon.com/images/I/81Wp4G8OyOL._AC_SL500_.jpg",
    "name_en": "TLY Gold Silver Rings for Women Non Tarnish 18K Gold Plated Statement Rings Stackable Rings Set Dainty Cubic"
@@ -18744,7 +18774,8 @@
    "availNote": "",
    "lastChecked": "2026-11-30",
    "img": "https://m.media-amazon.com/images/I/61+wfaUcCkL._AC_SL500_.jpg",
-   "name_en": "ROPER Women's Amelia Western Boot"
+   "name_en": "ROPER Women's Amelia Western Boot",
+   "model": "34DC094-OFW"
   },
   {
    "id": "amazon:B009D4AS0Q",
@@ -18771,7 +18802,8 @@
    "availNote": "أمازون: متبقي 2",
    "lastChecked": "2026-11-30",
    "img": "https://m.media-amazon.com/images/I/71OFqRzf32L._AC_SL500_.jpg",
-   "name_en": "Venum Men's Classic"
+   "name_en": "Venum Men's Classic",
+   "model": "EU-VENUM-0003"
   },
   {
    "id": "amazon:B004I9DH0Y",
@@ -18798,7 +18830,8 @@
    "availNote": "أمازون: متبقي 1",
    "lastChecked": "2026-11-30",
    "img": "https://m.media-amazon.com/images/I/51g7PH3PdQL._AC_SL500_.jpg",
-   "name_en": "Deer Stags Manager mens Loafer"
+   "name_en": "Deer Stags Manager mens Loafer",
+   "model": "MNGR-VEGA-BLK-M-8.5"
   },
   {
    "id": "amazon:B00H10U23W",
@@ -18879,7 +18912,8 @@
    "availNote": "أمازون: متبقي 3",
    "lastChecked": "2026-11-30",
    "img": "https://m.media-amazon.com/images/I/510gTa2yN1L._AC_SL500_.jpg",
-   "name_en": "Sluban Girl's Dream Series - Wedding Room Building Blocks 398 Pieces with Minifigures"
+   "name_en": "Sluban Girl's Dream Series - Wedding Room Building Blocks 398 Pieces with Minifigures",
+   "model": "M38-B0770"
   },
   {
    "id": "amazon:B00M6POLUM",
@@ -18933,7 +18967,8 @@
    "availNote": "",
    "lastChecked": "2026-11-30",
    "img": "https://m.media-amazon.com/images/I/71xWuOTEWgL._AC_SL500_.jpg",
-   "name_en": "CRZ YOGA Pima Cotton Women Racerback Sleeveless Workout Tops Crew Neck Ruched Side Tank Top Athletic Casual"
+   "name_en": "CRZ YOGA Pima Cotton Women Racerback Sleeveless Workout Tops Crew Neck Ruched Side Tank Top Athletic Casual",
+   "model": "R884"
   },
   {
    "id": "amazon:B01I94LUCK",
@@ -18960,7 +18995,8 @@
    "availNote": "أمازون: متبقي 2",
    "lastChecked": "2026-11-30",
    "img": "https://m.media-amazon.com/images/I/719V8JgpZnL._AC_SL500_.jpg",
-   "name_en": "Hanes Women's French Terry Pant"
+   "name_en": "Hanes Women's French Terry Pant",
+   "model": "O4694"
   },
   {
    "id": "amazon:B0BYSJ3LW6",
@@ -19014,7 +19050,8 @@
    "availNote": "",
    "lastChecked": "2026-11-30",
    "img": "https://m.media-amazon.com/images/I/517mji2KCYL._AC_SL500_.jpg",
-   "name_en": "UGREEN Power Bank 20000mAh 130W USB C Fast Charging Portable Charger, Nexode"
+   "name_en": "UGREEN Power Bank 20000mAh 130W USB C Fast Charging Portable Charger, Nexode",
+   "model": "PB721"
   },
   {
    "id": "amazon:B0B64SPHRR",
@@ -19068,7 +19105,8 @@
    "availNote": "أمازون: متبقي 2",
    "lastChecked": "2026-11-30",
    "img": "https://m.media-amazon.com/images/I/61vsSSHxDsL._AC_SL500_.jpg",
-   "name_en": "Home Master Steel Electric Kettle"
+   "name_en": "Home Master Steel Electric Kettle",
+   "model": "05HM-662"
   },
   {
    "id": "amazon:B0BQ1ZBJKM",
@@ -19095,7 +19133,8 @@
    "availNote": "",
    "lastChecked": "2026-11-30",
    "img": "https://m.media-amazon.com/images/I/61YBcUfff2L._AC_SL500_.jpg",
-   "name_en": "Cole Haan Mylah Heel Pump 75mm womens Pump"
+   "name_en": "Cole Haan Mylah Heel Pump 75mm womens Pump",
+   "model": "W27897"
   },
   {
    "id": "amazon:B09TQS8YND",
@@ -19149,7 +19188,8 @@
    "availNote": "أمازون: متبقي 1",
    "lastChecked": "2026-11-30",
    "img": "https://m.media-amazon.com/images/I/81NyxadZ0iL._AC_SL500_.jpg",
-   "name_en": "Nautica Men's Uniform Short Sleeve Performance Polo"
+   "name_en": "Nautica Men's Uniform Short Sleeve Performance Polo",
+   "model": "NUFBB121-483"
   },
   {
    "id": "amazon:B0002XSXYA",
@@ -19176,7 +19216,8 @@
    "availNote": "أمازون: متبقي 2",
    "lastChecked": "2026-11-30",
    "img": "https://m.media-amazon.com/images/I/71bnlS3YgBL._AC_SL500_.jpg",
-   "name_en": "Columbia Teen-Boy's Standard Bonehead Ss Shirt"
+   "name_en": "Columbia Teen-Boy's Standard Bonehead Ss Shirt",
+   "model": "COLF7130-P"
   },
   {
    "id": "amazon:B09KMK256K",
@@ -19230,7 +19271,8 @@
    "availNote": "أمازون: متبقي 1",
    "lastChecked": "2026-11-30",
    "img": "https://m.media-amazon.com/images/I/6127xRTVf8L._AC_SL500_.jpg",
-   "name_en": "Clarks Bushacre 3 mens Chukka Boot"
+   "name_en": "Clarks Bushacre 3 mens Chukka Boot",
+   "model": "CLK-Bushacre-3-M"
   },
   {
    "id": "amazon:B0BVBR65S7",
@@ -19284,7 +19326,8 @@
    "availNote": "أمازون: متبقي 2",
    "lastChecked": "2026-11-30",
    "img": "https://m.media-amazon.com/images/I/719nhfJca9L._AC_SL500_.jpg",
-   "name_en": "Burwood Men's Brown Leather Formal Lace-Up Shoes"
+   "name_en": "Burwood Men's Brown Leather Formal Lace-Up Shoes",
+   "model": "BW 516"
   },
   {
    "id": "amazon:B0CF1TTJN1",
@@ -19365,7 +19408,8 @@
    "availNote": "",
    "lastChecked": "2026-11-30",
    "img": "https://m.media-amazon.com/images/I/519z18nJLtL._AC_SL500_.jpg",
-   "name_en": "adidas Predator Club Firm/Multi-Ground White Unisex Adults Boots"
+   "name_en": "adidas Predator Club Firm/Multi-Ground White Unisex Adults Boots",
+   "model": "NIR98"
   },
   {
    "id": "amazon:B07P8JT42Y",
@@ -19392,7 +19436,8 @@
    "availNote": "",
    "lastChecked": "2026-11-30",
    "img": "https://m.media-amazon.com/images/I/71AqU7dJbnL._AC_SL500_.jpg",
-   "name_en": "PROIRON Resistance Band Pull Up Assist Band Heavy Duty Powerlifting Exercise Stretch Bands for Powerlifting"
+   "name_en": "PROIRON Resistance Band Pull Up Assist Band Heavy Duty Powerlifting Exercise Stretch Bands for Powerlifting",
+   "model": "PRO-ZLD-9"
   },
   {
    "id": "amazon:B0FVTDK7VP",
@@ -19446,7 +19491,8 @@
    "availNote": "أمازون: متبقي 3",
    "lastChecked": "2026-11-30",
    "img": "https://m.media-amazon.com/images/I/71drTlUo7cL._AC_SL500_.jpg",
-   "name_en": "Baolira Retro Bluetooth Speaker, Portable Wireless Speaker with Crystal Clear Stereo Sound Rich Bass"
+   "name_en": "Baolira Retro Bluetooth Speaker, Portable Wireless Speaker with Crystal Clear Stereo Sound Rich Bass",
+   "model": "HM-11"
   },
   {
    "id": "amazon:B0CYY5FVWV",
@@ -19500,7 +19546,8 @@
    "name_en": "COCHARM Daith Earrings Hoop 16G Surgical Steel Tragus Septum Rings Piercing Jewelry Clear Cubic Zirconia",
    "firstSeen": "2026-11-28",
    "availNote": "",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "model": "COHP004-1"
   },
   {
    "id": "amazon:B08TVHLDG1",
@@ -19554,7 +19601,8 @@
    "name_en": "Disney Frozen Sister Styles Anna Fashion Doll with Extra-Long Red Hair, Braiding Tool & Hair Clips - Toy for Kids Ages 5 & Up",
    "firstSeen": "2026-11-28",
    "availNote": "أمازون: متبقي 1",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "model": "E7003AS00"
   },
   {
    "id": "amazon:B0DHWLB52K",
@@ -19581,7 +19629,8 @@
    "name_en": "adidas unisex-adult ADILETTE SHOWER SLIDES",
    "firstSeen": "2026-11-28",
    "availNote": "",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "model": "OMS96"
   },
   {
    "id": "amazon:B0CCS1KZZT",
@@ -19608,7 +19657,8 @@
    "name_en": "UGREEN Magsafe Power Bank 10000mAh 20W Magnetic Battery Pack Qi7.5W White",
    "firstSeen": "2026-11-28",
    "availNote": "",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "model": "PB561"
   },
   {
    "id": "amazon:B011BKZ3TU",
@@ -19991,18 +20041,19 @@
    "firstSeen": "2026-11-30",
    "availNote": "",
    "lastChecked": "2026-11-30",
-   "img": "https://m.media-amazon.com/images/I/61KriVsy0zL._AC_SL500_.jpg"
+   "img": "https://m.media-amazon.com/images/I/61KriVsy0zL._AC_SL500_.jpg",
+   "model": "pl15663jstbl03"
   },
   {
    "id": "amazon:B07XVPM534",
    "store": "amazon",
    "cat": "أزياء",
    "name": "I IHAYNER Womens Leather Handbags Purses Top-handle Totes Satchel Shoulder Bag for Ladies",
-   "price": 97.17,
+   "price": 161,
    "was": 291.29,
    "ref": 291,
    "refKind": "history",
-   "verdict": "ok",
+   "verdict": "warn",
    "finding": "كان ٢٩١ · أقل سعر مسجل",
    "url": "https://www.amazon.sa/-/ar/dp/B07XVPM534",
    "avail": "in",
@@ -20045,7 +20096,8 @@
    "availNote": "أمازون: متبقي 1",
    "lastChecked": "2026-11-30",
    "name_en": "Little Tikes Bee Pillow Racer by Little Tikes, Soft Plush Ride-On Toy for Kids",
-   "img": "https://m.media-amazon.com/images/I/71NgdOW8EcL._AC_SL500_.jpg"
+   "img": "https://m.media-amazon.com/images/I/71NgdOW8EcL._AC_SL500_.jpg",
+   "model": "657375X1"
   },
   {
    "id": "amazon:B00SJPDPNM",
@@ -20072,7 +20124,8 @@
    "availNote": "",
    "lastChecked": "2026-11-30",
    "img": "https://m.media-amazon.com/images/I/519Fwr-FgGL._AC_SL500_.jpg",
-   "name_en": "Disguise Toad Deluxe Costume"
+   "name_en": "Disguise Toad Deluxe Costume",
+   "model": "85143G"
   },
   {
    "id": "amazon:B09SV1MPHD",
@@ -20152,7 +20205,9 @@
    "firstSeen": "2026-11-30",
    "img": "https://m.media-amazon.com/images/I/61d46oYQgdL._AC_SL500_.jpg",
    "availNote": "",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "model": "SM-X210NZAEXAR",
+   "name_en": "Samsung Galaxy Tab A9+ Plus 11” 128GB Android Tablet, Big Screen, Quad Speakers, Upgraded Chipset"
   },
   {
    "id": "amazon:B0F3JW4VJV",
@@ -20179,7 +20234,8 @@
    "img": "https://m.media-amazon.com/images/I/61NbPiQsvJL._AC_SL500_.jpg",
    "name_en": "HONOR Pad X9a, 11.5″ 120Hz 2.5K Fullview Display, 128GB Storage, 8300mAh Battery, Slim Metal Body",
    "availNote": "",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "model": "ELN2-W29"
   },
   {
    "id": "amazon:B00I9FFRDI",
@@ -20259,7 +20315,9 @@
    "firstSeen": "2026-11-30",
    "availNote": "أمازون: متبقي 1",
    "lastChecked": "2026-11-30",
-   "name_en": "IZOD Uniform Young Men’s Short Sleeve Button-down Oxford Shirt"
+   "name_en": "IZOD Uniform Young Men’s Short Sleeve Button-down Oxford Shirt",
+   "model": "Z972000P-450",
+   "img": "https://m.media-amazon.com/images/I/61UuGXJ1ryL._AC_SL500_.jpg"
   },
   {
    "id": "amazon:B07S4HS9X9",
@@ -20285,7 +20343,8 @@
    "firstSeen": "2026-11-30",
    "availNote": "أمازون: متبقي 1",
    "lastChecked": "2026-11-30",
-   "img": "https://m.media-amazon.com/images/I/61mF2ofsekL._AC_SL500_.jpg"
+   "img": "https://m.media-amazon.com/images/I/61mF2ofsekL._AC_SL500_.jpg",
+   "model": "AE1006450201"
   },
   {
    "id": "amazon:B09C8NF7BR",
@@ -20311,7 +20370,8 @@
    "firstSeen": "2026-11-30",
    "availNote": "أمازون: متبقي 1",
    "lastChecked": "2026-11-30",
-   "img": "https://m.media-amazon.com/images/I/71URPN6d+eL._AC_SL500_.jpg"
+   "img": "https://m.media-amazon.com/images/I/71URPN6d+eL._AC_SL500_.jpg",
+   "name_en": "Centrino 8673-1 Men's Formal Shoe"
   },
   {
    "id": "amazon:B09GYQFZ5Y",
@@ -20338,7 +20398,8 @@
    "availNote": "أمازون: متبقي 1",
    "lastChecked": "2026-11-30",
    "img": "https://m.media-amazon.com/images/I/71TnAeDwXQL._AC_SL500_.jpg",
-   "name_en": "Nayak Men's Cotton Regular Fit Button Down Shirt"
+   "name_en": "Nayak Men's Cotton Regular Fit Button Down Shirt",
+   "model": "BLC-NY-078 A"
   },
   {
    "id": "amazon:B079QNC3C5",
@@ -20391,7 +20452,8 @@
    "firstSeen": "2026-11-30",
    "availNote": "أمازون: متبقي 2",
    "lastChecked": "2026-11-30",
-   "name_en": "Centrino 8665-3 Men's Formal Shoe"
+   "name_en": "Centrino 8665-3 Men's Formal Shoe",
+   "img": "https://m.media-amazon.com/images/I/71e9t7x6BgL._AC_SL500_.jpg"
   },
   {
    "id": "amazon:B009XD5V68",
@@ -20418,7 +20480,8 @@
    "availNote": "",
    "lastChecked": "2026-11-30",
    "img": "https://m.media-amazon.com/images/I/51+DMhS5wAL._AC_SL500_.jpg",
-   "name_en": "Djeco Space Tap Tap Game"
+   "name_en": "Djeco Space Tap Tap Game",
+   "model": "DJ06642"
   },
   {
    "id": "amazon:B081S4SQ31",
@@ -20472,7 +20535,8 @@
    "availNote": "أمازون: متبقي 1",
    "lastChecked": "2026-11-30",
    "img": "https://m.media-amazon.com/images/I/71oiGBCqlZL._AC_SL500_.jpg",
-   "name_en": "Britax Child Cup Holder for Britax Convertible Car Seats - Dishwasher Safe, Black"
+   "name_en": "Britax Child Cup Holder for Britax Convertible Car Seats - Dishwasher Safe, Black",
+   "model": "S02400800"
   },
   {
    "id": "amazon:B0F4DNMQ3P",
@@ -20498,7 +20562,8 @@
    "firstSeen": "2026-11-30",
    "availNote": "",
    "lastChecked": "2026-11-30",
-   "img": "https://m.media-amazon.com/images/I/71gvZtmjLxL._AC_SL500_.jpg"
+   "img": "https://m.media-amazon.com/images/I/71gvZtmjLxL._AC_SL500_.jpg",
+   "name_en": "LUAY Baby Girl Frock - Summer Dress for Girls 0-3 Years Sizes | Linen Birthday Dress for Infant & Toddler"
   },
   {
    "id": "amazon:B000V59CX0",
@@ -20576,7 +20641,8 @@
    "availNote": "",
    "lastChecked": "2026-11-30",
    "img": "https://m.media-amazon.com/images/I/515hyiYgelL._AC_SL500_.jpg",
-   "name_en": "Rdruko mens Sweatpants Sweatpants (pack of 1)"
+   "name_en": "Rdruko mens Sweatpants Sweatpants (pack of 1)",
+   "model": "B07DG14935"
   },
   {
    "id": "amazon:B0C1TFTVMG",
@@ -20628,7 +20694,9 @@
    "cat": "رياضة",
    "firstSeen": "2026-11-30",
    "availNote": "أمازون: متبقي 1",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "model": "Loire z 195",
+   "name_en": "Bourge Men's Loire-z-195 Sports Shoes"
   },
   {
    "id": "amazon:B0057PDZJ6",
@@ -20655,7 +20723,8 @@
    "availNote": "",
    "lastChecked": "2026-11-30",
    "img": "https://m.media-amazon.com/images/I/71MCRAIRwnL._AC_SL500_.jpg",
-   "name_en": "Cool Coolers by Fit + Fresh, Reusable & Long-Lasting Slim Ice Packs, Perfect Addition To Your Lunch Box"
+   "name_en": "Cool Coolers by Fit + Fresh, Reusable & Long-Lasting Slim Ice Packs, Perfect Addition To Your Lunch Box",
+   "model": "336FF"
   },
   {
    "id": "amazon:B0BLNC8X14",
@@ -20681,7 +20750,8 @@
    "firstSeen": "2026-11-30",
    "availNote": "",
    "lastChecked": "2026-11-30",
-   "name_en": "BLACK+DECKER Reviva 7.2V 2Ah Cordless Eco Hand Vacuum Made From 50% Recycled Material With 100% Sustainable"
+   "name_en": "BLACK+DECKER Reviva 7.2V 2Ah Cordless Eco Hand Vacuum Made From 50% Recycled Material With 100% Sustainable",
+   "model": "REVHV8C-GB"
   },
   {
    "id": "amazon:B07P8JXZBG",
@@ -20708,6 +20778,59 @@
    "availNote": "",
    "lastChecked": "2026-11-30",
    "img": "https://m.media-amazon.com/images/I/5157iUZ8XHL._AC_SL500_.jpg"
+  },
+  {
+   "id": "amazon:B09VTN2BH4",
+   "store": "amazon",
+   "name": "مكنسة وممسحة اس 7 ماكس في الترا روبوت من روبوروك،غسيل تلقائي مع حوض تعبئة فارغ للغسيل،تفريغ ذاتي،اعادة تعبئة ذاتية،رياكتيف ايه اي2.0 لتفادي",
+   "price": 4450,
+   "was": 9008,
+   "ref": 8999,
+   "refKind": "history",
+   "verdict": "ok",
+   "finding": "كان ٨٬٩٩٩ · أقل سعر مسجل",
+   "url": "https://www.amazon.sa/-/ar/dp/B09VTN2BH4",
+   "avail": "low",
+   "ev": {
+    "prev": 8999,
+    "min": 4450,
+    "max": 9350,
+    "src": "kanbkam",
+    "on": "2026-11-30",
+    "url": "https://www.kanbkam.com/sa/ar/p-B09VTN2BH4"
+   },
+   "cat": "المنزل",
+   "model": "roborock Saros 10R",
+   "firstSeen": "2026-11-30",
+   "availNote": "أمازون: متبقي 1",
+   "lastChecked": "2026-11-30",
+   "name_en": "roborock S7 MaxV Ultra Robot Vacuum and Mop, Auto Mop Washing with Empty Wash Fill Dock, Self Emptying"
+  },
+  {
+   "id": "amazon:B09DPRFYXJ",
+   "store": "amazon",
+   "name": "واقي شاشة من إل إكس كيه لساعة آبل ووتش 45 ملم مصنوع من TPU عبوة 8 قطع مقاوم للخدش و ذاتي الإصلاح و عالي الوضوح",
+   "price": 38.06,
+   "was": 91.27,
+   "ref": 91.19,
+   "refKind": "history",
+   "verdict": "warn",
+   "finding": "كان ٩١ · سبق ونزل ٢٠",
+   "url": "https://www.amazon.sa/-/ar/dp/B09DPRFYXJ",
+   "avail": "in",
+   "ev": {
+    "prev": 91.19,
+    "min": 20.06,
+    "max": 280.24,
+    "src": "kanbkam",
+    "on": "2026-11-30",
+    "url": "https://www.kanbkam.com/sa/ar/p-B09DPRFYXJ"
+   },
+   "cat": "إلكترونيات",
+   "firstSeen": "2026-11-30",
+   "availNote": "",
+   "lastChecked": "2026-11-30",
+   "name_en": "LXK [8 Pack] Screen Protector for Apple Watch Series 7 45mm"
   }
  ]
 }

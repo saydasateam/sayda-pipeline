@@ -43,7 +43,7 @@
    "kind": "bank",
    "code": "",
    "text": "من صفحة شروط العرض في موقع جرير اليوم («خصم إضافي مع بطاقات برق Visa»): «يسري خصم 20٪ وبحد أقصى 200 ريال على جميع الأصناف باستثناء هاتف iPhone 18 Pro وهاتف iPhone 18 Pro Max وهاتف iPhone Duo، والطلبات المسبقة والبطاقات الرقمية أو البطاقات القابلة للشحن وشهادات الهدايا وبطاقات الهدايا وأوراق النسخ». خاص ببطاقة برق فيزا ولا يسري على بطاقات برق مدى، يطبق تلقائياً عند الدفع بكامل المبلغ بالبطاقة (لا يوجد رمز ترويجي)، عملية شراء واحدة لكل عميل وبطاقة، في معارض جرير وموقعه وتطبيقه في السعودية، ولا يسري عبر Apple Pay أو Samsung Pay أو Mada Pay أو التقسيط. يسري من 26 نوفمبر 2026 حتى 3 ديسمبر 2026.",
-   "verified": "2026-11-29",
+   "verified": "2026-11-30",
    "perk": "خصم 20% بحد أقصى 200 ريال ببطاقة برق فيزا",
    "perk_en": "20% off, max 200 SAR, with a Barq Visa card",
    "label_en": "Jarir",
@@ -103,6 +103,24 @@
    "label_en": "noon",
    "text_en": "“15% off, up to 75 SAR, when paying with Al Rajhi prepaid cards using code ARB15” From the Al Rajhi offer page on noon (/saudi-ar/alrajhi/) today, under “Terms and Conditions”: for Al Rajhi Bank credit and prepaid card holders, one order per card type. Minimum order 100 SAR. Valid from 27 November 2026 00:01 to 30 November 2026 23:59 Saudi time. Excludes mobile phones, tablets under 500 SAR, jewellery and selected AirPods models. Not valid on Al Rajhi debit or mada cards, nor with noon credit, noon Pay or Apple Pay, and cannot be combined with any other voucher or code.",
    "url": "https://www.noon.com/saudi-ar/alrajhi/"
+  },
+  {
+   "stores": [
+    "almanea"
+   ],
+   "label": "المنيع",
+   "kind": "bank",
+   "code": "",
+   "text": "من موقع المنيع اليوم: قسم «عرض البنك الأهلي 15%» («عروض بطاقات البنك الاهلي - 15% خصم اضافي») يضم 386 منتجاً مختاراً تحمل وسم «خصم الاهلي15%». مدة العرض في بيانات الصفحة: من 28 نوفمبر 2026 حتى 30 نوفمبر 2026 الساعة 23:59. لم تذكر الصفحة حداً أقصى للخصم.",
+   "verified": "2026-11-30",
+   "wallet": [
+    "snb"
+   ],
+   "perk": "خصم إضافي ١٥٪ ببطاقات الأهلي على منتجات مختارة",
+   "perk_en": "Extra 15% off with SNB cards, on selected products",
+   "label_en": "Almanea",
+   "text_en": "From Almanea's site today: the «SNB offer 15%» section («SNB card offers - 15% extra discount») lists 386 selected products tagged «SNB 15% discount». The page data gives the offer period as 28 November 2026 to 30 November 2026, 23:59. The page states no maximum discount.",
+   "url": "https://www.almanea.sa/snb-offer-15-discount-c-7705"
   }
  ]
 }
