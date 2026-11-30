@@ -1769,5 +1769,57 @@
     "why": "accessory, not the product"
    }
   ]
+ },
+ "extra:100440224": {
+  "q": "hisense 75U7Q PRO 75",
+  "sampledAt": "2026-11-30",
+  "rowPrice": 4899,
+  "n": 0,
+  "merchantCount": 0,
+  "min": null,
+  "avg": null,
+  "max": null,
+  "market": null,
+  "sources": [],
+  "rejected": []
+ },
+ "extra:100539690": {
+  "q": "lg 85QNED7EB6T 85",
+  "sampledAt": "2026-11-30",
+  "rowPrice": 4199,
+  "n": 0,
+  "merchantCount": 0,
+  "min": null,
+  "avg": null,
+  "max": null,
+  "market": null,
+  "sources": [],
+  "rejected": []
+ },
+ "extra:100497473": {
+  "q": "lg RH10X56V2NP",
+  "sampledAt": "2026-11-30",
+  "rowPrice": 3939,
+  "n": 0,
+  "merchantCount": 0,
+  "min": null,
+  "avg": null,
+  "max": null,
+  "market": null,
+  "sources": [],
+  "rejected": []
+ },
+ "extra:100539691": {
+  "q": "lg 75NU830B6LA 75",
+  "sampledAt": "2026-11-30",
+  "rowPrice": 2399,
+  "n": 0,
+  "merchantCount": 0,
+  "min": null,
+  "avg": null,
+  "max": null,
+  "market": null,
+  "sources": [],
+  "rejected": []
  }
 }

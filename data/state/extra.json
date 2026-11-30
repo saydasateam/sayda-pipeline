@@ -1,7 +1,7 @@
 {
  "store": "extra",
  "updated": "2026-11-30",
- "checkedAt": "2026-11-30T12:57:26.025+03:00",
+ "checkedAt": "2026-11-30T16:45:50.613+03:00",
  "rows": [
   {
    "id": "extra:100311604",
@@ -377,8 +377,8 @@
    "verdict": "ok",
    "finding": "كان ٩٩ · سبق ونزل ٣٩",
    "url": "https://www.extra.com/ar-sa/mobiles-tablets/accessories/power-bank/goui-lux-10000mah-qi-power-bank-type-c-rubber-suction-cup-7-black/p/100135734",
-   "avail": "in",
-   "availNote": "",
+   "avail": "gone",
+   "availNote": "إكسترا: الصفحة غير موجودة",
    "ev": {
     "prev": 99,
     "min": 39,
@@ -628,7 +628,7 @@
    "verdict": "ok",
    "finding": "كان ٣٬٧٨٩ · سبق ونزل ٣٬٢٣٩",
    "url": "https://www.extra.com/ar-sa/large-appliances-/dishwashers/free-standing/lg-dishwasher-14-place-setting-10-programs-dual-zone-wash-black/p/100364094",
-   "avail": "oos",
+   "avail": "in",
    "ev": {
     "prev": 3789,
     "min": 3239,
@@ -638,7 +638,7 @@
     "url": "https://www.kanbkam.com/sa/ar/p-e100364094"
    },
    "firstSeen": "2026-11-22",
-   "availNote": "إكسترا: نفد المخزون — لا يوجد زر «أضف إلى السلة»",
+   "availNote": "",
    "lastChecked": "2026-11-30",
    "img": "https://media.extra.com/s/aurora/100364094_800/LG-Dishwasher%2C-14-Place-Setting%2C-10-Programs%2C-Dual-zone-Wash%2C-Black?locale=en-GB,ar-*,*",
    "name_en": "LG Dishwasher, 14 Place Setting, 10 Programs, Dual zone Wash, Black",
@@ -2340,6 +2340,74 @@
    "lastChecked": "2026-11-30",
    "img": "https://media.extra.com/s/aurora/100023757_800/ClassPro%2C-Electric-Oven%2C-45L%2C-Stainless-Steel?locale=en-GB,ar-*,*",
    "name_en": "ClassPro, Electric Oven, 45L, Stainless Steel"
+  },
+  {
+   "id": "extra:100521376",
+   "store": "extra",
+   "cat": "شاشات",
+   "name": "تي سي ال، تلفزيون 85 بوصة، ميني ليد، ذكي، 144 هرتز",
+   "price": 12599,
+   "was": null,
+   "ref": null,
+   "verdict": "na",
+   "untracked": true,
+   "model": "85C8L",
+   "url": "https://www.extra.com/ar-sa/p/100521376",
+   "avail": "in",
+   "firstSeen": "2026-11-30",
+   "availNote": "",
+   "lastChecked": "2026-11-30"
+  },
+  {
+   "id": "extra:100526002",
+   "store": "extra",
+   "cat": "إلكترونيات",
+   "name": "تي سي ال، 85 بوصة، ميني ليد، ذكي، 144 هرتز",
+   "price": 7599,
+   "was": null,
+   "ref": null,
+   "verdict": "na",
+   "untracked": true,
+   "model": "85C79L",
+   "url": "https://www.extra.com/ar-sa/p/100526002",
+   "avail": "in",
+   "firstSeen": "2026-11-30",
+   "availNote": "",
+   "lastChecked": "2026-11-30"
+  },
+  {
+   "id": "extra:100526000",
+   "store": "extra",
+   "cat": "إلكترونيات",
+   "name": "تي سي ال، 75 بوصة، ميني ليد، ذكي، 144 هرتز",
+   "price": 6399,
+   "was": null,
+   "ref": null,
+   "verdict": "na",
+   "untracked": true,
+   "model": "75C79L",
+   "url": "https://www.extra.com/ar-sa/p/100526000",
+   "avail": "in",
+   "firstSeen": "2026-11-30",
+   "availNote": "",
+   "lastChecked": "2026-11-30"
+  },
+  {
+   "id": "extra:100502499",
+   "store": "extra",
+   "cat": "المنزل",
+   "name": "تينيكو فلور وان اس 9 أرتست ، مكنسة ستيم للتنظيف الرطب والجاف",
+   "price": 2999,
+   "was": null,
+   "ref": null,
+   "verdict": "na",
+   "untracked": true,
+   "model": "FW2A1500AE",
+   "url": "https://www.extra.com/ar-sa/p/100502499",
+   "avail": "in",
+   "firstSeen": "2026-11-30",
+   "availNote": "",
+   "lastChecked": "2026-11-30"
   }
  ]
 }
