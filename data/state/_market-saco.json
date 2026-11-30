@@ -1,20 +1,30 @@
 {
  "saco:dyson-v15-detect-extra-cordless-vacuum-cleaner-nickel-blue-476609-01-p-000000000000113865": {
   "q": "dyson V15",
-  "sampledAt": "2026-11-23",
+  "sampledAt": "2026-11-30",
   "rowPrice": 1499,
-  "n": 0,
-  "merchantCount": 0,
-  "min": null,
-  "avg": null,
-  "max": null,
-  "market": null,
-  "sources": [],
+  "n": 1,
+  "merchantCount": 1,
+  "min": 1484,
+  "avg": 1484,
+  "max": 1484,
+  "market": {
+   "store": "Amazon.sa",
+   "price": 1484,
+   "url": "https://www.kanbkam.com/sa/en/dyson-v15-detect-absolute-vacuum-cleaner-sv47-bluenickle-B0CJTZ134G"
+  },
+  "sources": [
+   {
+    "merchant": "Amazon.sa",
+    "price": 1484,
+    "url": "https://www.kanbkam.com/sa/en/dyson-v15-detect-absolute-vacuum-cleaner-sv47-bluenickle-B0CJTZ134G"
+   }
+  ],
   "rejected": []
  },
  "saco:panasonic-15-place-settings-freestanding-dishwasher-grey-and-black-np-fmk16xesa-p-000000000000110763": {
   "q": "panasonic NP-FMK16XESA",
-  "sampledAt": "2026-11-23",
+  "sampledAt": "2026-11-30",
   "rowPrice": 4039,
   "n": 0,
   "merchantCount": 0,
@@ -27,7 +37,7 @@
  },
  "saco:panasonic-premium-side-by-side-refrigerator-silver-588-liter-nr-bs780mssa-p-000000000000100089": {
   "q": "panasonic NR-BS780MSSA",
-  "sampledAt": "2026-11-23",
+  "sampledAt": "2026-11-30",
   "rowPrice": 5249,
   "n": 0,
   "merchantCount": 0,
@@ -40,7 +50,7 @@
  },
  "saco:panasonic-front-load-washing-machine-with-dryer-dark-silver-and-black-8-6kg-na-s16ml1lsa-p-000000000000100099": {
   "q": "panasonic NA-S16ML1LSA",
-  "sampledAt": "2026-11-23",
+  "sampledAt": "2026-11-30",
   "rowPrice": 2919,
   "n": 0,
   "merchantCount": 0,
@@ -53,7 +63,7 @@
  },
  "saco:startech-18k-btu-wi-fi-control-hot-and-cold-inverter-split-air-conditioner-white-st-hc18sacinv-wifi-p-s0000002383": {
   "q": "startech ST-HC18SACINVWIFI air",
-  "sampledAt": "2026-11-23",
+  "sampledAt": "2026-11-30",
   "rowPrice": 1899,
   "n": 0,
   "merchantCount": 0,
@@ -66,7 +76,7 @@
  },
  "saco:startech-12k-btu-wi-fi-control-hot-and-cold-inverter-split-air-conditioner-white-st-hc12sacinv-wifi-p-s0000002381": {
   "q": "startech ST-HC12SACINVWIFI air",
-  "sampledAt": "2026-11-23",
+  "sampledAt": "2026-11-30",
   "rowPrice": 1499,
   "n": 0,
   "merchantCount": 0,
@@ -79,7 +89,7 @@
  },
  "saco:traeger-pro-575-precise-temperature-control-wood-pellet-grill-black-tfb57glec-p-000000000000098321": {
   "q": "traeger TFB57GLEC pro",
-  "sampledAt": "2026-11-23",
+  "sampledAt": "2026-11-30",
   "rowPrice": 5499,
   "n": 0,
   "merchantCount": 0,
@@ -92,7 +102,7 @@
  },
  "saco:krups-1370w-coffee-crush-bean-to-cup-fully-automated-coffee-machine-black-and-silver-sa403bm0-p-000000000000113838": {
   "q": "krups SA403BM0",
-  "sampledAt": "2026-11-23",
+  "sampledAt": "2026-11-30",
   "rowPrice": 1399,
   "n": 0,
   "merchantCount": 0,
@@ -105,7 +115,7 @@
  },
  "saco:karcher-1900w-sc-3-easyfix-corded-steam-vacuum-cleaner-white-and-black-je1-513-652-p-000000000000095548": {
   "q": "karcher JE1.513-652",
-  "sampledAt": "2026-11-23",
+  "sampledAt": "2026-11-30",
   "rowPrice": 999,
   "n": 0,
   "merchantCount": 0,
@@ -118,7 +128,7 @@
  },
  "saco:philips-1900w-powerpro-compact-bagless-canister-vacuum-cleaner-multicolor-1-5-liter-fc9351-61-p-000000000000076851": {
   "q": "philips FC935161",
-  "sampledAt": "2026-11-23",
+  "sampledAt": "2026-11-30",
   "rowPrice": 399,
   "n": 0,
   "merchantCount": 0,
@@ -131,7 +141,7 @@
  },
  "saco:black-decker-1800w-8-in-1-digital-air-fryer-with-window-black-and-silver-7-2-liter-af7210-b5-p-000000000000103346": {
   "q": "black AF7210-B5 air",
-  "sampledAt": "2026-11-23",
+  "sampledAt": "2026-11-30",
   "rowPrice": 249,
   "n": 0,
   "merchantCount": 0,
@@ -144,7 +154,7 @@
  },
  "saco:hamilton-beach-1000w-11-in-1-food-processor-black-and-clear-fp1012-me-p-000000000000096674": {
   "q": "hamilton FP1012-ME",
-  "sampledAt": "2026-11-23",
+  "sampledAt": "2026-11-30",
   "rowPrice": 379,
   "n": 0,
   "merchantCount": 0,
@@ -157,7 +167,7 @@
  },
  "saco:dewalt-18v-2ah-cordless-hammer-drill-driver-black-and-yellow-13mm-dcd778d2t-gb-p-000000000000044036": {
   "q": "dewalt DCD778D2T-GB",
-  "sampledAt": "2026-11-23",
+  "sampledAt": "2026-11-30",
   "rowPrice": 499,
   "n": 0,
   "merchantCount": 0,
@@ -170,15 +180,50 @@
  },
  "saco:3m-filtrete-110w-premium-quality-room-air-purifier-white-fap-c03-ws-2g-p-000000000000072318": {
   "q": "3m FAP-C03-WS-2G air",
-  "sampledAt": "2026-11-23",
+  "sampledAt": "2026-11-30",
   "rowPrice": 599,
-  "n": 0,
-  "merchantCount": 0,
-  "min": null,
-  "avg": null,
-  "max": null,
-  "market": null,
-  "sources": [],
+  "n": 7,
+  "merchantCount": 2,
+  "min": 599,
+  "avg": 1565,
+  "max": 1770,
+  "market": {
+   "store": "Amazon.sa",
+   "price": 599,
+   "url": "https://www.kanbkam.com/sa/en/3m-filtrete-fapc03ws2g-room-air-purifier-captures-99-of-airborne-particles-allergen-reduction-up-to-66-square-meters-ideal-for-medium-office-bedroom-kitchen-1-unitctn-B097DLVTY2"
+  },
+  "sources": [
+   {
+    "merchant": "noon",
+    "price": 1770,
+    "url": "https://www.kanbkam.com/sa/en/3m-filtrete-fapc03ws2g-room-air-purifier-captures-99-of-airborne-particles-allergen-reduction-up-to-66-square-meters-ideal-for-medium-office-bedroom-kitchen-1-unitctn-Z3EEE7506BFF3E64BE1F5Z"
+   },
+   {
+    "merchant": "noon",
+    "price": 1770,
+    "url": "https://www.kanbkam.com/sa/en/3m-filtrete-fapc03ws2g-room-air-purifier-captures-99-of-airborne-particles-allergen-reduction-up-to-66-square-meters-ideal-for-medium-office-bedroom-kitchen-1-unitctn-ZC088B11AFB2A093FBD9FZ"
+   },
+   {
+    "merchant": "noon",
+    "price": 1639,
+    "url": "https://www.kanbkam.com/sa/en/3m-fapc03ws2g-room-air-purifier-captures-99-of-airborne-particles-allergen-reduction-up-to-66-square-meters-ideal-for-medium-office-bedroom-kitchen-1-unitctn-ZC5B6F6C10A6E2A53836EZ"
+   },
+   {
+    "merchant": "Amazon.sa",
+    "price": 599,
+    "url": "https://www.kanbkam.com/sa/en/3m-filtrete-fapc03ws2g-room-air-purifier-captures-99-of-airborne-particles-allergen-reduction-up-to-66-square-meters-ideal-for-medium-office-bedroom-kitchen-1-unitctn-B097DLVTY2"
+   },
+   {
+    "merchant": "noon",
+    "price": 1639,
+    "url": "https://www.kanbkam.com/sa/en/3m-fapc03ws2g-room-air-purifier-captures-99-of-airborne-particles-allergen-reduction-up-to-66-square-meters-ideal-for-medium-office-bedroom-kitchen-1-unitctn-Z2BF6D6F25EF84F158119Z"
+   },
+   {
+    "merchant": "noon",
+    "price": 1770,
+    "url": "https://www.kanbkam.com/sa/en/3m-fapc03ws2g-room-air-purifier-captures-99-of-airborne-particles-allergen-reduction-up-to-66-square-meters-ideal-for-medium-office-bedroom-kitchen-1-unitctn-ZB9DEC02F5D3C9F58D638Z"
+   }
+  ],
   "rejected": []
  },
  "saco:black-decker-154-piece-hand-tool-set-multicolor-bmt154c-p-000000000000062473": {

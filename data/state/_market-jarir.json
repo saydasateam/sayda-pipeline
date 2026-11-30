@@ -1,7 +1,7 @@
 {
  "jarir:skyworth-smart-tv-674575": {
   "q": "skyworth Q7800H 100",
-  "sampledAt": "2026-11-23",
+  "sampledAt": "2026-11-30",
   "rowPrice": 6999,
   "n": 0,
   "merchantCount": 0,
@@ -127,7 +127,7 @@
  },
  "jarir:haier-haier-m80fux-smart-tv-669302": {
   "q": "haier M80F 85",
-  "sampledAt": "2026-11-23",
+  "sampledAt": "2026-11-30",
   "rowPrice": 4899,
   "n": 0,
   "merchantCount": 0,
@@ -181,7 +181,7 @@
  },
  "jarir:samsung-qn70h-smart-tv-690756": {
   "q": "samsung QN70H 85",
-  "sampledAt": "2026-11-29",
+  "sampledAt": "2026-11-30",
   "rowPrice": 5999,
   "n": 0,
   "merchantCount": 0,
@@ -327,7 +327,7 @@
  },
  "jarir:skyworth-skyworth-q6800h-smart-tv-657007": {
   "q": "skyworth Q6800H 85",
-  "sampledAt": "2026-11-23",
+  "sampledAt": "2026-11-30",
   "rowPrice": 4299,
   "n": 0,
   "merchantCount": 0,
@@ -340,7 +340,7 @@
  },
  "jarir:haier-h6f-smart-tv-688119": {
   "q": "haier S80 85",
-  "sampledAt": "2026-11-23",
+  "sampledAt": "2026-11-30",
   "rowPrice": 3899,
   "n": 0,
   "merchantCount": 0,
@@ -530,7 +530,7 @@
  },
  "jarir:hisense-hisense-u7q-smart-tv-672703": {
   "q": "hisense U7QPRO 100",
-  "sampledAt": "2026-11-23",
+  "sampledAt": "2026-11-30",
   "rowPrice": 9499,
   "n": 0,
   "merchantCount": 0,
@@ -543,7 +543,7 @@
  },
  "jarir:msi-raider-18-laptops-678249": {
   "q": "msi 290HX plus 18",
-  "sampledAt": "2026-11-23",
+  "sampledAt": "2026-11-30",
   "rowPrice": 15499,
   "n": 0,
   "merchantCount": 0,
@@ -594,7 +594,7 @@
  },
  "jarir:samsung-s85-smart-tv-688472": {
   "q": "samsung S85 77",
-  "sampledAt": "2026-11-23",
+  "sampledAt": "2026-11-30",
   "rowPrice": 8599,
   "n": 0,
   "merchantCount": 0,
@@ -603,16 +603,7 @@
   "max": null,
   "market": null,
   "sources": [],
-  "rejected": [
-   {
-    "title": "77 Inch OLED S85H 4K Samsung Vision AI Smart TV, 4K AI Upscaling, 120H",
-    "why": "model part \"s85\" not present as a whole word, and \"s85\" not present fused"
-   },
-   {
-    "title": "Samsung 77 Inch OLED TV, S85H, 4K, HDR 10+, Motion Xcelerator 120Hz, D",
-    "why": "model part \"s85\" not present as a whole word, and \"s85\" not present fused"
-   }
-  ]
+  "rejected": []
  },
  "jarir:samsung-s85h-smart-tv-690175": {
   "q": "samsung S85H 65",
@@ -644,7 +635,7 @@
  },
  "jarir:samsung-u9000-smart-tv-690142": {
   "q": "samsung U9000 98",
-  "sampledAt": "2026-11-23",
+  "sampledAt": "2026-11-30",
   "rowPrice": 5699,
   "n": 0,
   "merchantCount": 0,
@@ -653,20 +644,11 @@
   "max": null,
   "market": null,
   "sources": [],
-  "rejected": [
-   {
-    "title": "98 Inch Crystal UHD U9000H 4K Samsung Vision AI Smart TV, 144Hz, 4K Vi",
-    "why": "model part \"u9000\" not present as a whole word, and \"u9000\" not present fused"
-   },
-   {
-    "title": "Samsung 98 Inch Crystal UHD TV, U9000H, 4K, 240Hz DLG, HDR 10+, Motion",
-    "why": "model part \"u9000\" not present as a whole word, and \"u9000\" not present fused"
-   }
-  ]
+  "rejected": []
  },
  "jarir:skyworth-skyworth-q6800h-smart-tv-657005": {
   "q": "skyworth Q6800H 75",
-  "sampledAt": "2026-11-23",
+  "sampledAt": "2026-11-30",
   "rowPrice": 3499,
   "n": 0,
   "merchantCount": 0,
@@ -679,7 +661,7 @@
  },
  "jarir:hisense-q71q-smart-tv-682067": {
   "q": "hisense Q71Q 85",
-  "sampledAt": "2026-11-23",
+  "sampledAt": "2026-11-30",
   "rowPrice": 4999,
   "n": 0,
   "merchantCount": 0,
@@ -692,26 +674,8 @@
  },
  "jarir:tcl-q7d-smart-tv-683683": {
   "q": "tcl Q7DPRO 85",
-  "sampledAt": "2026-11-23",
+  "sampledAt": "2026-11-30",
   "rowPrice": 7999,
-  "n": 0,
-  "merchantCount": 0,
-  "min": null,
-  "avg": null,
-  "max": null,
-  "market": null,
-  "sources": [],
-  "rejected": [
-   {
-    "title": "TCL 85Q7D Pro Television 85 Inch Smart TV 4K SQD-Mini LED Super Colorf",
-    "why": "model part \"q7dpro\" not present as a whole word, and \"q7dpro\" not present fused"
-   }
-  ]
- },
- "jarir:xiaomi-s-mini-pro-smart-tv-680357": {
-  "q": "xiaomi s mini pro smart tv",
-  "sampledAt": "2026-11-23",
-  "rowPrice": 3899,
   "n": 0,
   "merchantCount": 0,
   "min": null,
@@ -721,9 +685,32 @@
   "sources": [],
   "rejected": []
  },
+ "jarir:xiaomi-s-mini-pro-smart-tv-680357": {
+  "q": "xiaomi s mini pro smart tv",
+  "sampledAt": "2026-11-30",
+  "rowPrice": 3899,
+  "n": 1,
+  "merchantCount": 1,
+  "min": 3899,
+  "avg": 3899,
+  "max": 3899,
+  "market": {
+   "store": "Amazon.sa",
+   "price": 3899,
+   "url": "https://www.kanbkam.com/sa/en/xiaomi-tv-s-pro-mini-led-75-2026-smart-tv-4k-qdmini-led-144hz-google-tv-dolby-vision-dolby-atmos-hdr-10-dtsx-harman-audioefx-google-assistant-airplay-2-lowreflection-display-B0GCFL7CP3"
+  },
+  "sources": [
+   {
+    "merchant": "Amazon.sa",
+    "price": 3899,
+    "url": "https://www.kanbkam.com/sa/en/xiaomi-tv-s-pro-mini-led-75-2026-smart-tv-4k-qdmini-led-144hz-google-tv-dolby-vision-dolby-atmos-hdr-10-dtsx-harman-audioefx-google-assistant-airplay-2-lowreflection-display-B0GCFL7CP3"
+   }
+  ],
+  "rejected": []
+ },
  "jarir:tcl-q7d-smart-tv-683684": {
   "q": "tcl Q7DPRO 98",
-  "sampledAt": "2026-11-23",
+  "sampledAt": "2026-11-30",
   "rowPrice": 11199,
   "n": 0,
   "merchantCount": 0,
@@ -732,16 +719,11 @@
   "max": null,
   "market": null,
   "sources": [],
-  "rejected": [
-   {
-    "title": "TCL 98Q7D Pro Television 98 Inch Smart TV 4K SQD-Mini LED Super Colorf",
-    "why": "model part \"q7dpro\" not present as a whole word, and \"q7dpro\" not present fused"
-   }
-  ]
+  "rejected": []
  },
  "jarir:skyworth-85g6500g-smart-tv-644508": {
   "q": "skyworth 85G6500G 85",
-  "sampledAt": "2026-11-23",
+  "sampledAt": "2026-11-30",
   "rowPrice": 3299,
   "n": 0,
   "merchantCount": 0,
@@ -754,7 +736,7 @@
  },
  "jarir:haier-haier-h6f-smart-tv-655419": {
   "q": "haier H6F 75",
-  "sampledAt": "2026-11-23",
+  "sampledAt": "2026-11-30",
   "rowPrice": 2899,
   "n": 0,
   "merchantCount": 0,
@@ -767,7 +749,7 @@
  },
  "jarir:hisense-q71q-smart-tv-682066": {
   "q": "hisense Q71Q 75",
-  "sampledAt": "2026-11-23",
+  "sampledAt": "2026-11-30",
   "rowPrice": 3499,
   "n": 0,
   "merchantCount": 0,
@@ -780,7 +762,7 @@
  },
  "jarir:hisense-hisense-q61q-smart-tv-672686": {
   "q": "hisense Q61Q 75",
-  "sampledAt": "2026-11-23",
+  "sampledAt": "2026-11-30",
   "rowPrice": 2899,
   "n": 0,
   "merchantCount": 0,
@@ -789,20 +771,11 @@
   "max": null,
   "market": null,
   "sources": [],
-  "rejected": [
-   {
-    "title": "Hisense 65 Inch Q61Q QLED 4K Smart TV (2025 Model TV - International V",
-    "why": "row is 75\", listing does not say so"
-   },
-   {
-    "title": "Hisense 55 Inch Q61Q QLED 4K Smart TV (2025 Model TV - International V",
-    "why": "row is 75\", listing does not say so"
-   }
-  ]
+  "rejected": []
  },
  "jarir:lg-mrgb85-smart-tv-683089": {
   "q": "lg MRGB85 65",
-  "sampledAt": "2026-11-23",
+  "sampledAt": "2026-11-30",
   "rowPrice": 4399,
   "n": 0,
   "merchantCount": 0,
@@ -811,20 +784,11 @@
   "max": null,
   "market": null,
   "sources": [],
-  "rejected": [
-   {
-    "title": "75 inch LG Mini RGB evo AI MRGB85 4K Smart TV 2026 75MRGB85B6C black",
-    "why": "listing is \"mini\", row is the base model"
-   },
-   {
-    "title": "65-inch Mini RGB evo MRGB85 4K Smart TV (2026) | Double 100% Color Cov",
-    "why": "brand word \"lg\" not present as a whole word"
-   }
-  ]
+  "rejected": []
  },
  "jarir:lg-qned84-smart-tv-683091": {
   "q": "lg QNED84 75",
-  "sampledAt": "2026-11-23",
+  "sampledAt": "2026-11-30",
   "rowPrice": 4999,
   "n": 0,
   "merchantCount": 0,
@@ -833,16 +797,11 @@
   "max": null,
   "market": null,
   "sources": [],
-  "rejected": [
-   {
-    "title": "75-inch QNED evo QNED84 4K Mini LED Smart TV (2026) | 144Hz | Dynamic ",
-    "why": "brand word \"lg\" not present as a whole word"
-   }
-  ]
+  "rejected": []
  },
  "jarir:samsung-ls03-smart-tv-682575": {
   "q": "samsung LS03 65",
-  "sampledAt": "2026-11-23",
+  "sampledAt": "2026-11-30",
   "rowPrice": 4499,
   "n": 0,
   "merchantCount": 0,
@@ -851,24 +810,11 @@
   "max": null,
   "market": null,
   "sources": [],
-  "rejected": [
-   {
-    "title": "Samsung smart frame qled 4k 43 inch ls03 (qa43ls03bauxsa)",
-    "why": "row is 65\", listing does not say so"
-   },
-   {
-    "title": "Samsung smart frame qled 4k 50 inch ls03 (qa50ls03bauxsa)",
-    "why": "row is 65\", listing does not say so"
-   },
-   {
-    "title": "Samsung smart frame qled 4k 85 inch ls03 (qa85ls03bauxsa)",
-    "why": "row is 65\", listing does not say so"
-   }
-  ]
+  "rejected": []
  },
  "jarir:hisense-u7s-smart-tv-682071": {
   "q": "hisense U7S 75",
-  "sampledAt": "2026-11-23",
+  "sampledAt": "2026-11-30",
   "rowPrice": 4999,
   "n": 0,
   "merchantCount": 0,
@@ -881,7 +827,7 @@
  },
  "jarir:tcl-q7d-smart-tv-683682": {
   "q": "tcl Q7DPRO 75",
-  "sampledAt": "2026-11-23",
+  "sampledAt": "2026-11-30",
   "rowPrice": 6099,
   "n": 0,
   "merchantCount": 0,
